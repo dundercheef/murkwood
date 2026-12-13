@@ -1,0 +1,15 @@
+{
+  "name": "Rotting Host · PoE2 build",
+  "short_name": "Rotting Host",
+  "description": "Your Path of Exile 2 build, passive tree and plan, on phone and PC.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0907",
+  "theme_color": "#0b0907",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

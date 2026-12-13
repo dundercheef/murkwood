@@ -1,0 +1,17 @@
+{
+  "patch": "1.0.0",
+  "tree": {
+    "repo": "https://github.com/grindinggear/poe2-skilltree-export",
+    "commit": "73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18",
+    "date": "2026-12-11T13:09:41+13:00",
+    "message": "1.0.0 preview"
+  },
+  "gems": {
+    "repo": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "commit": "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9",
+    "date": "2026-12-12T17:15:29-06:00",
+    "version": "0.25.0",
+    "verifiedFor1_0": false
+  },
+  "builtAt": "2026-12-13T21:49:09.526Z"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "poe2-build-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "data": "node --experimental-strip-types --no-warnings scripts/build-data.ts",
+    "agent": "node --experimental-strip-types --no-warnings scripts/agent.ts"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sc": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "shaders": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "id": "witch-contagion-minions",
+  "title": "Rotting Host",
+  "patch": "1.0.0",
+  "class": "Witch",
+  "ascendancy": null,
+  "ascendancyOptions": [
+    {
+      "name": "Infernalist",
+      "why": "Most minion support in 1.0: Loyal Hellhound, extra hounds from Loyal Pack, and the Demon Magus from Vassal of K'Tash.",
+      "source": "brief"
+    },
+    {
+      "name": "Lich",
+      "why": "Leans into Essence Drain and Contagion instead of the minions.",
+      "source": "brief"
+    }
+  ],
+  "summary": "Contagion spreads Essence Drain through packs while skeletons hold the line. By late Act 1 the minions carry: Skeletal Snipers lay gas, Flame Wall lights it, Skeletal Warriors stand in front.",
+  "character": {
+    "name": "Tigg_Ole_Biddies",
+    "platform": "PlayStation",
+    "level": 8,
+    "act": "Act 1",
+    "zone": "Cemetery of the Eternals",
+    "asOf": "2026-12-13",
+    "source": "player",
+    "stats": {
+      "life": 175,
+      "es": 43,
+      "mana": 149,
+      "spirit": 100,
+      "str": 15,
+      "dex": 7,
+      "int": 25,
+      "res": {
+        "fire": 0,
+        "cold": 0,
+        "lightning": 0,
+        "chaos": 0
+      }
+    },
+    "skills": [
+      {
+        "gem": "Chaos Bolt",
+        "level": 2
+      },
+      {
+        "gem": "Skeletal Warrior",
+        "level": 3
+      },
+      {
+        "gem": "Mana Drain",
+        "level": 2,
+        "weaponSet": 2
+      },
+      {
+        "gem": "Skeletal Sniper",
+        "level": 1
+      },
+      {
+        "gem": "Unearth",
+        "level": 3
+      },
+      {
+        "gem": "Contagion",
+        "level": 2
+      },
+      {
+        "gem": "Essence Drain",
+        "level": 3
+      }
+    ],
+    "supportSlots": {
+      "str": [
+        2,
+        3
+      ],
+      "dex": [
+        0,
+        1
+      ],
+      "int": [
+        3,
+        5
+      ]
+    },
+    "passives": []
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "name": "Spread the rot",
+      "levels": "1–16",
+      "passives": [
+        "4739",
+        "18845",
+        "1755",
+        "41965",
+        "51184",
+        "29502",
+        "36302",
+        "47307",
+        "2254",
+        "4748",
+        "17973",
+        "22314",
+        "22821",
+        "3823"
+      ],
+      "ascendancyNodes": [],
+      "skills": [
+        {
+          "gem": "Contagion",
+          "supports": [],
+          "role": "Cast first on a pack"
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [],
+          "role": "Then hit the same target; Contagion carries it"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [],
+          "role": "Front line"
+        },
+        {
+          "gem": "Unearth",
+          "supports": [],
+          "role": "Extra bodies from corpses"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon",
+          "text": "Any wand or staff with + to level of spell skills. Highest number wins."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Contagion, then Essence Drain on the same enemy, clears packs while the minions tank.",
+          "source": "deadrabb1t",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Aiming Essence Drain on a controller is fiddly. Let Contagion do the spreading and aim at the biggest target.",
+          "source": "brief",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "name": "Let the dead work",
+      "levels": "16–32",
+      "passives": [
+        "45522",
+        "64046",
+        "22691",
+        "39037",
+        "11672",
+        "40783",
+        "15358",
+        "10320",
+        "14548",
+        "59541",
+        "47177",
+        "39987",
+        "18913",
+        "12419",
+        "56063"
+      ],
+      "ascendancyNodes": [],
+      "skills": [
+        {
+          "gem": "Skeletal Sniper",
+          "supports": [],
+          "role": "Main damage: gas clouds"
+        },
+        {
+          "gem": "Flame Wall",
+          "supports": [],
+          "role": "Cast where the gas lands to ignite it"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [],
+          "role": "Front line"
+        },
+        {
+          "gem": "Contagion",
+          "supports": [],
+          "role": "Packs"
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [],
+          "role": "Packs"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Armour",
+          "text": "Resistances before damage. Check the Gear tab for where you stand."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Skeletal Sniper at gem level 3 raises two Snipers.",
+          "source": "brief",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Flame Wall ignites the Snipers' gas clouds.",
+          "source": "brief",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "name": "Choose a master",
+      "levels": "32–48",
+      "passives": [
+        "47555",
+        "53697",
+        "3041",
+        "858",
+        "58387",
+        "52454",
+        "46604",
+        "2138",
+        "19240",
+        "46358",
+        "50423",
+        "38856",
+        "56090",
+        "59136",
+        "17729",
+        "56466"
+      ],
+      "ascendancyNodes": [],
+      "skills": [],
+      "gear": [],
+      "notes": [
+        {
+          "text": "First ascendancy points come from the Trial. Pick Infernalist for more minions or Lich for stronger chaos spells.",
+          "source": "brief",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "1.0 lowered minion damage, mostly for Spectres and Tamed Beasts at high gem levels.",
+          "source": "brief",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ggg-tree",
+      "title": "Official passive tree export",
+      "kind": "official",
+      "url": "https://github.com/grindinggear/poe2-skilltree-export",
+      "author": "Grinding Gear Games",
+      "patch": "1.0.0"
+    },
+    {
+      "id": "pob2",
+      "title": "Path of Building 2 data (dev branch, not a 1.0 release)",
+      "kind": "data",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "id": "player",
+      "title": "Your character screen, 13 Dec 2026",
+      "kind": "player"
+    },
+    {
+      "id": "brief",
+      "title": "Research brief",
+      "kind": "guide",
+      "url": "https://claude.ai/artifact/XgErPmk9sERoUvUWka3gNc",
+      "patch": "1.0.0"
+    },
+    {
+      "id": "p4wnyhof",
+      "title": "1.0 Minion Witch (Infernalist)",
+      "kind": "guide",
+      "author": "p4wnyhof",
+      "patch": "1.0.0"
+    },
+    {
+      "id": "deadrabb1t",
+      "title": "[1.0] ED Contagion Campaign Leveling Guide (Lich)",
+      "kind": "guide",
+      "author": "DEADRABB1T",
+      "patch": "1.0.0"
+    }
+  ],
+  "updatedAt": "2026-12-13T21:41:38.689Z",
+  "updatedBy": "agent"
+}

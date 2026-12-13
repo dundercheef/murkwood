@@ -1,0 +1,102 @@
+import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { Tree } from '../src/lib/tree';
+import { validate, passivesThrough, type Build } from '../src/lib/build';
+
+const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
+const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
+const seed = (): Build => JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+const WITCH = tree.cls('Witch')!.startNode!;
+
+describe('tree snapshot', () => {
+  it('matches the official 1.0.0 export', () => {
+    expect(tree.patch).toBe('1.0.0');
+    expect(tree.data.source.commit).toMatch(/^73854d1/);
+    expect(tree.data.classes.filter((c) => c.playable).map((c) => c.name)).toEqual(
+      ['Witch', 'Ranger', 'Duelist', 'Shadow', 'Warrior', 'Sorceress', 'Huntress', 'Mercenary', 'Monk', 'Druid']);
+    expect(tree.cls('Witch')!.ascendancies.map((a) => a.name)).toEqual(['Infernalist', 'Blood Mage', 'Lich', 'Abyssal Lich']);
+  });
+  it('shows the Witch her own version of swapped nodes', () => {
+    expect(tree.node('4739')!.name).toBe('Spell Damage');
+    expect(tree.view('4739', 'Witch')!.name).toBe('Spell and Minion Damage');
+    expect(tree.view('4739', 'Ranger')!.name).toBe('Spell Damage');
+  });
+});
+
+describe('pathing', () => {
+  it('finds the fewest-points path and never walks through ascendancy nodes', () => {
+    const p = tree.path([WITCH], '51184')!; // Raw Destruction
+    expect(p).toHaveLength(5);
+    expect(p.at(-1)).toBe('51184');
+    expect(p.every((id) => !tree.node(id)!.asc)).toBe(true);
+    expect(tree.disconnected(WITCH, p)).toEqual([]);
+  });
+  it('treats other classes\' starts as walls', () => {
+    const ranger = tree.cls('Ranger')!.startNode!;
+    const far = tree.path([WITCH], ranger);
+    expect(far).toBeNull();
+  });
+});
+
+describe('build validation', () => {
+  it('the seed build is clean', () => {
+    expect(validate(seed(), tree, gems)).toEqual([]);
+  });
+  it('rejects an unknown node, a broken path, a wrong ascendancy and a support listed as a skill', () => {
+    const b = seed();
+    b.stages[0].passives.push('999999');
+    b.stages[1].passives.splice(0, 1); // cut Entropy off from the tree
+    b.ascendancyOptions.push({ name: 'Deadeye', why: '', source: 'brief' });
+    b.stages[0].skills.push({ gem: 'Withering Touch', supports: [] });
+    const msgs = validate(b, tree, gems).filter((i) => i.level === 'error').map((i) => i.msg).join('\n');
+    expect(msgs).toMatch(/999999 does not exist/);
+    expect(msgs).toMatch(/Entropy\) does not connect/);
+    expect(msgs).toMatch(/"Deadeye" is not a Witch ascendancy/);
+    expect(msgs).toMatch(/Withering Touch" is a support gem/);
+  });
+  it('requires every note to cite a known source', () => {
+    const b = seed();
+    b.stages[0].notes.push({ text: 'x', source: 'nobody', patch: '1.0.0', verified: false });
+    expect(validate(b, tree).some((i) => /unknown source "nobody"/.test(i.msg))).toBe(true);
+  });
+  it('stages are cumulative', () => {
+    const b = seed();
+    expect(passivesThrough(b, 2).length).toBe(b.stages.reduce((n, s) => n + s.passives.length, 0));
+  });
+});
+
+describe('GitHub sync', () => {
+  const store = new Map<string, string>();
+  beforeEach(() => {
+    store.clear();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v) });
+  });
+  it('round-trips unicode content and sends the sha it read', async () => {
+    const { push, pull } = await import('../src/lib/sync');
+    const b = seed();
+    b.title = 'Rotting Host – K’Tash';
+    let sent: any;
+    vi.stubGlobal('fetch', vi.fn(async (url: string, init: RequestInit) => {
+      if (init?.method === 'PUT') { sent = JSON.parse(init.body as string); return new Response(JSON.stringify({ content: { sha: 'new' } }), { status: 200 }); }
+      return new Response(JSON.stringify({ content: sent.content, sha: 'new' }), { status: 200 });
+    }));
+    const s = { owner: 'o', repo: 'r', branch: 'main', token: 't' };
+    expect(await push(s, b, 'old', 'test')).toEqual({ ok: true, sha: 'new' });
+    expect(sent.sha).toBe('old');
+    const back = await pull(s, b.id);
+    expect(back.build.title).toBe('Rotting Host – K’Tash');
+  });
+  it('reports a conflict when the file changed elsewhere', async () => {
+    const { push } = await import('../src/lib/sync');
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('{}', { status: 409 })));
+    const r = await push({ owner: 'o', repo: 'r', branch: 'main', token: 't' }, seed(), 'stale', 'test');
+    expect(r).toMatchObject({ ok: false, conflict: true });
+  });
+  it('never writes without a token', async () => {
+    const { push } = await import('../src/lib/sync');
+    const f = vi.fn(); vi.stubGlobal('fetch', f);
+    const r = await push({ owner: 'o', repo: 'r', branch: 'main', token: '' }, seed(), null, 'test');
+    expect(r.ok).toBe(false);
+    expect(f).not.toHaveBeenCalled();
+  });
+});
