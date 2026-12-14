@@ -101,6 +101,8 @@ I_skills=[
   'note':"Not in the Maxroll guide (it doesn't use Essence Drain). Withering Touch and Arcane Surge are what you run now; Swift Affliction I is on the game's own recommended list for Essence Drain and fits your empty Dex support slot"},
  {'gem':'Skeletal Warrior','supports':['Last Gasp','Rage I'],'role':'Front line','source':M,
   'note':'The guide uses Last Gasp. Rage I (yours now) is on the game\'s recommended list for Skeletal Warrior; Sacrificial Lamb I is too, swap freely'},
+ {'gem':'Skeletal Arsonist','supports':['Multishot I','Last Gasp'],'role':'Fire-throwing skeleton: your first uncut skill gem','source':M,
+  'note':"The guide has Arsonist from Act 1 with Multishot I and Last Gasp. It reserves Spirit: if it won't summon, the guide says to remove the extra Skeletal Warrior to make room"},
  {'gem':'Flame Wall','supports':['Arcane Surge','Rapid Casting I'],'role':'Fire spell: every cast also summons Raging Spirits','source':M,
   'note':"Guide: don't level Flame Wall past 5. You run Fortress I on it now, which is on the game's recommended list"},
  {'gem':'Raging Spirits','supports':['Last Gasp','Rapid Attacks I'],'role':'Spirit gem from The King in the Mists','source':M,
@@ -111,7 +113,7 @@ I_skills=[
 stage_skills=[I_skills, skills_from('Act 2 & New Supports'), skills_from('Act 3 & New Supports'), skills_from('Act 4 & Vaal Guard'),
   skills_from('Act 5 - 6'), skills_from('Early Vaal Guards'), skills_from('Mid Vaal Guards & Reavers'), skills_from('Late Plague Harvesters')]
 stage_notes=[
- [note('Contagion first, then Essence Drain on the same enemy: when it dies both spread through the pack.', 'deadrabb1t'),
+ [{'text':"Contagion first, then Essence Drain on the same enemy. The game's own skill text: if the enemy dies while affected by Contagion, it spreads itself and other Chaos damage over time debuffs (Essence Drain's is one) to nearby enemies.",'source':'game-data','patch':'1.0.0','verified':True},
   note('When you equip a Rattling Sceptre, summon one extra Skeletal Warrior with the extra Spirit (activate it with the "+" in the skill gem tab).'),
   note('First Uncut Skill Gem (Level 3): Skeletal Arsonist. Remove the extra Skeletal Warrior to free Spirit for two Arsonists.'),
   note('Uncut Spirit Gem (Level 4) from The King in the Mists: Raging Spirits.'),

@@ -176,6 +176,16 @@
           "note": "The guide uses Last Gasp. Rage I (yours now) is on the game's recommended list for Skeletal Warrior; Sacrificial Lamb I is too, swap freely"
         },
         {
+          "gem": "Skeletal Arsonist",
+          "supports": [
+            "Multishot I",
+            "Last Gasp"
+          ],
+          "role": "Fire-throwing skeleton: your first uncut skill gem",
+          "source": "maxroll-army",
+          "note": "The guide has Arsonist from Act 1 with Multishot I and Last Gasp. It reserves Spirit: if it won't summon, the guide says to remove the extra Skeletal Warrior to make room"
+        },
+        {
           "gem": "Flame Wall",
           "supports": [
             "Arcane Surge",
