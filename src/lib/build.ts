@@ -8,6 +8,12 @@ export interface Source {
   url?: string;
   author?: string;
   patch?: string;
+  /** How it was read: the whole source, its data files, or only search-result snippets. */
+  seen?: 'full' | 'data' | 'snippets';
+  /** Date it was read (YYYY-MM-DD). */
+  read?: string;
+  /** Where the saved copy or digest lives in this repo, e.g. docs/research/maxroll-pufby0g9.md */
+  proof?: string;
 }
 
 /** A claim shown to the player. Opinions (guides, our own plan) are labelled as such. */
@@ -21,8 +27,23 @@ export interface Note {
 export interface SkillPlan {
   gem: string;
   supports: string[];
+  /** Spells socketed into a minion that casts them (the Infernalist's Demon Magus), not supports. */
+  casts?: string[];
   role?: string;
   note?: string;
+  /** Source id this setup came from. */
+  source?: string;
+}
+
+/** What a guide says to do with a specific uncut gem. */
+export interface UncutPick {
+  kind: 'skill' | 'spirit' | 'support';
+  level: number;
+  pick: string;
+  /** "make" a new gem, or "level" one you have. */
+  action: 'make' | 'level';
+  why?: string;
+  source: string;
 }
 
 export interface Stage {
@@ -31,6 +52,8 @@ export interface Stage {
   levels: string;
   /** New passives allocated in this stage, in the order to take them. */
   passives: string[];
+  /** Passives (and ascendancy nodes) to refund when this stage starts: a respec. */
+  refund?: string[];
   ascendancyNodes: string[];
   skills: SkillPlan[];
   gear: { slot: string; text: string }[];
@@ -66,6 +89,8 @@ export interface Build {
   summary: string;
   character?: Character;
   stages: Stage[];
+  /** Guide instructions for particular uncut gems, used before the general rule. */
+  uncut?: UncutPick[];
   sources: Source[];
   updatedAt: string;
   updatedBy: string;
@@ -79,10 +104,55 @@ export interface Issue {
   msg: string;
 }
 
-export interface GemInfo { name: string; type: string; tags: string[]; support: boolean; /** game path used by .build files, verbatim */ id?: string }
+export interface GemInfo {
+  name: string; type: string; tags: string[]; support: boolean;
+  /** game path used by .build files, verbatim */
+  id?: string;
+  /** uncut gem level needed to make it; 0 = can't be cut (comes from an item or ascendancy) */
+  tier?: number;
+  /** which uncut gem makes it, from the 1.0 game data */
+  uncut?: 'skill' | 'spirit' | 'support' | null;
+  color?: string;
+  text?: string;
+  recommends?: string[];
+}
 
-/** All passives up to and including stage `i` (stages only list what is new). */
-export const passivesThrough = (b: Build, i: number) => b.stages.slice(0, i + 1).flatMap((s) => s.passives);
+/** The main-tree passives allocated once stage `i` is done: each stage refunds, then adds. */
+export function passivesThrough(b: Build, i: number): string[] {
+  const set = new Set<string>();
+  for (const s of b.stages.slice(0, i + 1)) {
+    for (const r of s.refund ?? []) set.delete(r);
+    for (const p of s.passives) set.add(p);
+  }
+  return [...set];
+}
+
+/** Ascendancy nodes held once stage `i` is done (refunds can remove them too). */
+export function ascendancyThrough(b: Build, i: number): string[] {
+  const set = new Set<string>();
+  for (const s of b.stages.slice(0, i + 1)) {
+    for (const r of s.refund ?? []) set.delete(r);
+    for (const p of s.ascendancyNodes) set.add(p);
+  }
+  return [...set];
+}
+
+/** "1–16" -> 1. Unknown -> 1. */
+export const startLevel = (levels: string) => Math.max(1, Number(levels.match(/\d+/)?.[0] ?? 1));
+
+/** The stage the character is in, by level: the last one that has started. */
+export function stageFor(b: Build, level = b.character?.level ?? 1): number {
+  let at = 0;
+  b.stages.forEach((s, i) => { if (startLevel(s.levels) <= level) at = i; });
+  return at;
+}
+
+/** Passives the character has that the plan refunds by now (respec these). */
+export function refundsDue(b: Build): string[] {
+  const keep = new Set(passivesThrough(b, stageFor(b)));
+  const refunded = new Set(b.stages.slice(0, stageFor(b) + 1).flatMap((s) => s.refund ?? []));
+  return (b.character?.passives ?? []).filter((id) => refunded.has(id) && !keep.has(id));
+}
 
 /**
  * Where the player is in the plan: the first plan notable (or keystone) not taken yet, and the
@@ -92,7 +162,10 @@ export function whereNext(b: Build, tree: Tree): { target: string; stage: number
   const owned = new Set(b.character?.passives ?? []);
   const start = tree.cls(b.class)?.startNode;
   if (!start) return null;
-  const plan = b.stages.flatMap((s, i) => s.passives.map((id) => ({ id, stage: i })));
+  // a passive counts while the plan still keeps it at the later of its own stage and the character's
+  const cur = stageFor(b);
+  const keepAt = b.stages.map((_, i) => new Set(passivesThrough(b, i)));
+  const plan = b.stages.flatMap((s, i) => s.passives.filter((id) => keepAt[Math.max(i, cur)].has(id)).map((id) => ({ id, stage: i })));
   const prefer = new Set(plan.map((p) => p.id));
   const todo = plan.filter((p) => !owned.has(p.id) && tree.isMainTree(p.id));
   const hit = todo.find((p) => ['notable', 'keystone'].includes(tree.node(p.id)!.kind)) ?? todo[0];
@@ -120,39 +193,57 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
 
   const start = cls.startNode!;
   const nm = (id: string) => tree.view(id, b.class)?.name ?? '?';
-  const seen = new Set<string>();
+  const held = new Set<string>();
+  const heldAsc = new Set<string>();
   b.stages.forEach((s, i) => {
     const at = `stage ${i + 1} "${s.name}"`;
+    for (const r of s.refund ?? []) {
+      if (held.has(r)) held.delete(r);
+      else if (heldAsc.has(r)) heldAsc.delete(r);
+      else err(at, `refunds ${r} (${nm(r)}), which the plan doesn't have by then`);
+    }
+    const before = new Set<string>([start, ...held]);
     for (const id of s.passives) {
       if (!tree.node(id)) err(at, `node ${id} does not exist in tree ${tree.patch}`);
       else if (!tree.isMainTree(id)) err(at, `node ${id} (${nm(id)}) is not an allocatable main-tree node`);
-      if (seen.has(id)) err(at, `node ${id} is allocated twice`);
-      seen.add(id);
+      if (held.has(id)) err(at, `node ${id} is allocated twice`);
+      held.add(id);
     }
-    const cut = tree.disconnected(start, passivesThrough(b, i)).filter((id) => s.passives.includes(id));
-    for (const id of cut) err(at, `node ${id} (${nm(id)}) does not connect to the ${cls.name} start`);
+    for (const id of tree.disconnected(start, [...held])) err(at, `node ${id} (${nm(id)}) does not connect to the ${cls.name} start`);
     // order check: each node must touch the start or an earlier node when taken
-    const have = new Set<string>([start, ...passivesThrough(b, i - 1)]);
     for (const id of s.passives) {
-      if (!(tree.adj.get(id) ?? []).some((nb) => have.has(nb))) warn(at, `node ${id} (${nm(id)}) is listed before the node that leads to it`);
-      have.add(id);
+      if (!(tree.adj.get(id) ?? []).some((nb) => before.has(nb))) warn(at, `node ${id} (${nm(id)}) is listed before the node that leads to it`);
+      before.add(id);
     }
     if (s.ascendancyNodes.length) {
       const ascId = tree.ascendancyId(b.class, b.ascendancy);
       if (!ascId) err(at, 'ascendancy nodes listed but no ascendancy chosen');
-      else for (const id of s.ascendancyNodes) if (tree.node(id)?.asc !== ascId) err(at, `node ${id} is not a ${b.ascendancy} node`);
+      else for (const id of s.ascendancyNodes) {
+        if (tree.node(id)?.asc !== ascId) err(at, `node ${id} is not a ${b.ascendancy} node`);
+        if (heldAsc.has(id)) err(at, `ascendancy node ${id} is allocated twice`);
+        heldAsc.add(id);
+      }
     }
     if (gems) {
-      const known = new Map(gems.map((g) => [g.name.toLowerCase(), g]));
+      // some names exist as both a skill and a support (Unleash): look each up in its own kind first
+      const skillsBy = new Map(gems.filter((g) => !g.support).map((g) => [g.name.toLowerCase(), g]));
+      const supportsBy = new Map(gems.filter((g) => g.support).map((g) => [g.name.toLowerCase(), g]));
+      const known = { get: (n: string, support = false) => (support ? supportsBy.get(n) ?? skillsBy.get(n) : skillsBy.get(n) ?? supportsBy.get(n)) };
       for (const sk of s.skills) {
         const g = known.get(sk.gem.toLowerCase());
-        if (!g) warn(at, `gem "${sk.gem}" not found in PoB2 data`);
+        if (!g) err(at, `gem "${sk.gem}" not found in the gem data`);
         else if (g.support) err(at, `"${sk.gem}" is a support gem, listed as a skill`);
         for (const sup of sk.supports) {
-          const sg = known.get(sup.toLowerCase());
-          if (!sg) warn(at, `support "${sup}" not found in PoB2 data`);
+          const sg = known.get(sup.toLowerCase(), true);
+          if (!sg) err(at, `support "${sup}" not found in the gem data`);
           else if (!sg.support) err(at, `"${sup}" is not a support gem`);
         }
+        for (const c of sk.casts ?? []) {
+          const cg = known.get(c.toLowerCase());
+          if (!cg) err(at, `"${c}" (cast by ${sk.gem}) not found in the gem data`);
+          else if (cg.support) err(at, `"${c}" is a support gem, listed as a spell ${sk.gem} casts`);
+        }
+        if (sk.source && !srcIds.has(sk.source)) err(at, `${sk.gem} cites unknown source "${sk.source}"`);
       }
     }
     for (const n of s.notes) {
@@ -160,6 +251,18 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
       if (!n.patch) err(at, 'note has no patch tag');
     }
   });
+
+  if (gems) {
+    const known = new Map(gems.map((g) => [g.name.toLowerCase(), g]));
+    for (const u of b.uncut ?? []) {
+      const at = `uncut ${u.kind} gem level ${u.level}`;
+      const g = known.get(u.pick.toLowerCase());
+      if (!srcIds.has(u.source)) err(at, `cites unknown source "${u.source}"`);
+      if (!g) { err(at, `"${u.pick}" not found in the gem data`); continue; }
+      if (u.action === 'make' && g.uncut !== u.kind) err(at, `"${u.pick}" isn't made from an uncut ${u.kind} gem (game data: ${g.uncut ?? 'not craftable'})`);
+      if (u.action === 'make' && (g.tier ?? 0) > u.level) err(at, `"${u.pick}" needs an uncut gem of level ${g.tier}`);
+    }
+  }
 
   if (b.character) {
     const c = b.character;

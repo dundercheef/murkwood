@@ -3,8 +3,6 @@ import type { Build, Stage } from './build.ts';
 import { passivesThrough } from './build.ts';
 import type { Tree } from './tree.ts';
 
-/** Every passive the plan takes, across all stages. */
-const planned = (b: Build) => passivesThrough(b, b.stages.length - 1);
 
 /**
  * Add the fewest points from the plan so far (any stage) to `target`, at the end of stage `si`.
@@ -14,7 +12,7 @@ export function routeTo(b: Build, tree: Tree, si: number, target: string): strin
   const start = tree.cls(b.class)?.startNode;
   const st = b.stages[si];
   if (!start || !st || !tree.isMainTree(target)) return null;
-  const have = planned(b);
+  const have = passivesThrough(b, si);
   if (have.includes(target)) return [];
   const p = tree.path([start, ...have], target);
   if (!p) return null;
@@ -25,9 +23,11 @@ export function routeTo(b: Build, tree: Tree, si: number, target: string): strin
 /** Remove a passive from the plan, and anything that no longer connects to the start without it. */
 export function unroute(b: Build, tree: Tree, node: string): string[] {
   const start = tree.cls(b.class)!.startNode!;
-  for (const s of b.stages) s.passives = s.passives.filter((n) => n !== node);
-  const cut = new Set(tree.disconnected(start, planned(b)));
-  for (const s of b.stages) s.passives = s.passives.filter((n) => !cut.has(n));
+  for (const s of b.stages) { s.passives = s.passives.filter((n) => n !== node); if (s.refund) s.refund = s.refund.filter((n) => n !== node); }
+  // anything left hanging at any stage goes too (a refund can be what held it up)
+  const cut = new Set<string>();
+  b.stages.forEach((_, i) => tree.disconnected(start, passivesThrough(b, i)).forEach((id) => cut.add(id)));
+  for (const s of b.stages) { s.passives = s.passives.filter((n) => !cut.has(n)); if (s.refund) s.refund = s.refund.filter((n) => !cut.has(n)); }
   return [node, ...cut];
 }
 

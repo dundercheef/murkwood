@@ -3,12 +3,24 @@ import { readFileSync } from 'node:fs';
 import { Tree } from '../src/lib/tree';
 import { toBuildFile } from '../src/lib/buildfile';
 import { routeTo, unroute, newBuild, nextLevels } from '../src/lib/plan';
-import { validate, passivesThrough, whereNext, type Build } from '../src/lib/build';
+import { validate, passivesThrough, whereNext, refundsDue, stageFor, type Build } from '../src/lib/build';
 
 const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
 const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
 const seed = (): Build => JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
 const WITCH = tree.cls('Witch')!.startNode!;
+// A fixed two-stage plan so these tests don't change whenever the real build does:
+// the player's actual first 14 passives in the old order, then Chaos Damage > Entropy.
+const OLD_S1 = ['4739', '18845', '1755', '41965', '51184', '29502', '36302', '47307', '2254', '4748', '17973', '22314', '22821', '3823'];
+const fixedPlan = (): Build => {
+  const b = seed();
+  b.stages = [
+    { ...b.stages[0], passives: [...OLD_S1], refund: undefined, ascendancyNodes: [] },
+    { ...b.stages[1], passives: ['45522', '64046'], refund: undefined, ascendancyNodes: [] },
+  ];
+  b.character!.level = 1;
+  return b;
+};
 
 describe('tree snapshot', () => {
   it('matches the official 1.0.0 export', () => {
@@ -42,7 +54,7 @@ describe('pathing', () => {
 
 describe('taking passives in the app', () => {
   it('takes the fewest points from what you have, following the plan on ties', () => {
-    const b: Build = JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+    const b = fixedPlan();
     const start = tree.cls('Witch')!.startNode!;
     const plan = new Set(b.stages.flatMap((s) => s.passives));
     const s1 = b.stages[0].passives;
@@ -55,7 +67,7 @@ describe('taking passives in the app', () => {
 
 describe('where the player is', () => {
   it('counts from passives actually taken, in any order', () => {
-    const b: Build = JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+    const b = fixedPlan();
     const s1 = b.stages[0].passives;
     // steps 1-5, then 12, then two from stage II (taken out of order)
     b.character!.passives = [...s1.slice(0, 5), s1[11], ...b.stages[1].passives.slice(0, 2)];
@@ -76,11 +88,18 @@ describe('in-game .build file', () => {
     expect(file!.passives.slice(0, 4).map((p) => p.id)).toEqual(['spells18', 'spells15', 'spell_criticals2__', 'spell_criticals1']);
     expect(file!.passives[0].level_interval).toEqual([1, 100]);
     expect(file!.name.length).toBeLessThanOrEqual(40);
-    expect(file!.ascendancy).toBeUndefined(); // not chosen yet
+    // the player chose Infernalist in the app; the file names it by GGG's id
+    expect(file!.ascendancy).toBe(b.ascendancy ? tree.ascendancyId(b.class, b.ascendancy) : undefined);
     expect(/[^\x00-\x7f]/.test(JSON.stringify(file))).toBe(false);
   });
   it('copies gem paths verbatim, including the traps', () => {
-    const ids = toBuildFile(b, tree, gems).file!.skills.map((s) => s.id);
+    const withSniper = structuredClone(b);
+    withSniper.stages[0].skills.push({ gem: 'Skeletal Sniper', supports: [] });
+    const f = toBuildFile(withSniper, tree, gems).file!;
+    const ids = f.skills.map((s) => s.id);
+    // "Unleash" is both a staff skill and a support: a support slot must get the support
+    const sup = f.skills.flatMap((s) => s.support_skills ?? []).map((s) => s.id);
+    expect(sup).toContain('Metadata/Items/Gems/SupportGemUnleash');
     expect(ids).toContain('Metadata/Items/Gem/SkillGemUnearth'); // singular "Gem" is real
     expect(ids).toContain('Metadata/Items/Gems/SkillGemSkeletalSniper'); // not the earlier duplicate in Gems.lua
     expect(ids).toContain('Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill');
@@ -138,12 +157,12 @@ describe('build validation', () => {
   it('rejects an unknown node, a broken path, a wrong ascendancy and a support listed as a skill', () => {
     const b = seed();
     b.stages[0].passives.push('999999');
-    b.stages[1].passives.splice(0, 1); // cut Entropy off from the tree
+    b.stages[0].passives.splice(4, 1); // drop Raw Destruction: what came after it no longer connects
     b.ascendancyOptions.push({ name: 'Deadeye', why: '', source: 'brief' });
     b.stages[0].skills.push({ gem: 'Withering Touch', supports: [] });
     const msgs = validate(b, tree, gems).filter((i) => i.level === 'error').map((i) => i.msg).join('\n');
     expect(msgs).toMatch(/999999 does not exist/);
-    expect(msgs).toMatch(/Entropy\) does not connect/);
+    expect(msgs).toMatch(/does not connect to the Witch start/);
     expect(msgs).toMatch(/"Deadeye" is not a Witch ascendancy/);
     expect(msgs).toMatch(/Withering Touch" is a support gem/);
   });
@@ -152,9 +171,34 @@ describe('build validation', () => {
     b.stages[0].notes.push({ text: 'x', source: 'nobody', patch: '1.0.0', verified: false });
     expect(validate(b, tree).some((i) => /unknown source "nobody"/.test(i.msg))).toBe(true);
   });
-  it('stages are cumulative', () => {
-    const b = seed();
-    expect(passivesThrough(b, 2).length).toBe(b.stages.reduce((n, s) => n + s.passives.length, 0));
+  it('stages are cumulative, and refunds take passives away', () => {
+    const b = fixedPlan();
+    expect(passivesThrough(b, 1).length).toBe(16);
+    b.stages[1].refund = ['2254', '4748', '17973']; // Pure Energy and the two minion nodes past it
+    expect(passivesThrough(b, 1)).not.toContain('17973');
+    expect(passivesThrough(b, 1).length).toBe(13);
+    expect(validate(b, tree, gems).filter((i) => i.level === 'error')).toEqual([]);
+  });
+  it('refuses a refund the plan never took, and one that cuts the tree', () => {
+    const b = fixedPlan();
+    b.stages[1].refund = ['10192'];
+    expect(validate(b, tree).some((i) => /refunds 10192/.test(i.msg))).toBe(true);
+    b.stages[1].refund = ['51184']; // Raw Destruction holds up everything past it
+    expect(validate(b, tree).some((i) => /does not connect/.test(i.msg))).toBe(true);
+  });
+  it('tells the player what to refund once they reach that stage, and the game file hides it then', () => {
+    const b = fixedPlan();
+    b.stages[1].refund = ['2254', '4748', '17973'];
+    b.stages[1].levels = '16-32';
+    b.character!.passives = [...OLD_S1];
+    b.character!.level = 15;
+    expect(stageFor(b)).toBe(0);
+    expect(refundsDue(b)).toEqual([]);
+    b.character!.level = 16;
+    expect(refundsDue(b)).toEqual(['2254', '4748', '17973']);
+    const f = toBuildFile(b, tree, gems).file!;
+    const pure = f.passives.find((p) => p.id === tree.node('2254')!.gid)!;
+    expect(pure.level_interval).toEqual([1, 16]);
   });
 });
 

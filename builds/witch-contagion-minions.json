@@ -17,7 +17,7 @@
       "source": "brief"
     }
   ],
-  "summary": "Contagion spreads Essence Drain through packs while skeletons hold the line. By late Act 1 the minions carry: Skeletal Snipers lay gas, Flame Wall lights it, Skeletal Warriors stand in front.",
+  "summary": "Essence Drain and Contagion with skeletons through Act 1, then the Minion Army Infernalist from Maxroll: Raging Spirits, Skeletal Arsonists (later Vaal Guard spectres), the Demon Magus and Pain Offering, through to endgame. Every passive and gem is checked against the official tree and the 1.0 game files.",
   "character": {
     "name": "Tigg_Ole_Biddies",
     "platform": "PlayStation",
@@ -124,177 +124,1264 @@
   },
   "stages": [
     {
-      "id": "act1",
+      "id": "spread",
       "name": "Spread the rot",
-      "levels": "1–16",
+      "levels": "1–15",
       "passives": [
         "4739",
         "18845",
         "1755",
         "41965",
         "51184",
+        "22314",
+        "22821",
+        "3823",
         "29502",
         "36302",
         "47307",
         "2254",
         "4748",
-        "17973",
-        "22314",
-        "22821",
-        "3823"
+        "17973"
       ],
       "ascendancyNodes": [],
       "skills": [
         {
           "gem": "Contagion",
-          "supports": [],
-          "role": "Cast first on a pack"
+          "supports": [
+            "Unleash"
+          ],
+          "role": "Cast first on a pack, then Essence Drain the same enemy; both spread when it dies",
+          "source": "maxroll-army",
+          "note": "The guide runs Contagion with Unleash in Act 1 and drops it once Raging Spirits arrive"
         },
         {
           "gem": "Essence Drain",
-          "supports": [],
-          "role": "Then hit the same target; Contagion carries it"
+          "supports": [
+            "Withering Touch",
+            "Arcane Surge",
+            "Swift Affliction I"
+          ],
+          "role": "Main damage until Act 2",
+          "source": "game-data",
+          "note": "Not in the Maxroll guide (it doesn't use Essence Drain). Withering Touch and Arcane Surge are what you run now; Swift Affliction I is on the game's own recommended list for Essence Drain and fits your empty Dex support slot"
         },
         {
           "gem": "Skeletal Warrior",
-          "supports": [],
-          "role": "Front line"
+          "supports": [
+            "Last Gasp",
+            "Rage I"
+          ],
+          "role": "Front line",
+          "source": "maxroll-army",
+          "note": "The guide uses Last Gasp. Rage I (yours now) is on the game's recommended list for Skeletal Warrior; Sacrificial Lamb I is too, swap freely"
+        },
+        {
+          "gem": "Flame Wall",
+          "supports": [
+            "Arcane Surge",
+            "Rapid Casting I"
+          ],
+          "role": "Fire spell: every cast also summons Raging Spirits",
+          "source": "maxroll-army",
+          "note": "Guide: don't level Flame Wall past 5. You run Fortress I on it now, which is on the game's recommended list"
+        },
+        {
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Rapid Attacks I"
+          ],
+          "role": "Spirit gem from The King in the Mists",
+          "source": "maxroll-army",
+          "note": "Right-click its icon in the Skills panel to switch it on. Game text: fire spells you cast yourself also summon Raging Spirits"
         },
         {
           "gem": "Unearth",
-          "supports": [],
-          "role": "Extra bodies from corpses"
+          "supports": [
+            "Brutality I"
+          ],
+          "role": "Bone minions from corpses",
+          "source": "maxroll-army",
+          "note": "The guide runs Unearth with no supports in Act 1 and Brutality II from Act 2; your Brutality I is fine"
         }
       ],
-      "gear": [
-        {
-          "slot": "Weapon",
-          "text": "Any wand or staff with + to level of spell skills. Highest number wins."
-        }
-      ],
+      "gear": [],
       "notes": [
         {
-          "text": "Contagion, then Essence Drain on the same enemy, clears packs while the minions tank.",
+          "text": "Contagion first, then Essence Drain on the same enemy: when it dies both spread through the pack.",
           "source": "deadrabb1t",
           "patch": "1.0.0",
           "verified": false
         },
         {
-          "text": "Aiming Essence Drain on a controller is fiddly. Let Contagion do the spreading and aim at the biggest target.",
-          "source": "brief",
+          "text": "When you equip a Rattling Sceptre, summon one extra Skeletal Warrior with the extra Spirit (activate it with the \"+\" in the skill gem tab).",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "First Uncut Skill Gem (Level 3): Skeletal Arsonist. Remove the extra Skeletal Warrior to free Spirit for two Arsonists.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Uncut Spirit Gem (Level 4) from The King in the Mists: Raging Spirits.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Your passives here are the ones you have (14 at level 13). Stage II refunds six of them that the guide does not use.",
+          "source": "murkwood",
           "patch": "1.0.0",
           "verified": false
         }
       ]
     },
     {
-      "id": "act2",
-      "name": "Let the dead work",
-      "levels": "16–32",
+      "id": "army",
+      "name": "Raise the army",
+      "levels": "15–30",
       "passives": [
-        "45522",
-        "64046",
-        "22691",
-        "39037",
-        "11672",
+        "10192",
+        "60230",
+        "56935",
+        "34058",
+        "36286",
+        "14033",
+        "34553",
+        "3242",
+        "59636",
+        "59376",
+        "46358",
+        "30979",
+        "20718",
+        "13294",
+        "39990",
+        "44733",
+        "1433",
+        "95",
+        "8737",
+        "56284",
+        "1928",
+        "57710",
         "40783",
         "15358",
         "10320",
         "14548",
-        "59541",
-        "47177",
-        "39987",
-        "18913",
-        "12419",
-        "56063"
+        "3443",
+        "55180",
+        "63545",
+        "47155",
+        "17394",
+        "49088",
+        "59541"
       ],
-      "ascendancyNodes": [],
+      "ascendancyNodes": [
+        "23880",
+        "13174"
+      ],
       "skills": [
         {
-          "gem": "Skeletal Sniper",
-          "supports": [],
-          "role": "Main damage: gas clouds"
+          "gem": "Unearth",
+          "supports": [
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
         },
         {
-          "gem": "Flame Wall",
-          "supports": [],
-          "role": "Cast where the gas lands to ignite it"
+          "gem": "Volcano",
+          "supports": [
+            "Overabundance I",
+            "Arcane Surge"
+          ],
+          "source": "maxroll-army",
+          "note": "The guide warns Volcano is bugged in 1.0 (long cast time): use Flame Wall in its place until GGG fixes it, and don't level Flame Wall past 5"
         },
         {
           "gem": "Skeletal Warrior",
-          "supports": [],
-          "role": "Front line"
+          "supports": [
+            "Last Gasp",
+            "Fire Attunement"
+          ],
+          "source": "maxroll-army"
         },
         {
-          "gem": "Contagion",
-          "supports": [],
-          "role": "Packs"
+          "gem": "Skeletal Arsonist",
+          "supports": [
+            "Multishot II",
+            "Last Gasp",
+            "Elemental Armament II"
+          ],
+          "source": "maxroll-army"
         },
         {
-          "gem": "Essence Drain",
-          "supports": [],
-          "role": "Packs"
-        }
-      ],
-      "gear": [
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "source": "maxroll-army"
+        },
         {
-          "slot": "Armour",
-          "text": "Resistances before damage."
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Minion Splash I",
+            "Elemental Armament II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm"
+          ]
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Brutality II",
+            "Overabundance I"
+          ],
+          "source": "maxroll-army"
         }
       ],
+      "gear": [],
       "notes": [
         {
-          "text": "Skeletal Sniper at gem level 3 raises two Snipers.",
-          "source": "brief",
+          "text": "Switch from Essence Drain to the minion army here: Raging Spirits, Skeletal Arsonists and Unearth do the damage, Frost Bomb applies Exposure on rares and bosses.",
+          "source": "maxroll-army",
           "patch": "1.0.0",
           "verified": false
         },
         {
-          "text": "Flame Wall ignites the Snipers' gas clouds.",
-          "source": "brief",
+          "text": "First Uncut Support Gem (Level 2): Minion Splash I, into Raging Spirits.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "After your first Ascendancy trial take Vassal of K'Tash: socket Entangle and Thunderstorm into the Demon Magus, and level Entangle to 9 at most.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Golden Tomb side quest in The Lost City has a higher Uncut Spirit Gem: use it to level Raging Spirits. Get Ravenous Swarm with any extra Uncut Spirit Gem (drop an Arsonist if you need the Spirit).",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "First Lesser Jeweller's Orb goes on Raging Spirits.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Refunds cost gold. Points per stage are approximate: worked out from the guide's own tree sizes, not stated by it.",
+          "source": "murkwood",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ],
+      "refund": [
+        "29502",
+        "36302",
+        "47307",
+        "2254",
+        "4748",
+        "17973"
+      ]
+    },
+    {
+      "id": "offerings",
+      "name": "Demons and offerings",
+      "levels": "30–40",
+      "passives": [
+        "31238",
+        "48552",
+        "44495",
+        "50104",
+        "37594",
+        "8983",
+        "33612",
+        "40200",
+        "61842",
+        "33240",
+        "50483",
+        "45343",
+        "57021",
+        "8957",
+        "10742",
+        "41991",
+        "8357"
+      ],
+      "ascendancyNodes": [
+        "39470",
+        "17754"
+      ],
+      "skills": [
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Overabundance I",
+            "Arcane Surge",
+            "Rapid Casting I"
+          ],
+          "source": "maxroll-army",
+          "note": "The guide warns Volcano is bugged in 1.0 (long cast time): use Flame Wall in its place until GGG fixes it, and don't level Flame Wall past 5"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Sacrificial Lamb I",
+            "Last Gasp",
+            "Essence Harvest"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Arsonist",
+          "supports": [
+            "Multishot II",
+            "Feeding Frenzy I",
+            "Last Gasp"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Minion Splash I",
+            "Feeding Frenzy I"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Bonestorm"
+          ]
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Meat Shield II",
+            "Elemental Army"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy I",
+            "Rapid Attacks I"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy I",
+            "Brutality II",
+            "Overabundance I"
+          ],
+          "source": "maxroll-army"
+        }
+      ],
+      "gear": [],
+      "notes": [
+        {
+          "text": "Second Ascendancy trial: Loyal Hellhound.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Second Lesser Jeweller's Orb goes on Skeletal Arsonist. At level 35 add Bonestorm to the Demon Magus.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Pain Offering (needs an Uncut Skill Gem of level 5): cast on bosses and rares to buff your minions.",
+          "source": "maxroll-army",
           "patch": "1.0.0",
           "verified": false
         }
       ]
     },
     {
-      "id": "act3",
-      "name": "Choose a master",
-      "levels": "32–48",
+      "id": "vaal",
+      "name": "Vaal Guard",
+      "levels": "40–45",
       "passives": [
-        "47555",
-        "53697",
-        "3041",
-        "858",
-        "58387",
-        "52454",
-        "46604",
-        "2138",
-        "19240",
-        "46358",
-        "50423",
-        "38856",
-        "56090",
-        "59136",
-        "17729",
-        "56466"
+        "38972",
+        "28458",
+        "22393",
+        "1447",
+        "14945",
+        "61026",
+        "23382",
+        "9065"
       ],
       "ascendancyNodes": [],
-      "skills": [],
+      "skills": [
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Feeding Frenzy II",
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Arcane Surge",
+            "Rapid Casting I",
+            "Mobility"
+          ],
+          "source": "maxroll-army",
+          "note": "The guide warns Volcano is bugged in 1.0 (long cast time): use Flame Wall in its place until GGG fixes it, and don't level Flame Wall past 5"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Sacrificial Lamb I",
+            "Last Gasp",
+            "Essence Harvest"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy II",
+            "Minion Splash I"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Meat Shield II",
+            "Elemental Army",
+            "Danse Macabre"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Bonestorm"
+          ]
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy I",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Brutality II",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Bind Spectre",
+          "supports": [
+            "Feeding Frenzy I",
+            "Multishot II",
+            "Brutality II",
+            "Chaos Attunement"
+          ],
+          "source": "maxroll-army",
+          "role": "Vaal Guard spectres: bind the one that throws Explosive Grenades (32 Spirit)"
+        }
+      ],
       "gear": [],
       "notes": [
         {
-          "text": "First ascendancy points come from the Trial. Pick Infernalist for more minions or Lich for stronger chaos spells.",
-          "source": "brief",
+          "text": "End of Act 3, in Utzaal: you can replace the Arsonists with Vaal Guard spectres (Bind Spectre). Bind the one that throws Explosive Grenades; it costs 32 Spirit. Use the Arsonist supports on it. If it hurts performance, keep the Arsonists.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "acts56",
+      "name": "Acts 5 and 6",
+      "levels": "45–55",
+      "passives": [
+        "752",
+        "47420",
+        "64653",
+        "11048",
+        "52676",
+        "15782",
+        "53675",
+        "59498",
+        "54814",
+        "59093",
+        "4140",
+        "4725",
+        "49593",
+        "34493",
+        "17229",
+        "65328",
+        "48565",
+        "54964",
+        "23078",
+        "47168",
+        "6006",
+        "38105",
+        "44299",
+        "13769",
+        "2254",
+        "14666",
+        "9642",
+        "11672",
+        "48030",
+        "62436",
+        "3215",
+        "41372",
+        "6715",
+        "116"
+      ],
+      "ascendancyNodes": [
+        "7793",
+        "18348"
+      ],
+      "skills": [
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Feeding Frenzy II",
+            "Muster",
+            "Rage III",
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Arcane Surge",
+            "Rapid Casting I",
+            "Mobility"
+          ],
+          "source": "maxroll-army",
+          "note": "The guide warns Volcano is bugged in 1.0 (long cast time): use Flame Wall in its place until GGG fixes it, and don't level Flame Wall past 5"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Sacrificial Lamb I",
+            "Last Gasp",
+            "Essence Harvest"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy II",
+            "Minion Splash II",
+            "Muster"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Meat Shield II",
+            "Elemental Army",
+            "Danse Macabre"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Bonestorm"
+          ]
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy I",
+            "Rage III",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Bind Spectre",
+          "supports": [
+            "Feeding Frenzy I",
+            "Multishot II",
+            "Muster",
+            "Brutality II"
+          ],
+          "source": "maxroll-army",
+          "role": "Vaal Guard spectres: bind the one that throws Explosive Grenades (32 Spirit)"
+        },
+        {
+          "gem": "Skeletal Cleric",
+          "supports": [
+            "Last Gasp",
+            "Rapid Casting II",
+            "Meat Shield II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Rage III",
+            "Rapid Attacks II",
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        }
+      ],
+      "gear": [],
+      "notes": [
+        {
+          "text": "Cut Skeletal Clerics: they heal your other minions. Use one or two.",
+          "source": "maxroll-army",
           "patch": "1.0.0",
           "verified": false
         },
         {
-          "text": "1.0 lowered minion damage, mostly for Spectres and Tamed Beasts at high gem levels.",
-          "source": "brief",
+          "text": "Third Ascendancy trial: Altered Flesh. Use a Dousing Charm: all elemental damage can ignite you.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "This tree is the guide's respec for the rest of the campaign: refund what it lists, then take the new passives in order as you get points.",
+          "source": "maxroll-army",
           "patch": "1.0.0",
           "verified": false
         }
+      ],
+      "refund": [
+        "20718",
+        "13294",
+        "39990"
+      ]
+    },
+    {
+      "id": "early",
+      "name": "Early maps",
+      "levels": "55–75",
+      "passives": [
+        "28544",
+        "29432",
+        "4061",
+        "27491",
+        "36994",
+        "7424",
+        "11679",
+        "15885",
+        "22783",
+        "17501",
+        "54036",
+        "30720",
+        "56956",
+        "54632",
+        "36507",
+        "45918",
+        "8616",
+        "46819",
+        "14543",
+        "49512",
+        "517",
+        "39037",
+        "61042",
+        "54453",
+        "19006",
+        "39461",
+        "229",
+        "46365",
+        "29123",
+        "46628",
+        "40894",
+        "1218",
+        "61027",
+        "44098",
+        "34531"
+      ],
+      "ascendancyNodes": [
+        "8854",
+        "46644"
+      ],
+      "skills": [
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Arcane Surge",
+            "Rapid Casting II",
+            "Mobility"
+          ],
+          "source": "maxroll-army",
+          "note": "The guide warns Volcano is bugged in 1.0 (long cast time): use Flame Wall in its place until GGG fixes it, and don't level Flame Wall past 5"
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Sacrificial Lamb I",
+            "Last Gasp",
+            "Essence Harvest",
+            "Deathmarch"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Bind Spectre",
+          "supports": [
+            "Muster",
+            "Multishot II",
+            "Feeding Frenzy II",
+            "Brutality II",
+            "Chaos Attunement"
+          ],
+          "source": "maxroll-army",
+          "role": "Vaal Guard spectres: bind the one that throws Explosive Grenades (32 Spirit)"
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Danse Macabre",
+            "Meat Shield II",
+            "Efficiency II",
+            "Elemental Army"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Cleric",
+          "supports": [
+            "Rapid Casting II",
+            "Last Gasp",
+            "Essence Harvest",
+            "Meat Shield II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Muster",
+            "Feeding Frenzy II",
+            "Minion Splash II",
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [
+            "Loyalty"
+          ],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Bonestorm"
+          ]
+        },
+        {
+          "gem": "Raging Spirits",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy II",
+            "Muster",
+            "Minion Splash II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Rage III",
+            "Brutality II",
+            "Rapid Attacks II",
+            "Armour Demolisher II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Reaver",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy II",
+            "Muster",
+            "Rage III"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy I",
+            "Rage III",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Cursed Ground",
+            "Heightened Curse",
+            "Efficiency II",
+            "Prolonged Duration II"
+          ],
+          "source": "maxroll-army"
+        }
+      ],
+      "gear": [],
+      "notes": [
+        {
+          "text": "After the third trial, the guide respecs Loyal Hellhound into Beidat's Will (more Spirit, reserves 33% of Life). Take Loyal Hellhound again after the fourth trial (next stage).",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Curse: Elemental Weakness. Maxroll changes gems at level 60 here; the passives start at 55.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ],
+      "refund": [
+        "10192",
+        "60230",
+        "56935",
+        "34058",
+        "36286",
+        "14033",
+        "34553",
+        "59376",
+        "46358",
+        "30979",
+        "10742",
+        "41991",
+        "8357",
+        "38972",
+        "28458",
+        "22393",
+        "1447",
+        "61026",
+        "23078",
+        "39470",
+        "17754"
+      ]
+    },
+    {
+      "id": "mid",
+      "name": "Mid maps",
+      "levels": "75–85",
+      "passives": [
+        "42825",
+        "21404",
+        "4931",
+        "49455",
+        "13537",
+        "1447",
+        "22393",
+        "28458",
+        "38972",
+        "17378",
+        "61026",
+        "15408"
+      ],
+      "ascendancyNodes": [
+        "39470",
+        "17754"
+      ],
+      "skills": [
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Last Gasp",
+            "Sacrificial Lamb I",
+            "Essence Harvest",
+            "Deathmarch"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy I",
+            "Rage III",
+            "Rapid Attacks II",
+            "Chaos Attunement"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Bind Spectre",
+          "supports": [
+            "Muster",
+            "Multishot II",
+            "Feeding Frenzy II",
+            "Brutality II",
+            "Chaos Attunement"
+          ],
+          "source": "maxroll-army",
+          "role": "Vaal Guard spectres: bind the one that throws Explosive Grenades (32 Spirit)"
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Efficiency II",
+            "Cursed Ground",
+            "Heightened Curse",
+            "Prolonged Duration II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Danse Macabre",
+            "Efficiency II",
+            "Magnified Area II",
+            "Meat Shield II",
+            "Prolonged Duration II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Reaver",
+          "supports": [
+            "Tecrod's Revenge",
+            "Muster",
+            "Feeding Frenzy II",
+            "Minion Splash II",
+            "Rage III"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Cleric",
+          "supports": [
+            "Rapid Casting II",
+            "Last Gasp",
+            "Essence Harvest",
+            "Meat Shield II",
+            "Deathmarch"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Second Wind III",
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Rapid Casting II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Muster",
+            "Feeding Frenzy II",
+            "Rage III",
+            "Efficiency II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Brute",
+          "supports": [
+            "Last Gasp",
+            "Prolonged Duration II",
+            "Master's Will",
+            "Magnified Area II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [
+            "Loyalty"
+          ],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Bonestorm",
+            "Arc"
+          ]
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Rage III",
+            "Brutality II",
+            "Rapid Attacks II",
+            "Armour Demolisher II"
+          ],
+          "source": "maxroll-army"
+        }
+      ],
+      "gear": [],
+      "notes": [
+        {
+          "text": "Fourth Ascendancy trial: Minion Life and Loyal Hellhound again.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        },
+        {
+          "text": "Maxroll changes gems at level 80; the passives start at 75.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "name": "Late maps",
+      "levels": "85–100",
+      "passives": [
+        "10742",
+        "41991",
+        "8357",
+        "23078",
+        "34006",
+        "15809",
+        "31175",
+        "22331"
+      ],
+      "ascendancyNodes": [],
+      "skills": [
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [
+            "Last Gasp",
+            "Sacrificial Lamb I",
+            "Essence Harvest",
+            "Deathmarch",
+            "Meat Shield II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Summon Infernal Hound",
+          "supports": [
+            "Last Gasp",
+            "Feeding Frenzy II",
+            "Rage III",
+            "Rapid Attacks II",
+            "Chaos Attunement"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Bind Spectre",
+          "supports": [
+            "Muster",
+            "Feeding Frenzy II",
+            "Rage III",
+            "Brutality II",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army",
+          "role": "Vaal Guard spectres: bind the one that throws Explosive Grenades (32 Spirit)"
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Cursed Ground",
+            "Heightened Curse",
+            "Efficiency II",
+            "Prolonged Duration II",
+            "Ritualistic Curse"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Danse Macabre",
+            "Magnified Area II",
+            "Sacrificial Offering",
+            "Meat Shield II",
+            "Efficiency II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Reaver",
+          "supports": [
+            "Tecrod's Revenge",
+            "Muster",
+            "Feeding Frenzy II",
+            "Rage III",
+            "Rapid Attacks II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Cleric",
+          "supports": [
+            "Rapid Casting II",
+            "Last Gasp",
+            "Essence Harvest",
+            "Meat Shield II",
+            "Deathmarch"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Uhtred's Constellation",
+            "Rapid Casting II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Unearth",
+          "supports": [
+            "Muster",
+            "Feeding Frenzy II",
+            "Rage III",
+            "Efficiency II",
+            "Brutality II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Skeletal Brute",
+          "supports": [
+            "Master's Will",
+            "Prolonged Duration II",
+            "Last Gasp",
+            "Efficiency II",
+            "Magnified Area II"
+          ],
+          "source": "maxroll-army"
+        },
+        {
+          "gem": "Demon Magus",
+          "supports": [
+            "Loyalty"
+          ],
+          "source": "maxroll-army",
+          "casts": [
+            "Entangle",
+            "Thunderstorm",
+            "Arc",
+            "Bonestorm"
+          ]
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Rage III",
+            "Brutality II",
+            "Rapid Attacks II",
+            "Armour Demolisher II"
+          ],
+          "source": "maxroll-army"
+        }
+      ],
+      "gear": [],
+      "notes": [
+        {
+          "text": "Maxroll changes gems at level 92; the passives start at 85. Its \"Min-Max\" versions (Mageblood, +2 belt) are left out.",
+          "source": "maxroll-army",
+          "patch": "1.0.0",
+          "verified": false
+        }
+      ],
+      "refund": [
+        "50483",
+        "45343",
+        "57021",
+        "8957",
+        "46628",
+        "40894",
+        "1218",
+        "17378"
       ]
     }
   ],
@@ -315,29 +1402,63 @@
     },
     {
       "id": "player",
-      "title": "Your character screen, 13 Dec 2026",
-      "kind": "player"
+      "title": "Your character, from your photos (14 Dec 2026)",
+      "kind": "player",
+      "seen": "full",
+      "proof": "docs/research/passives-2026-12-14.png"
     },
     {
       "id": "brief",
-      "title": "Research brief",
+      "title": "Research brief (written from search results)",
       "kind": "guide",
       "url": "https://claude.ai/artifact/XgErPmk9sERoUvUWka3gNc",
-      "patch": "1.0.0"
+      "patch": "1.0.0",
+      "seen": "snippets"
     },
     {
       "id": "p4wnyhof",
       "title": "1.0 Minion Witch (Infernalist)",
       "kind": "guide",
       "author": "p4wnyhof",
-      "patch": "1.0.0"
+      "patch": "1.0.0",
+      "seen": "snippets"
     },
     {
       "id": "deadrabb1t",
       "title": "[1.0] ED Contagion Campaign Leveling Guide (Lich)",
       "kind": "guide",
       "author": "DEADRABB1T",
-      "patch": "1.0.0"
+      "patch": "1.0.0",
+      "seen": "snippets"
+    },
+    {
+      "id": "maxroll-army",
+      "title": "Minion Army Infernalist Leveling and Endgame (Maxroll)",
+      "kind": "guide",
+      "author": "Helm Breaker",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+      "patch": "1.0.0",
+      "seen": "data",
+      "read": "2026-12-14",
+      "proof": "docs/research/maxroll-pufby0g9.md"
+    },
+    {
+      "id": "game-data",
+      "title": "1.0 game files: gem tiers, descriptions and the game's own recommended supports",
+      "kind": "data",
+      "url": "https://github.com/repoe-fork/poe2",
+      "patch": "1.0.0",
+      "seen": "data",
+      "read": "2026-12-14",
+      "proof": "public/data/1.0.0/gems.json"
+    },
+    {
+      "id": "murkwood",
+      "title": "Claude's planning notes (how the guide was fitted to your character; not from a guide)",
+      "kind": "guide",
+      "patch": "1.0.0",
+      "seen": "full",
+      "read": "2026-12-14"
     }
   ],
   "updatedAt": "2026-12-14T06:20:35.075Z",
@@ -347,6 +1468,48 @@
       "at": "2026-12-14T09:14:34Z",
       "source": "screenshots",
       "summary": "Level 13 from the player's photos: stats, resistances, skill gem levels, support capacity (Str 2/3, Dex 0/1, Int 4/11). Supports matched against the game's own icons (docs/research/support-icons-2026-12-14.png); Brutality could be I or II (same icon), Arcane Surge and Fortress I fairly sure. Passives matched against the official tree (docs/research/passives-2026-12-14.png): 14 taken, Chaos Damage and Entropy are not taken."
+    }
+  ],
+  "uncut": [
+    {
+      "kind": "skill",
+      "level": 3,
+      "pick": "Skeletal Arsonist",
+      "action": "make",
+      "why": "First Uncut Skill Gem (Level 3) in the guide",
+      "source": "maxroll-army"
+    },
+    {
+      "kind": "spirit",
+      "level": 4,
+      "pick": "Raging Spirits",
+      "action": "make",
+      "why": "The Uncut Spirit Gem (Level 4) from The King in the Mists",
+      "source": "maxroll-army"
+    },
+    {
+      "kind": "support",
+      "level": 2,
+      "pick": "Minion Splash I",
+      "action": "make",
+      "why": "First Uncut Support Gem (Level 2), into Raging Spirits",
+      "source": "maxroll-army"
+    },
+    {
+      "kind": "spirit",
+      "level": 4,
+      "pick": "Ravenous Swarm",
+      "action": "make",
+      "why": "Any extra Uncut Spirit Gem once Raging Spirits is in",
+      "source": "maxroll-army"
+    },
+    {
+      "kind": "skill",
+      "level": 5,
+      "pick": "Pain Offering",
+      "action": "make",
+      "why": "Buffs minions on bosses and rares from Act 3",
+      "source": "maxroll-army"
     }
   ]
 }

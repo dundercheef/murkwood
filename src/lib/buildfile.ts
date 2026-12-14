@@ -1,4 +1,5 @@
 import type { Build, GemInfo } from './build';
+import { startLevel } from './build.ts';
 import type { Tree } from './tree';
 
 /**
@@ -24,7 +25,7 @@ const NAME_MAX = 40; // every exported name we've seen is cut at 40 characters
 /** Plain ASCII punctuation, like the real exports ("Level 1-13"); the game's font support is unknown. */
 const ascii = (t: string) => t.replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\u2026/g, '...');
 
-const fromLevel = (levels: string) => Math.max(1, Number(levels.match(/\d+/)?.[0] ?? 1));
+const fromLevel = startLevel;
 
 /**
  * Build the file, or say exactly why not. Nothing is guessed: a passive without a GGG id, a gem
@@ -36,12 +37,18 @@ export function toBuildFile(b: Build, tree: Tree, gems: GemInfo[]): { file?: Bui
   if (!cls) return { problems: [`Unknown class ${b.class}.`] };
 
   const passives: BuildFile['passives'] = [];
+  // a refunded passive is shown only until the stage that refunds it (level_interval's end)
+  const until = (id: string, si: number) => {
+    const j = b.stages.findIndex((s, k) => k > si && (s.refund ?? []).includes(id));
+    return j < 0 ? 100 : fromLevel(b.stages[j].levels);
+  };
   b.stages.forEach((s, si) => {
     s.passives.forEach((id, i) => {
       const gid = tree.node(id)?.gid;
       const name = tree.view(id, b.class)?.name ?? id;
       if (!gid) { problems.push(`Passive ${name} (${id}) has no game id in the ${tree.data.patch} data.`); return; }
-      passives.push({ id: gid, level_interval: [fromLevel(s.levels), 100], additional_text: `Stage ${ROMAN[si]}, step ${i + 1} of ${s.passives.length}: ${s.name}` });
+      const end = until(id, si);
+      passives.push({ id: gid, level_interval: [fromLevel(s.levels), end], additional_text: `Stage ${ROMAN[si]}, step ${i + 1} of ${s.passives.length}: ${s.name}${end < 100 ? `. Refund at level ${end}` : ''}` });
     });
   });
 

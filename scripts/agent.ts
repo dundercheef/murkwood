@@ -68,11 +68,13 @@ switch (cmd) {
       if (only >= 0 && i !== only) return;
       const total = passivesThrough(b, i).length;
       console.log(`\n${i + 1}. ${s.name} (levels ${s.levels}) +${s.passives.length} points, ${total} total`);
+      if (s.refund?.length) console.log(`   refund first: ${s.refund.map((id) => `${tree.view(id, b.class, asc)?.name} (#${id})`).join(', ')}`);
+      if (s.ascendancyNodes.length) console.log(`   ascendancy: ${s.ascendancyNodes.map((id) => `${tree.view(id, b.class, asc)?.name} (#${id})`).join(', ')}`);
       s.passives.forEach((id, k) => {
         const n = tree.view(id, b.class, asc)!;
         console.log(`   ${String(k + 1).padStart(2)}. ${n.name}${n.kind !== 'normal' ? ` [${n.kind}]` : ''}  ${n.stats.join('; ')}  (#${id})`);
       });
-      for (const sk of s.skills) console.log(`   skill: ${sk.gem}${sk.supports.length ? ' + ' + sk.supports.join(', ') : ''}${sk.role ? ` (${sk.role})` : ''}`);
+      for (const sk of s.skills) console.log(`   skill: ${sk.gem}${sk.supports.length ? ' + ' + sk.supports.join(', ') : ''}${sk.casts?.length ? ' casting ' + sk.casts.join(', ') : ''}${sk.role ? ` (${sk.role})` : ''}${sk.source ? ` [${sk.source}]` : ''}`);
       for (const n of s.notes) console.log(`   note${n.verified ? '' : ' (unverified)'}: ${n.text} [${n.source}, ${n.patch}]`);
     });
     break;
