@@ -50,7 +50,7 @@ export interface Character {
     str: number; dex: number; int: number;
     res: { fire: number; cold: number; lightning: number; chaos: number };
   };
-  skills: { gem: string; level: number; weaponSet?: 1 | 2 }[];
+  skills: { gem: string; level: number; weaponSet?: 1 | 2; supports?: string[] }[];
   supportSlots: { str: [number, number]; dex: [number, number]; int: [number, number] };
   passives: string[];
 }

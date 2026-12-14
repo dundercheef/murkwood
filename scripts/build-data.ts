@@ -203,6 +203,22 @@ if (existsSync(join(GAME, 'data/skill_gems.json'))) {
     if (e.recommended_supports?.length) g.recommends = e.recommended_supports.map(label).filter(Boolean);
   }
   if (missing.length) console.warn('gems not in game data:', missing.join(', '));
+  // gems the game has that PoB2 doesn't list yet (e.g. Bind Spectre); placeholders are skipped
+  const have = new Set(gems.map((g) => g.id));
+  const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  for (const [id, e] of Object.entries(sg)) {
+    const name = label(id);
+    if (have.has(id) || !name || name === 'Coming Soon' || e.crafting_level <= 0) continue;
+    const w = e.requirement_weights ?? {};
+    const t = types(e);
+    gems.push({ name, id, type: e.gem_type === 'support' ? 'Support' : t.includes('Spell') ? 'Spell' : t.includes('Minion') ? 'Minion' : 'Skill',
+      tags: (e.tags ?? []).filter((x: string) => !['intelligence', 'strength', 'dexterity', 'grants_active_skill', 'support'].includes(x)).map(cap),
+      support: e.gem_type === 'support', req: { str: w.strength ?? 0, dex: w.dexterity ?? 0, int: w.intelligence ?? 0 },
+      tier: e.crafting_level, inGame: true, gameOnly: true, color: e.color, kind: e.gem_type,
+      uncut: e.gem_type === 'support' ? 'support' : t.includes('Buff') && t.includes('Persistent') ? 'spirit' : 'skill',
+      recommends: e.recommended_supports?.map(label).filter(Boolean) });
+  }
+  gems.sort((a, b) => a.name.localeCompare(b.name));
   const c = sh('git log -1 "--format=%H|%cI"', GAME).split('|');
   gameMeta = { repo: GAME_REPO, commit: c[0], date: c[1], checked: gems.length - missing.length, missing };
 }

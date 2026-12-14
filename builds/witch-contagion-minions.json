@@ -49,7 +49,11 @@
       },
       {
         "gem": "Skeletal Warrior",
-        "level": 3
+        "level": 3,
+        "supports": [
+          "Rage I",
+          "Sacrificial Lamb I"
+        ]
       },
       {
         "gem": "Chaos Bolt",
@@ -62,7 +66,10 @@
       },
       {
         "gem": "Unearth",
-        "level": 4
+        "level": 4,
+        "supports": [
+          "Brutality I"
+        ]
       },
       {
         "gem": "Contagion",
@@ -70,11 +77,18 @@
       },
       {
         "gem": "Essence Drain",
-        "level": 5
+        "level": 5,
+        "supports": [
+          "Arcane Surge",
+          "Withering Touch"
+        ]
       },
       {
         "gem": "Flame Wall",
-        "level": 3
+        "level": 3,
+        "supports": [
+          "Fortress I"
+        ]
       }
     ],
     "supportSlots": {
@@ -98,8 +112,14 @@
       "41965",
       "51184",
       "22314",
-      "45522",
-      "64046"
+      "22821",
+      "3823",
+      "29502",
+      "36302",
+      "47307",
+      "2254",
+      "4748",
+      "17973"
     ]
   },
   "stages": [
@@ -326,7 +346,7 @@
     {
       "at": "2026-12-14T09:14:34Z",
       "source": "screenshots",
-      "summary": "Level 13 from the player's photos: stats, resistances, skill gem levels, support capacity (Str 2/3, Dex 0/1, Int 4/11). Support gem names and passives not read: icons and tree photo not legible enough."
+      "summary": "Level 13 from the player's photos: stats, resistances, skill gem levels, support capacity (Str 2/3, Dex 0/1, Int 4/11). Supports matched against the game's own icons (docs/research/support-icons-2026-12-14.png); Brutality could be I or II (same icon), Arcane Surge and Fortress I fairly sure. Passives matched against the official tree (docs/research/passives-2026-12-14.png): 14 taken, Chaos Damage and Entropy are not taken."
     }
   ]
 }
