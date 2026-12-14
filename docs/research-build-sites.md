@@ -14,10 +14,10 @@ How a build gets into the game:
 - **PC / Steam Deck:** drop the file in `Documents\My Games\Path of Exile 2\BuildPlanner`.
 - **Any platform, via your account:** upload the file at `pathofexile2.com/my-account/builds/upload`,
   or subscribe to a guide on a site that publishes to GGG. Recent guides say subscriptions and uploads show
-  up in the planner on **PS5 and Xbox** too. **Unverified for PlayStation**; one older source says PC only.
+  up in the planner on **PS5 and Xbox** too. **Confirmed on the player's PS5** (2026-12-14); one older source said PC only.
   Subscriptions follow the author's later edits; an uploaded file has to be uploaded again after changes.
   2026-12-14: the player uploaded our exported Rotting Host file at pathofexile2.com and the site accepted
-  it. Whether it then shows in the PS5 planner: not yet checked.
+  it, and the build showed in the Build Planner on the player's PS5.
 
 The format (from GGG's docs as quoted by PraedythXIV/poe2-build-converter, MIT, read 2026-12-14):
 ```
@@ -44,7 +44,7 @@ The format (from GGG's docs as quoted by PraedythXIV/poe2-build-converter, MIT, 
   (Lua keeps the later one, `.../SkillGemSkeletalSniper`, which real PoB exports also use); Unearth and Mana
   Drain really are `Metadata/Items/Gem/...` (singular); Skeletal Warrior is `...SkeletalWarriorWeaponSkill`.
 - Real files keep names to 40 characters and use plain ASCII; ours does too.
-- Still unconfirmed: whether the uploaded file shows up in the PS5 Build Planner, and whether the planner
+- Confirmed: the uploaded file shows up in the PS5 Build Planner. Still unconfirmed: whether the planner
   treats `level_interval` exactly as "from this level on". Only the game can confirm these.
 
 ## Mobalytics
@@ -70,7 +70,7 @@ The format (from GGG's docs as quoted by PraedythXIV/poe2-build-converter, MIT, 
   tree. Our app takes gem names and tags from it.
 
 ## What this means for us
-1. **Export our plan as a `.build` file** the player uploads once at pathofexile2.com. If it works on PS5,
+1. **Export our plan as a `.build` file** the player uploads once at pathofexile2.com. It works on PS5, so
    the game itself highlights the next passive while playing and tracks progress: the "sync with the game"
    that was asked for, without OAuth. Stage levels become `level_interval`s, our notes become
    `additional_text`.

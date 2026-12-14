@@ -4,7 +4,7 @@ import type { GameData } from '../lib/data';
 import { toBuildFile, serializeBuildFile, buildFileName } from '../lib/buildfile';
 
 // Puts the plan in the game's own Build Planner: download a .build file, upload it to the account.
-// The upload route reaches consoles per recent guides; not yet confirmed on this player's PS5.
+// The upload route reaches consoles: confirmed on the player's PS5 on 2026-12-14.
 
 const SENT = 'poe2.buildfile.sent'; // the last downloaded file's text, hashed, per build id
 const hash = (t: string) => { let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0; return String(h); };
@@ -58,7 +58,7 @@ export function GameSheet({ data, build, onClose }: { data: GameData; build: Bui
               </ol>
               {done && <p className="muted">Saved as {buildFileName(file)} in your downloads.</p>}
               {changed && !done && <p style={{ color: 'var(--gold)' }}>The plan changed since you last downloaded it. Upload the new file to replace the old one.</p>}
-              <p className="muted small">Guides say uploaded builds reach PC, PS5 and Xbox; that isn't confirmed for your account yet, so tell Claude if it doesn't show up. Upload again whenever the plan changes; your progress the game tracks by itself.</p>
+              <p className="muted small">Uploaded builds show in the game's Build Planner on PC and consoles (checked on PS5). Upload again whenever the plan changes; your progress the game tracks by itself.</p>
             </>
           )}
         </div>

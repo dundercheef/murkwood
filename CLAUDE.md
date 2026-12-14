@@ -54,7 +54,7 @@ In a normal session, "update from screenshots" means: do the same steps by hand 
 Passive ids are the tree export's `id` (`gid` in our snapshot); gem ids are PoB2's `gameId`, copied verbatim
 (mixed `Gem/`/`Gems/` spelling is real; Gems.lua repeats some keys and the later entry wins). It refuses to
 export rather than guess. Verified 2026-12-14 against the extracted 1.0 game data (repoe-fork/poe2) and real
-Mobalytics exports; whether uploads reach the player's PS5 is not yet confirmed. Details:
+Mobalytics exports; an uploaded file shows in the Build Planner on the player's PS5 (confirmed 2026-12-14). Details:
 `docs/research-build-sites.md`.
 
 ## After each 1.0.x patch
