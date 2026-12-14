@@ -17,7 +17,7 @@ export interface BuildFile {
   skills: { id: string; level_interval?: Interval; additional_text?: string; support_skills?: { id: string; level_interval?: Interval }[] }[];
 }
 
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const NAME_MAX = 40; // every exported name we've seen is cut at 40 characters
 
 /** "1–16" -> 1. Unknown -> 1 (shown from the start rather than never). */
@@ -84,7 +84,7 @@ export function toBuildFile(b: Build, tree: Tree, gems: GemInfo[]): { file?: Bui
   const stagesText = b.stages.map((s, i) => `${ROMAN[i]}. ${s.name} (levels ${s.levels}, ${s.passives.length} points)`).join('\n');
   const file: BuildFile = {
     name: `${b.title} - ${b.class}`.slice(0, NAME_MAX),
-    author: 'Rotting Host',
+    author: 'Murkwood',
     description: `${b.summary}\n\n${stagesText}${b.ascendancy ? '' : '\n\nAscendancy not chosen yet.'}\nPatch ${b.patch}. Not affiliated with Grinding Gear Games.`,
     ...(ascendancy ? { ascendancy } : {}),
     passives,

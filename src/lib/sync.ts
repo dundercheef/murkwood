@@ -12,7 +12,12 @@ const DEFAULTS: SyncSettings = {
   token: '',
 };
 
-export const loadSettings = (): SyncSettings => ({ ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') });
+export const loadSettings = (): SyncSettings => {
+  const s: SyncSettings = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') };
+  // the repo was renamed (poe2-build-app -> murkwood): settings saved under the old name follow it
+  if (s.repo === 'poe2-build-app' && DEFAULTS.repo !== s.repo) s.repo = DEFAULTS.repo;
+  return s;
+};
 export const saveSettings = (s: SyncSettings) => localStorage.setItem(KEY, JSON.stringify(s));
 
 interface Cached { build: Build; sha: string | null; dirty: boolean }
@@ -79,6 +84,17 @@ export async function listInbox(s: SyncSettings): Promise<InboxBatch[]> {
     return { name: d.name, files: files.map(({ name, path, sha }) => ({ name, path, sha })) };
   }));
 }
+
+/** Build ids in the repo's builds/ folder (ones made on another device show up here). */
+export async function listBuilds(s: SyncSettings): Promise<string[]> {
+  const r = await api(s, `contents/builds?ref=${encodeURIComponent(s.branch)}`);
+  if (r.status === 404) return [];
+  if (!r.ok) throw new SyncError(r.status, explain(r.status, s));
+  return (await r.json() as { name: string; type: string }[]).filter((f) => f.type === 'file' && f.name.endsWith('.json')).map((f) => f.name.slice(0, -5));
+}
+
+/** Builds cached on this device. */
+export const cachedBuilds = (): Cached[] => Object.keys(localStorage).filter((k) => k.startsWith('poe2.build.')).map((k) => JSON.parse(localStorage.getItem(k)!)).filter((c) => c?.build?.id);
 
 /** Create one file (base64 content) with its own commit. */
 export async function putFile(s: SyncSettings, path: string, base64: string, message: string): Promise<void> {

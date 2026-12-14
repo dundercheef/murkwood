@@ -18,8 +18,10 @@ const newer = (a: Build, b: Build) => a.updatedAt > b.updatedAt;
 
 export function useBuild(id: string) {
   const start = (): { build: Build; sha: string | null; dirty: boolean } => {
-    const shipped = BUNDLED.find((b) => b.id === id)!;
+    // a build shipped with the app, or one made on a device (App only opens ids that exist here)
+    const shipped = BUNDLED.find((b) => b.id === id);
     const c = readCache(id);
+    if (!shipped) return c ?? { build: BUNDLED[0], sha: null, dirty: false };
     return c && (c.dirty || newer(c.build, shipped)) ? c : { build: shipped, sha: null, dirty: false };
   };
   const [state, setState] = useState(start);
@@ -27,7 +29,16 @@ export function useBuild(id: string) {
   const ref = useRef(state);
   ref.current = state;
 
-  const refresh = useCallback(async () => {
+  // one refresh at a time: several callers (open, focus, online, the screenshot poll) can fire together,
+  // and overlapping ones would create a new build twice or race their pushes into false conflicts
+  const inflight = useRef<Promise<void> | null>(null);
+  const refresh = useCallback(() => {
+    if (!inflight.current) inflight.current = refreshOnce().finally(() => { inflight.current = null; });
+    return inflight.current;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id]);
+
+  const refreshOnce = async () => {
     const s = loadSettings();
     setSync({ kind: 'syncing' });
     try {
@@ -47,12 +58,18 @@ export function useBuild(id: string) {
       }
       setSync(s.token ? { kind: 'synced', at: new Date().toISOString() } : { kind: 'local' });
     } catch (e) {
+      // a build made on this device that GitHub hasn't seen yet: create it
+      if (s.token && e instanceof SyncError && e.status === 404 && ref.current.build.id === id) {
+        const cur = ref.current;
+        const res = await push(s, cur.build, null, `new build ${cur.build.title}`).catch(() => null);
+        if (res?.ok) { const next = { build: cur.build, sha: res.sha, dirty: false }; writeCache(id, next); setState(next); setSync({ kind: 'synced', at: new Date().toISOString() }); return; }
+      }
       // no token: there is nothing to sync, so an unreachable repo is not "offline"
       if (!s.token) setSync({ kind: 'local' });
       else if (e instanceof SyncError) setSync({ kind: 'error', message: e.message });
       else setSync({ kind: 'offline', pending: ref.current.dirty });
     }
-  }, [id]);
+  };
 
   useEffect(() => {
     refresh();

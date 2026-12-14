@@ -6,13 +6,18 @@
 //   npm run agent -- find <text> [class]         search node names and stats
 //   npm run agent -- route <build> <stage#> <node id or exact name>...
 //                                                append the fewest-points path to each target
-//   npm run agent -- unroute <build> <stage#> <node id>   drop a node (and anything cut off after it)
+//   npm run agent -- unroute <build> <node id or name>    drop a node (and anything cut off after it)
+//   npm run agent -- new "<title>" <Class> "<character>" [platform] [level]   start a build for any class
+//   npm run agent -- stage <build> add | <n> "<name>" [levels]                add or rename a stage
+//   npm run agent -- classes                    playable classes, start nodes, ascendancies
+//   npm run agent -- atlas                      regenerate docs/tree-reference.md (the whole tree, for planning)
 //   npm run agent -- own <build> <node id or exact name>...  mark passives the player has actually taken
 //   npm run agent -- inbox                       list screenshot batches waiting in inbox/
 //   npm run agent -- buildfile <build> [out]     write the in-game Build Planner .build file
 
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { Tree } from '../src/lib/tree.ts';
+import { routeTo, unroute, newBuild, blankStage, nextLevels } from '../src/lib/plan.ts';
 import { toBuildFile, serializeBuildFile, buildFileName } from '../src/lib/buildfile.ts';
 import { validate, passivesThrough, type Build, type GemInfo } from '../src/lib/build.ts';
 
@@ -73,7 +78,7 @@ switch (cmd) {
     break;
   }
   case 'find': {
-    const [q, cls = 'Witch'] = args;
+    const [q, cls] = args; // class-aware names when a class is given (the Witch sees some nodes renamed)
     for (const { id, node } of tree.search(q, cls, 25)) console.log(`#${id}  ${node.name} [${node.kind}${node.asc ? ' ' + node.asc : ''}]  ${node.stats.join('; ')}`);
     break;
   }
@@ -81,14 +86,10 @@ switch (cmd) {
     const [id, stageNo, ...targets] = args;
     const b = load(id);
     const si = Number(stageNo) - 1;
-    const st = b.stages[si];
-    if (!st) throw new Error(`No stage ${stageNo}`);
+    if (!b.stages[si]) throw new Error(`No stage ${stageNo}`);
     for (const t of targets) {
-      const target = resolve(t, b.class);
-      const owned = [tree.cls(b.class)!.startNode!, ...passivesThrough(b, b.stages.length - 1)];
-      const p = tree.path(owned, target);
-      if (!p) throw new Error(`${t} is not reachable`);
-      st.passives.push(...p);
+      const p = routeTo(b, tree, si, resolve(t, b.class));
+      if (!p) throw new Error(`${t} is not reachable on the main tree`);
       console.log(`+${p.length}: ${p.map((n) => tree.view(n, b.class)!.name).join(' > ')}`);
     }
     save(id, b);
@@ -96,15 +97,84 @@ switch (cmd) {
     break;
   }
   case 'unroute': {
-    const [id, stageNo, node] = args;
+    const [id, , node] = args.length === 3 ? args : [args[0], '', args[1]]; // stage# optional, kept for old habits
     const b = load(id);
-    const st = b.stages[Number(stageNo) - 1];
-    st.passives = st.passives.filter((n) => n !== node);
-    const start = tree.cls(b.class)!.startNode!;
-    const cut = new Set(tree.disconnected(start, passivesThrough(b, b.stages.length - 1)));
-    for (const s of b.stages) s.passives = s.passives.filter((n) => !cut.has(n));
-    console.log(`removed ${node}${cut.size ? ` and ${cut.size} cut-off nodes` : ''}`);
+    const gone = unroute(b, tree, resolve(node, b.class));
+    console.log(`removed ${gone.length} node(s): ${gone.map((n) => tree.view(n, b.class)!.name).join(', ')}`);
     save(id, b);
+    break;
+  }
+  case 'new': {
+    // new "<title>" <Class> "<character>" [platform] [level]
+    const [title, cls, who, platform = 'PlayStation', level = '1'] = args;
+    const c = tree.cls(cls ?? '');
+    if (!title || !c?.playable) throw new Error(`usage: new "<title>" <Class> "<character>" [platform] [level]; classes: ${tree.data.classes.filter((x) => x.playable).map((x) => x.name).join(', ')}`);
+    const b = newBuild({ title, className: c.name, character: who ?? title, platform, level: Number(level), patch: PATCH });
+    save(b.id, b);
+    console.log(`made ${file(b.id)} (${c.name})`);
+    break;
+  }
+  case 'stage': {
+    // stage <build> add | stage <build> <n> "<name>" [levels]
+    const [id, n, name, levels] = args;
+    const b = load(id);
+    if (n === 'add') b.stages.push(blankStage(b.stages.length + 1, nextLevels(b)));
+    else { const st = b.stages[Number(n) - 1]; if (!st) throw new Error(`No stage ${n}`); if (name) st.name = name; if (levels) st.levels = levels; }
+    save(id, b);
+    console.log(b.stages.map((s, i) => `${i + 1}. ${s.name} (${s.levels}, ${s.passives.length} points)`).join('\n'));
+    break;
+  }
+  case 'atlas': {
+    // docs/tree-reference.md: the whole tree in one place, generated from the patch data (never by hand)
+    const N = tree.data.nodes;
+    const playable = tree.data.classes.filter((c) => c.playable);
+    const starts = [...new Map(playable.map((c) => [c.startNode!, playable.filter((x) => x.startNode === c.startNode).map((x) => x.name)])).entries()];
+    const dist = new Map<string, Map<string, number>>();
+    for (const [st] of starts) {
+      const d = new Map([[st, 0]]), q = [st];
+      for (let i = 0; i < q.length; i++) for (const nb of tree.adj.get(q[i]) ?? []) {
+        const n = N[nb];
+        if (d.has(nb) || !n || n.asc || n.kind === 'mastery' || n.kind === 'classStart') continue;
+        d.set(nb, d.get(q[i])! + 1); q.push(nb);
+      }
+      dist.set(st, d);
+    }
+    const cell = (s: string) => s.replace(/\|/g, '/').replace(/\n/g, ' ');
+    const head = `| Node | Name | Stats | ${starts.map(([, cs]) => cs.join('/')).join(' | ')} |\n|---|---|---|${starts.map(() => '---:').join('|')}|`;
+    const row = (id: string) => `| ${id} | ${cell(N[id].name)} | ${cell(N[id].stats.join('; '))} | ${starts.map(([st]) => dist.get(st)!.get(id) ?? '').join(' | ')} |`;
+    const ids = (k: string) => Object.keys(N).filter((id) => N[id].kind === k && !N[id].asc && tree.isMainTree(id)).sort((a, b) => N[a].name.localeCompare(N[b].name));
+    const out: string[] = [
+      `# Passive tree reference, patch ${tree.data.patch}`,
+      '',
+      `Generated by \`npm run agent -- atlas\` from GGG's export (${tree.data.source.commit.slice(0, 7)}, "${tree.data.source.message}"). Do not edit by hand; regenerate after a patch.`,
+      'Numbers after the stats are the points from each starting area (fewest passives to reach it, as the game paths). Classes that share a start share a column.',
+      'Some classes and ascendancies see certain nodes under other names; those are listed at the end. Always check a node for a class with `npm run agent -- find "<name>" <Class>`.',
+      '',
+      '## Starting areas',
+      ...starts.map(([st, cs]) => `- ${cs.join(' and ')}: start node #${st}`),
+      '',
+      `## Keystones (${ids('keystone').length})`, '', head, ...ids('keystone').map(row), '',
+      `## Notables (${ids('notable').length})`, '', head, ...ids('notable').map(row), '',
+      '## Ascendancies',
+    ];
+    for (const c of playable) for (const a of c.ascendancies.filter((x) => tree.ascStart(x.id))) {
+      const an = Object.keys(N).filter((id) => N[id].asc === a.id && N[id].kind !== 'ascStart').sort((x, y) => (N[y].kind === 'notable' ? 1 : 0) - (N[x].kind === 'notable' ? 1 : 0) || N[x].name.localeCompare(N[y].name));
+      out.push('', `### ${c.name}: ${a.name} (${a.id})`, '', '| Node | Name | Kind | Stats |', '|---|---|---|---|',
+        ...an.map((id) => { const v = tree.view(id, c.name, a.id)!; return `| ${id} | ${cell(v.name)} | ${v.kind} | ${cell(v.stats.join('; '))} |`; }));
+    }
+    out.push('', '## Renamed for a class or ascendancy', '', '| For | Node | Base name | Their name | Their stats |', '|---|---|---|---|---|');
+    for (const [who, m] of Object.entries(tree.data.overrides)) for (const [id, o] of Object.entries(m)) {
+      out.push(`| ${who} | ${id} | ${cell(N[id]?.name ?? '?')} | ${cell(o.name)} | ${cell(o.stats.join('; '))} |`);
+    }
+    writeFileSync('docs/tree-reference.md', out.join('\n') + '\n');
+    console.log(`wrote docs/tree-reference.md: ${ids('keystone').length} keystones, ${ids('notable').length} notables, ${starts.length} starting areas`);
+    break;
+  }
+  case 'classes': {
+    for (const c of tree.data.classes.filter((x) => x.playable)) {
+      const asc = c.ascendancies.filter((a) => tree.ascStart(a.id)).map((a) => `${a.name} (${a.id})`);
+      console.log(`${c.name}: start #${c.startNode}; ascendancies ${asc.join(', ')}`);
+    }
     break;
   }
   case 'own': {
@@ -135,5 +205,5 @@ switch (cmd) {
     break;
   }
   default:
-    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 14).join('\n'));
+    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 18).join('\n'));
 }

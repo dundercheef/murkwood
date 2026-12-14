@@ -32,6 +32,16 @@ jobs:
           for d in $(ls -d inbox/*/ 2>/dev/null | sort); do
             if [ -f "${d}note.md" ] && [ ! -f "${d}failed.md" ]; then echo "dir=${d%/}" >> "$GITHUB_OUTPUT"; break; fi
           done
+          # which build: the app writes "Build: <id>" into note.md (older batches: the first build)
+          d=$(grep -m1 '^dir=' "$GITHUB_OUTPUT" | cut -d= -f2)
+          if [ -n "$d" ]; then
+            id=$(grep -m1 '^Build: ' "$d/note.md" | sed 's/^Build: //' | tr -cd 'a-z0-9-')
+            if ! { [ -n "$id" ] && [ -f "builds/$id.json" ]; }; then
+              # no usable id: only safe when there is a single build; otherwise fail the batch visibly
+              if [ "$(ls builds/*.json | wc -l)" -eq 1 ]; then id=$(basename builds/*.json .json); else echo "note.md names no known build"; exit 1; fi
+            fi
+            echo "build=$id" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Claude reads the screenshots
         if: steps.batch.outputs.dir != ''
@@ -43,16 +53,16 @@ jobs:
             --max-turns 60
             --allowedTools "Read,Edit,Write,Glob,Grep,Bash(npm run agent:*)"
           prompt: |
-            You are updating a Path of Exile 2 player's build file from screenshots they took on PlayStation.
+            You are updating a Path of Exile 2 player's build file from screenshots they took in game.
             Read CLAUDE.md first. The screenshots and the player's note are in ${{ steps.batch.outputs.dir }}/.
-            Read every image and note.md. The build file is builds/witch-contagion-minions.json.
+            Read every image and note.md. The build file is builds/${{ steps.batch.outputs.build }}.json. Its `class` field is the character's class.
 
             Update ONLY the `character` object, from what is clearly visible:
             - level, act, zone, stats (life, es, mana, spirit, str/dex/int, resistances), skills (gem names and
               levels, weaponSet 2 if shown under weapon set II), supportSlots, platform stays.
             - passives: for allocated nodes you can identify, look them up with
-              `npm run agent -- find "<name>" Witch`, then add them with
-              `npm run agent -- own witch-contagion-minions <id> ...` (it refuses nodes that don't connect).
+              `npm run agent -- find "<name>" <the build's class>`, then add them with
+              `npm run agent -- own ${{ steps.batch.outputs.build }} <id> ...` (it refuses nodes that don't connect).
               Only add a node when its name or position is unmistakable. Never guess between two nodes.
             - If an ascendancy is shown as chosen, set top-level `ascendancy` to that exact name.
             Set character.asOf to today's date (YYYY-MM-DD) and character.source to "screenshots".

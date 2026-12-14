@@ -52,13 +52,13 @@ export function GameSheet({ data, build, onClose }: { data: GameData; build: Bui
                 </li>
                 <li>
                   On <a href="https://pathofexile2.com/my-account/builds" target="_blank" rel="noreferrer">pathofexile2.com, My Account, Builds</a>,
-                  signed in with the account your PlayStation uses: upload it.
+                  signed in with the account {build.character?.platform && build.character.platform !== 'PC' ? `your ${build.character.platform} uses` : 'you play on'}: upload it.
                 </li>
                 <li>In game, open the Build Planner and pick <b>{file.name}</b>.</li>
               </ol>
               {done && <p className="muted">Saved as {buildFileName(file)} in your downloads.</p>}
               {changed && !done && <p style={{ color: 'var(--gold)' }}>The plan changed since you last downloaded it. Upload the new file to replace the old one.</p>}
-              <p className="muted small">Guides say uploaded builds reach PS5; that isn't confirmed for your account yet, so tell Claude if it doesn't show up. Upload again whenever the plan changes; your progress the game tracks by itself.</p>
+              <p className="muted small">Guides say uploaded builds reach PC, PS5 and Xbox; that isn't confirmed for your account yet, so tell Claude if it doesn't show up. Upload again whenever the plan changes; your progress the game tracks by itself.</p>
             </>
           )}
         </div>

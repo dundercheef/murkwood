@@ -1,17 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GameData } from '../lib/data';
 import { passivesThrough, whereNext, type Build } from '../lib/build';
+import { routeTo, unroute } from '../lib/plan';
 import { TreeRenderer, type Paint } from '../tree/renderer';
 
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const KIND: Record<string, string> = {
   normal: 'Passive', attribute: 'Attribute Passive', notable: 'Notable Passive', keystone: 'Keystone',
   jewel: 'Jewel Socket', ascStart: 'Ascendancy', classStart: 'Class Start', mastery: '',
 };
 
-export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
+export function TreeScreen({ data, build, stage, setStage, onSetOwned, onEditPlan }: {
   data: GameData; build: Build; stage: number; setStage: (i: number) => void;
   onSetOwned: (ids: string[], what: string) => void;
+  onEditPlan: (what: string, fn: (b: Build) => Build) => void;
 }) {
   const { tree } = data;
   const wrap = useRef<HTMLDivElement>(null);
@@ -193,6 +195,25 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
   const sel = selected ? tree.view(selected, build.class, ascId) : undefined;
   const selStage = selected ? build.stages.findIndex((s) => s.passives.includes(selected)) : -1;
   const selStep = selStage >= 0 ? build.stages[selStage].passives.indexOf(selected!) + 1 : 0;
+  // planning: the fewest points from the whole plan to the tapped passive, added to the stage on screen
+  const inPlan = !!selected && plan.has(selected);
+  const planPath = useMemo(() => selected && !plan.has(selected) && tree.isMainTree(selected)
+    ? tree.path([start, ...plan], selected) : null, [selected, plan, start, tree]);
+  const addToPlan = () => {
+    const target = selected!;
+    setSelected(null);
+    onEditPlan(`plan: add ${tree.view(target, build.class)?.name ?? target}`, (b) => { const n = structuredClone(b); routeTo(n, tree, stage, target); return n; });
+  };
+  const dropFromPlan = () => {
+    const target = selected!;
+    setSelected(null);
+    onEditPlan(`plan: remove ${tree.view(target, build.class)?.name ?? target}`, (b) => { const n = structuredClone(b); unroute(n, tree, target); return n; });
+  };
+  const after = useMemo(() => {
+    if (!selected || !plan.has(selected)) return 0;
+    const n = structuredClone(build); return unroute(n, tree, selected).length - 1;
+  }, [selected, plan, build, tree]);
+
   const canRemove = !!selected && owned.has(selected) && tree.disconnected(start, [...owned].filter((o) => o !== selected)).length === 0;
   const set = (next: string[], label: string, what: string) => {
     setUndo({ prev: [...owned], label });
@@ -255,6 +276,9 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
                   : toHere
                     ? <button className="act" onClick={take}>{toHere.length === 1 ? 'I took this' : <>I took these <span className="n">{toHere.length}</span></>}</button>
                     : <span className="muted">Can't reach this from the {build.class} start</span>}
+                {inPlan
+                  ? <button className="act quiet" onClick={dropFromPlan}>{after ? <>Off the plan <span className="n">+{after} after it</span></> : 'Off the plan'}</button>
+                  : planPath && <button className="act quiet" onClick={addToPlan}>Plan it in {ROMAN[stage]} <span className="n">{planPath.length}</span></button>}
               </div>
             )}
           </div>

@@ -23,7 +23,7 @@ const stamp = () => {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`;
 };
 
-export function ShotsSheet({ onClose, onSent }: { onClose: () => void; onSent: () => void }) {
+export function ShotsSheet({ buildId, onClose, onSent }: { buildId: string; onClose: () => void; onSent: () => void }) {
   const [files, setFiles] = useState<{ file: File; url: string }[]>([]);
   const [note, setNote] = useState('');
   const [state, setState] = useState<{ k: 'idle' } | { k: 'sending'; n: number } | { k: 'error'; msg: string }>({ k: 'idle' });
@@ -45,7 +45,7 @@ export function ShotsSheet({ onClose, onSent }: { onClose: () => void; onSent: (
         const b64 = await toJpegB64(files[i].file);
         await putFile(s, `inbox/${batch}/${String(i + 1).padStart(2, '0')}.jpg`, b64, `app: screenshot ${i + 1}/${files.length}`);
       }
-      const text = `# Screenshots ${batch}\n\n${note.trim() || '(no note)'}\n\nSent from: ${navigator.userAgent.includes('Mobile') ? 'phone' : 'PC'}\n`;
+      const text = `# Screenshots ${batch}\n\nBuild: ${buildId}\n\n${note.trim() || '(no note)'}\n\nSent from: ${navigator.userAgent.includes('Mobile') ? 'phone' : 'PC'}\n`;
       await putFile(s, `inbox/${batch}/note.md`, textB64(text), `app: ${files.length} screenshots for Claude`);
       onSent();
     } catch (e) {

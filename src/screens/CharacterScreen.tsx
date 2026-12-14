@@ -80,7 +80,7 @@ export function CharacterScreen({ data, build, go, onEdit, onShots, onGame, inbo
               <li>Gems in the plan you don't have yet: {[...new Set(missing.map((m) => m.gem))].map((g, i) => <span key={g}>{i ? ', ' : ''}<b>{g}</b></span>)}. <button className="act" onClick={() => go('gems')}>Gems</button></li>
             )}
             {!build.ascendancy && (
-              <li>Ascendancy not chosen: {build.ascendancyOptions.map((o) => o.name).join(' or ')}. <button className="act" onClick={() => go('guide')}>Compare</button></li>
+              <li>Ascendancy not chosen{build.ascendancyOptions.length ? `: ${build.ascendancyOptions.map((o) => o.name).join(' or ')}` : ''}. <button className="act" onClick={() => go('guide')}>Compare</button></li>
             )}
           </ol>
         </section>

@@ -6,13 +6,13 @@ Send it from your own email and fill in the bracketed parts.
 
 ---
 
-**Subject:** OAuth client request: Rotting Host (personal PoE2 build companion)
+**Subject:** OAuth client request: Murkwood (personal PoE2 build companion)
 
 Hello,
 
 I'd like to register an OAuth client for a small personal tool for Path of Exile 2.
 
-- **Application name:** Rotting Host
+- **Application name:** Murkwood
 - **What it does:** A build-guide web app for my own character. It shows my passive tree, skills and
   gear next to the plan I'm following, so I can see what to take next. It reads my character; it
   doesn't change anything in the game.

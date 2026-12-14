@@ -377,3 +377,31 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
 .steps a { color: var(--gold); }
 .problems { margin: 8px 0 0; padding-left: 1.2em; color: var(--muted); }
 .sheet-body .small { font-size: 14.5px; line-height: 1.45; }
+
+/* header: the app's name, then the open build; tap to switch */
+.brand-sub { text-align: left; display: block; }
+.brand-sub .caret { width: 6px; height: 6px; margin-left: 10px; border-right: 1.5px solid var(--gold-dim); border-bottom: 1.5px solid var(--gold-dim); transform: translateY(-3px) rotate(45deg); display: inline-block; }
+.brand-sub:hover b { color: var(--gold-hi); }
+
+/* build switcher */
+.builds { list-style: none; margin: 0; padding: 0; }
+.builds li + li { border-top: 1px solid var(--rule); }
+.build-row { display: flex; align-items: center; gap: 14px; width: 100%; padding: 10px 0; text-align: left; }
+.build-row b { display: block; font: 500 18px/1.2 var(--caps); letter-spacing: 0.03em; color: var(--text); }
+.build-row .muted { font-size: 15px; }
+.build-row[aria-current] b { color: var(--gold-hi); }
+.build-row[aria-current]::after { content: ''; margin-left: auto; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
+.build-art { flex: none; width: 44px; height: 44px; border-radius: 50%; background-size: cover; background-position: center; box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--rule-hi); }
+
+/* new build: class portraits */
+.classes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px 6px; margin-bottom: 6px; }
+.classes button { display: grid; justify-items: center; gap: 6px; min-width: 0; font: 12px var(--caps); letter-spacing: 0; color: var(--muted); white-space: nowrap; }
+.classes .build-art { width: 52px; height: 52px; filter: grayscale(0.7) brightness(0.75); transition: filter 0.15s; }
+.classes button[aria-checked='true'] { color: var(--gold-hi); }
+.classes button[aria-checked='true'] .build-art { filter: none; box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--gold); }
+@media (max-width: 720px) { .fgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* guide: rename a stage, add one */
+.stage-edit { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 0 16px; align-items: end; width: 100%; }
+.add-stage { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 40px; }
+@media (max-width: 720px) { .stage-edit { grid-template-columns: minmax(0, 1fr) 90px; } .stage-edit .act { grid-column: 1 / -1; justify-self: start; margin-top: 12px; } }

@@ -1,8 +1,15 @@
-# Rotting Host: PoE2 build app + agent
+# Murkwood: PoE2 build app + agent
 
-A Path of Exile 2 build companion for a new PlayStation player (Witch, Contagion/Essence Drain + minions).
-The app (React PWA on GitHub Pages) and you (the agent) read and write the **same file**:
-`builds/witch-contagion-minions.json`. Phone and PC sync through this repo via the GitHub contents API.
+A Path of Exile 2 build companion for a new PlayStation player, for any class and any character.
+The app (React PWA on GitHub Pages) and you (the agent) read and write the **same files**:
+`builds/<id>.json`, one per build. Phone and PC sync through this repo via the GitHub contents API.
+The player's first build is `witch-contagion-minions` ("Rotting Host"); the app's header switches builds and
+makes new ones, which appear in `builds/` on their first sync.
+
+## Knowing the tree
+`docs/tree-reference.md` lists every keystone and notable with stats and the points from each starting area,
+every ascendancy's passives, and the nodes some classes see renamed. Read it when planning; it is generated
+(`npm run agent -- atlas`), so never edit it by hand. Confirm specific nodes with `find`, plan with `route`.
 
 ## Accuracy rules (the point of this project)
 - Never name a passive, ascendancy or gem without checking it against `public/data/<patch>/`.
@@ -21,18 +28,22 @@ The app (React PWA on GitHub Pages) and you (the agent) read and write the **sam
 
 ## Commands
 - `npm run agent -- check` validate every build
-- `npm run agent -- explain witch-contagion-minions [stage#]`
-- `npm run agent -- find "<text>" [Class]` search node names and stats (class-aware)
-- `npm run agent -- route witch-contagion-minions <stage#> "<Node name>"|<id> ...` add the fewest-points path
-- `npm run agent -- unroute witch-contagion-minions <stage#> <id>`
-- `npm run agent -- own witch-contagion-minions <id|"Name"> ...` mark passives the player actually took
+- `npm run agent -- classes` playable classes, start nodes, ascendancies
+- `npm run agent -- new "<title>" <Class> "<character>" [platform] [level]` start a build for any class
+- `npm run agent -- explain <build> [stage#]`
+- `npm run agent -- find "<text>" [Class]` search node names and stats (class-aware with a class)
+- `npm run agent -- route <build> <stage#> "<Node name>"|<id> ...` add the fewest-points path from the whole plan
+- `npm run agent -- unroute <build> <id|"Name">` drop a node and anything that hangs off it
+- `npm run agent -- stage <build> add` / `stage <build> <n> "<name>" [levels]`
+- `npm run agent -- own <build> <id|"Name"> ...` mark passives the player actually took
+- `npm run agent -- atlas` regenerate `docs/tree-reference.md` after a patch
 - `npm run agent -- inbox` list screenshot batches waiting in `inbox/`
-- `npm run agent -- buildfile witch-contagion-minions [out]` write the in-game Build Planner `.build` file
+- `npm run agent -- buildfile <build> [out]` write the in-game Build Planner `.build` file
 - `npm run data` re-snapshot after a patch (see below)
 - `npm run dev`, `npm test`, `npm run typecheck`, `npm run build`
 
 ## Screenshots
-The app's "Send screenshots" uploads `inbox/<batch>/NN.jpg` plus `note.md` (written last). That push starts
+The app's "Send screenshots" uploads `inbox/<batch>/NN.jpg` plus `note.md` (written last, with a `Build: <id>` line). That push starts
 `.github/workflows/screenshots.yml`, which runs Claude on the batch, lets it change only `character` (and a
 chosen `ascendancy`), appends to `updates`, runs the build check, then deletes the batch, or writes
 `failed.md` and restores the build. It needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`).
@@ -49,12 +60,13 @@ Mobalytics exports; whether uploads reach the player's PS5 is not yet confirmed.
 ## After each 1.0.x patch
 1. `git -C data/raw/src pull` (clone https://github.com/grindinggear/poe2-skilltree-export into
    `data/raw/src` first if missing) and the same for PoB2 into `data/raw/pob2`.
-2. Bump `PATCH` in `scripts/build-data.ts`, run `npm run data`; the old patch folder stays.
+2. Bump `PATCH` in `scripts/build-data.ts`, run `npm run data`, then `python3 scripts/class-thumbs.py` and
+   `npm run agent -- atlas`; the old patch folder stays.
 3. Update `patch` in each build, run `npm run agent -- check`, fix what it reports, commit.
 
 ## The player
-Tigg_Ole_Biddies, Witch, PlayStation (controller). Character snapshot lives in the build file
-(`character`); the player updates it from the app. Ascendancy undecided: Infernalist vs Lich.
+Plays on PlayStation (controller). Each build has its own `character` snapshot, updated from the app.
+First character: Tigg_Ole_Biddies, Witch, ascendancy undecided (Infernalist vs Lich).
 
 ## Working preferences
 Short plan before big multi-file changes; just do small fixes. Verify (typecheck, tests, screenshots)

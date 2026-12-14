@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { loadGameData, type GameData } from './lib/data';
 import { BUNDLED, useBuild, type SyncState } from './lib/useBuild';
-import { listInbox, loadSettings, saveSettings, tokenProblem, type InboxBatch, type SyncSettings } from './lib/sync';
+import { listInbox, loadSettings, readCache, saveSettings, tokenProblem, type InboxBatch, type SyncSettings } from './lib/sync';
 import { GameSheet } from './ui/GameSheet';
+import { BuildsSheet } from './ui/BuildsSheet';
 import { ShotsSheet } from './ui/ShotsSheet';
 import { whereNext, type Build, type Character } from './lib/build';
 import { Ambience } from './ui/Ambience';
@@ -35,13 +36,22 @@ const SHORT: Record<SyncState['kind'], string> = {
   local: 'Local', syncing: 'Syncing', synced: 'Synced', offline: 'Offline', conflict: 'Conflict', error: 'Failed',
 };
 
+// Which build is open, per device. Switching remounts everything below, so no state leaks between builds.
+const ACTIVE = 'poe2.active';
+const exists = (id: string) => BUNDLED.some((b) => b.id === id) || !!readCache(id);
+
 export default function App() {
-  const id = BUNDLED[0].id;
+  const [id, setId] = useState(() => { const a = localStorage.getItem(ACTIVE); return a && exists(a) ? a : BUNDLED[0].id; });
+  const pick = (next: string) => { localStorage.setItem(ACTIVE, next); history.replaceState(null, '', '#character'); setId(next); };
+  return <Main key={id} id={id} onSwitch={pick} />;
+}
+
+function Main({ id, onSwitch }: { id: string; onSwitch: (id: string) => void }) {
   const { build, sync, update, refresh, discardLocal } = useBuild(id);
   const [data, setData] = useState<GameData | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
   const [{ tab, stage }, setRoute] = useState(fromHash);
-  const [sheet, setSheet] = useState<'sync' | 'edit' | 'shots' | 'game' | null>(null);
+  const [sheet, setSheet] = useState<'sync' | 'edit' | 'shots' | 'game' | 'builds' | null>(null);
   const [inbox, setInbox] = useState<InboxBatch[]>([]);
   const checkInbox = () => { const s = loadSettings(); if (s.token) listInbox(s).then(setInbox, () => {}); };
   useEffect(() => {
@@ -73,8 +83,10 @@ export default function App() {
       <Ambience />
       <header className="top">
         <div className="brand">
-          <span className="brand-title">{build.title}</span>
-          <span className="brand-sub"><b>{build.character?.name ?? build.class}</b><span className="patch"> · patch {build.patch}</span></span>
+          <span className="brand-title">Murkwood</span>
+          <button className="brand-sub" onClick={() => setSheet('builds')} aria-label="Switch build">
+            <b>{build.title}</b>{' · '}{build.character?.name ?? build.class}<span className="patch"> · patch {build.patch}</span><i className="caret" aria-hidden />
+          </button>
         </div>
         <button className="sync" data-k={sync.kind} onClick={() => setSheet('sync')}><i /><span className="long">{SYNC_WORD[sync.kind]}</span><span className="short">{SHORT[sync.kind]}</span></button>
       </header>
@@ -87,13 +99,14 @@ export default function App() {
         {failed ? <div className="loading">Could not load the tree data. {failed}</div>
           : !data ? <div className="loading">Reading the tree</div>
           : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} onGame={() => setSheet('game')} inbox={inbox} />
-          : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
-          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage ?? whereNext(build, data.tree)?.stage ?? 0, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} />
+          : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} onEditPlan={update} />
+          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage ?? whereNext(build, data.tree)?.stage ?? 0, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} onEditPlan={update} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>
+      {sheet === 'builds' && data && <BuildsSheet data={data} current={id} onPick={(n) => { setSheet(null); if (n !== id) onSwitch(n); }} onClose={() => setSheet(null)} />}
       {sheet === 'game' && data && <GameSheet data={data} build={build} onClose={() => setSheet(null)} />}
-      {sheet === 'shots' && <ShotsSheet onClose={() => setSheet(null)} onSent={() => { setSheet(null); checkInbox(); }} />}
+      {sheet === 'shots' && <ShotsSheet buildId={id} onClose={() => setSheet(null)} onSent={() => { setSheet(null); checkInbox(); }} />}
       {sheet === 'sync' && <SyncSheet sync={sync} onClose={() => setSheet(null)} onSaved={() => { setSheet(null); refresh(); }} onDiscard={discardLocal} />}
       {sheet === 'edit' && build.character && (
         <EditSheet c={build.character} onClose={() => setSheet(null)}

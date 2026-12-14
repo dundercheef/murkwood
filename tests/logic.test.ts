@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { Tree } from '../src/lib/tree';
 import { toBuildFile } from '../src/lib/buildfile';
+import { routeTo, unroute, newBuild, nextLevels } from '../src/lib/plan';
 import { validate, passivesThrough, whereNext, type Build } from '../src/lib/build';
 
 const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
@@ -95,6 +96,38 @@ describe('in-game .build file', () => {
   });
   it('maps a chosen ascendancy to its game id', () => {
     expect(toBuildFile({ ...b, ascendancy: 'Lich' }, tree, gems).file!.ascendancy).toBe('Witch3');
+  });
+});
+
+describe('any class', () => {
+  const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
+  const classes = tree.data.classes.filter((c) => c.playable);
+  it('every playable class gets a valid new build, a routed plan and a game file', () => {
+    expect(classes.length).toBe(10);
+    for (const c of classes) {
+      const b = newBuild({ title: `Test ${c.name}`, className: c.name, character: 'X', platform: 'PC', level: 1, patch: '1.0.0' });
+      expect(validate(b, tree, gems).filter((i) => i.level === 'error')).toEqual([]);
+      // plan the nearest keystone from this class's start
+      const ks = Object.keys(tree.data.nodes).filter((id) => tree.data.nodes[id].kind === 'keystone' && tree.isMainTree(id));
+      const near = ks.map((id) => ({ id, p: tree.path([c.startNode!], id) })).filter((x) => x.p).sort((a, z) => a.p!.length - z.p!.length)[0];
+      const added = routeTo(b, tree, 0, near.id)!;
+      expect(added.at(-1)).toBe(near.id);
+      expect(validate(b, tree, gems).filter((i) => i.level === 'error')).toEqual([]);
+      expect(toBuildFile(b, tree, gems).file!.passives).toHaveLength(added.length);
+    }
+  });
+  it('routes into later stages from the whole plan, and unroute cuts what hangs off', () => {
+    const b = newBuild({ title: 'Monk', className: 'Monk', character: 'X', platform: 'PC', level: 1, patch: '1.0.0' });
+    b.stages.push({ ...b.stages[0], id: 'stage2', name: 'Two', levels: nextLevels(b), passives: [] });
+    expect(b.stages[1].levels).toBe('16-31');
+    const ks = Object.keys(tree.data.nodes).filter((id) => tree.data.nodes[id].kind === 'notable' && tree.isMainTree(id));
+    const t1 = ks.map((id) => ({ id, n: tree.path([tree.cls('Monk')!.startNode!], id)?.length ?? 99 })).sort((a, z) => a.n - z.n)[0].id;
+    expect(routeTo(b, tree, 0, t1)!.length).toBeGreaterThan(1);
+    const first = b.stages[0].passives[0];
+    expect(routeTo(b, tree, 1, t1)).toEqual([]); // already planned
+    const gone = unroute(b, tree, first);
+    expect(gone[0]).toBe(first);
+    expect(b.stages.flatMap((s) => s.passives)).toEqual([]); // everything after the first step hung off it
   });
 });
 
