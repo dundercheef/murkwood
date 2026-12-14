@@ -26,6 +26,8 @@ A full build has, for every stage: passives, skill gems **with supports**, where
 the uncut gem picks. `npm run agent -- check` reports anything missing as a GAP and fails, as it does for
 a note or pick resting on a source only seen in search snippets. Don't say done until it passes; then say
 in the reply what was checked and how (typecheck, tests, check, screenshots), and list the sources read.
+Every report of work ends with a **Not done** list (even if empty), and `docs/open-items.md` is kept current.
+Before saying the app is finished, look for placeholder screens and text that promises things "later".
 
 ## Accuracy rules (the point of this project)
 - Never name a passive, ascendancy or gem without checking it against `public/data/<patch>/`.
