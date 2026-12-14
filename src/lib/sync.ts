@@ -39,9 +39,20 @@ const api = (s: SyncSettings, path: string, init: RequestInit = {}) =>
     },
   });
 
+/** GitHub answered, but said no. Unlike a network failure, this is not "offline". */
+export class SyncError extends Error {
+  constructor(readonly status: number, message: string) { super(message); }
+}
+
+export const explain = (status: number, s: SyncSettings) =>
+  status === 401 ? 'GitHub did not accept the token. It may be mistyped or expired; paste it again.'
+  : status === 403 ? 'The token can\'t read this repo. Give it access to ' + s.repo + ' with Contents: Read and write.'
+  : status === 404 ? `GitHub can't see ${s.owner}/${s.repo} with this token. Check the owner and repo names and that the token includes this repo.`
+  : `GitHub answered ${status}.`;
+
 export async function pull(s: SyncSettings, id: string): Promise<{ build: Build; sha: string }> {
   const r = await api(s, `contents/builds/${id}.json?ref=${encodeURIComponent(s.branch)}`);
-  if (!r.ok) throw new Error(`GitHub said ${r.status} reading builds/${id}.json`);
+  if (!r.ok) throw new SyncError(r.status, explain(r.status, s));
   const j = await r.json();
   return { build: JSON.parse(unb64(j.content)), sha: j.sha };
 }
@@ -61,5 +72,5 @@ export async function push(s: SyncSettings, b: Build, sha: string | null, what: 
   });
   if (r.ok) return { ok: true, sha: (await r.json()).content.sha };
   const conflict = r.status === 409 || r.status === 422;
-  return { ok: false, conflict, message: conflict ? 'Changed elsewhere since you opened it.' : `GitHub said ${r.status}.` };
+  return { ok: false, conflict, message: conflict ? 'Changed elsewhere since you opened it.' : explain(r.status, s) };
 }

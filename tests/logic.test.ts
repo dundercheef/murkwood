@@ -92,6 +92,13 @@ describe('GitHub sync', () => {
     const r = await push({ owner: 'o', repo: 'r', branch: 'main', token: 't' }, seed(), 'stale', 'test');
     expect(r).toMatchObject({ ok: false, conflict: true });
   });
+  it('reports a refused token as a reason, not as offline', async () => {
+    const { pull, SyncError } = await import('../src/lib/sync');
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('{}', { status: 401 })));
+    const err = await pull({ owner: 'o', repo: 'r', branch: 'main', token: 'bad' }, 'x').catch((e) => e);
+    expect(err).toBeInstanceOf(SyncError);
+    expect(err.message).toMatch(/did not accept the token/);
+  });
   it('never writes without a token', async () => {
     const { push } = await import('../src/lib/sync');
     const f = vi.fn(); vi.stubGlobal('fetch', f);

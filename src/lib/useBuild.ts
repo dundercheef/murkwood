@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Build } from './build';
-import { loadSettings, pull, push, readCache, writeCache } from './sync';
+import { loadSettings, pull, push, readCache, writeCache, SyncError } from './sync';
 
 // Builds shipped with the app (the repo's builds/ folder at deploy time).
 const bundled = import.meta.glob('../../builds/*.json', { eager: true, import: 'default' }) as Record<string, Build>;
@@ -46,9 +46,11 @@ export function useBuild(id: string) {
         setState(next);
       }
       setSync(s.token ? { kind: 'synced', at: new Date().toISOString() } : { kind: 'local' });
-    } catch {
+    } catch (e) {
       // no token: there is nothing to sync, so an unreachable repo is not "offline"
-      setSync(s.token ? { kind: 'offline', pending: ref.current.dirty } : { kind: 'local' });
+      if (!s.token) setSync({ kind: 'local' });
+      else if (e instanceof SyncError) setSync({ kind: 'error', message: e.message });
+      else setSync({ kind: 'offline', pending: ref.current.dirty });
     }
   }, [id]);
 

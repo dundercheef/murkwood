@@ -114,6 +114,7 @@ function SyncSheet({ sync, onClose, onSaved, onDiscard }: { sync: SyncState; onC
     <Sheet title="Sync" kind={SYNC_WORD[sync.kind]} onClose={onClose}>
       <p>Your build lives in <code>builds/</code> in your GitHub repo. The phone, the PC and Claude all read and write that same file.</p>
       {(sync.kind === 'conflict' || sync.kind === 'error') && <p style={{ color: 'var(--life)' }}>{sync.message}</p>}
+      {sync.kind === 'offline' && <p style={{ color: 'var(--life)' }}>Couldn't reach GitHub from this device. Your changes are kept here and sent when it connects.</p>}
       <div className="fgrid three">
         <div className="field"><label>Owner</label><input {...f('owner')} /></div>
         <div className="field"><label>Repo</label><input {...f('repo')} /></div>
