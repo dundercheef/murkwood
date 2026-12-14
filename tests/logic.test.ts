@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { Tree } from '../src/lib/tree';
 import { toBuildFile } from '../src/lib/buildfile';
 import { routeTo, unroute, newBuild, nextLevels } from '../src/lib/plan';
-import { validate, passivesThrough, whereNext, refundsDue, stageFor, type Build } from '../src/lib/build';
+import { validate, passivesThrough, whereNext, refundsDue, stageFor, gearAt, type Build } from '../src/lib/build';
 
 const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
 const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
@@ -195,6 +195,13 @@ describe('build validation', () => {
     expect(gaps).not.toMatch(/Demon Magus/);
     // gaps are not errors: a half-planned build made in the app still deploys
     expect(validate(b, tree, gems).filter((i) => i.level === 'error')).toEqual([]);
+  });
+  it('shows the latest gear at or before a stage, and checks its source', () => {
+    const b = seed();
+    expect(gearAt(b, 3).from).toBe(0); // stages II-V reuse Stage I's campaign gear
+    expect(gearAt(b, 6).from).toBe(6);
+    b.stages[0].gear[0].source = 'nobody';
+    expect(validate(b, tree, gems).some((i) => /gear cites unknown source "nobody"/.test(i.msg))).toBe(true);
   });
   it('requires every note to cite a known source', () => {
     const b = seed();

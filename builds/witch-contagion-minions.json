@@ -215,7 +215,142 @@
           "note": "The guide runs Unearth with no supports in Act 1 and Brutality II from Act 2; your Brutality I is fine"
         }
       ],
-      "gear": [],
+      "gear": [
+        {
+          "slot": "Weapon",
+          "text": "Look for: +2 to Level of all Minion Skills; #% increased Spirit; Allies in your Presence deal #% increased Damage. Also good: #% increased Presence Area of Effect; Allies in your Presence have #% increased Attack Speed.",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills",
+            "#% increased Spirit",
+            "Allies in your Presence deal #% increased Damage"
+          ],
+          "nice": [
+            "#% increased Presence Area of Effect",
+            "Allies in your Presence have #% increased Attack Speed"
+          ]
+        },
+        {
+          "slot": "Off hand",
+          "text": "Also good: +# to maximum Life; Resistances (any element, the more the better); +#% to Chaos Resistance; #% increased Block chance; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "+#% to Chaos Resistance",
+            "#% increased Block chance",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Weapon (set II)",
+          "text": "Guide uses Trenchtimbre (unique Spiked Club).",
+          "source": "maxroll-army",
+          "pick": "Trenchtimbre (unique Spiked Club)"
+        },
+        {
+          "slot": "Helmet",
+          "text": "Look for: +1 to Level of all Minion Skills. Also good: Resistances (any element, the more the better); +# to maximum Life; #% increased Energy Shield; +# to maximum Energy Shield; +# to Intelligence.",
+          "source": "maxroll-army",
+          "want": [
+            "+1 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield",
+            "+# to Intelligence"
+          ]
+        },
+        {
+          "slot": "Body armour",
+          "text": "Guide uses Enfolding Dawn (unique Pilgrim Vestments). Also good: +# to Spirit; +#% to all Elemental Resistances; Gain no inherent bonus from Intelligence; #% increased Armour and Energy Shield.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to Spirit",
+            "+#% to all Elemental Resistances",
+            "Gain no inherent bonus from Intelligence",
+            "#% increased Armour and Energy Shield"
+          ],
+          "pick": "Enfolding Dawn (unique Pilgrim Vestments)"
+        },
+        {
+          "slot": "Gloves",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Life; +#% to Chaos Resistance; Attributes (Strength, Dexterity or Intelligence); #% increased Energy Shield; +# to maximum Energy Shield.",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life",
+            "+#% to Chaos Resistance",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield"
+          ]
+        },
+        {
+          "slot": "Boots",
+          "text": "Guide uses Bones of Ullr (unique Lattice Sandals). Also good: #% increased Reservation Efficiency of Skills which create Undead Minions.",
+          "source": "maxroll-army",
+          "nice": [
+            "#% increased Reservation Efficiency of Skills which create Undead Minions"
+          ],
+          "pick": "Bones of Ullr (unique Lattice Sandals)"
+        },
+        {
+          "slot": "Belt",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Life; +# to Strength; +# to maximum Mana; +#% to Chaos Resistance.",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life",
+            "+# to Strength",
+            "+# to maximum Mana",
+            "+#% to Chaos Resistance"
+          ]
+        },
+        {
+          "slot": "Amulet",
+          "text": "Look for: +1 to Level of all Minion Skills. Also good: +# to Spirit; Resistances (any element, the more the better); #% increased maximum Energy Shield; +# to maximum Energy Shield; +# to maximum Life; Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance.",
+          "source": "maxroll-army",
+          "want": [
+            "+1 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to Spirit",
+            "Resistances (any element, the more the better)",
+            "#% increased maximum Energy Shield",
+            "+# to maximum Energy Shield",
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance"
+          ]
+        },
+        {
+          "slot": "Ring",
+          "text": "Also good: +# to maximum Life; Resistances (any element, the more the better); Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance; #% increased Mana Regeneration Rate.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance",
+            "#% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "slot": "Ring (second)",
+          "text": "Also good: +# to maximum Life; Resistances (any element, the more the better); Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance; #% increased Mana Regeneration Rate.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance",
+            "#% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
       "notes": [
         {
           "text": "Contagion first, then Essence Drain on the same enemy. The game's own skill text: if the enemy dies while affected by Contagion, it spreads itself and other Chaos damage over time debuffs (Essence Drain's is one) to nearby enemies.",
@@ -1014,7 +1149,141 @@
           "source": "maxroll-army"
         }
       ],
-      "gear": [],
+      "gear": [
+        {
+          "slot": "Weapon",
+          "text": "Look for: +2 to Level of all Minion Skills; Allies in your Presence deal #% increased Damage; #% increased Spirit. Also good: Allies in your Presence have #% increased Attack Speed; Allies in your Presence deal # to # added Attack Physical Damage; Allies in your Presence have +#% to all Elemental Resistances.",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills",
+            "Allies in your Presence deal #% increased Damage",
+            "#% increased Spirit"
+          ],
+          "nice": [
+            "Allies in your Presence have #% increased Attack Speed",
+            "Allies in your Presence deal # to # added Attack Physical Damage",
+            "Allies in your Presence have +#% to all Elemental Resistances"
+          ]
+        },
+        {
+          "slot": "Off hand",
+          "text": "Also good: #% increased Block chance; +# to maximum Life; +#% to Chaos Resistance; Resistances (any element, the more the better); Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "nice": [
+            "#% increased Block chance",
+            "+# to maximum Life",
+            "+#% to Chaos Resistance",
+            "Resistances (any element, the more the better)",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Weapon (set II)",
+          "text": "Guide uses Trenchtimbre (unique Spiked Club).",
+          "source": "maxroll-army",
+          "pick": "Trenchtimbre (unique Spiked Club)"
+        },
+        {
+          "slot": "Helmet",
+          "text": "Look for: +1 to Level of all Minion Skills. Also good: +# to maximum Life; Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased Energy Shield; +#% to Chaos Resistance; +# to Intelligence.",
+          "source": "maxroll-army",
+          "want": [
+            "+1 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased Energy Shield",
+            "+#% to Chaos Resistance",
+            "+# to Intelligence"
+          ]
+        },
+        {
+          "slot": "Body armour",
+          "text": "Guide uses Enfolding Dawn (unique Runemastered Pilgrim Vestments). Also good: +# to Spirit; +#% to Cold Resistance; +#% to Fire Resistance; +# to maximum Energy Shield.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to Spirit",
+            "+#% to Cold Resistance",
+            "+#% to Fire Resistance",
+            "+# to maximum Energy Shield"
+          ],
+          "pick": "Enfolding Dawn (unique Runemastered Pilgrim Vestments)"
+        },
+        {
+          "slot": "Gloves",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased Energy Shield; +# to maximum Life; Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance.",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased Energy Shield",
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance"
+          ]
+        },
+        {
+          "slot": "Boots",
+          "text": "Guide uses Bones of Ullr (unique Runemastered Lattice Sandals). Also good: #% increased Reservation Efficiency of Skills which create Undead Minions.",
+          "source": "maxroll-army",
+          "nice": [
+            "#% increased Reservation Efficiency of Skills which create Undead Minions"
+          ],
+          "pick": "Bones of Ullr (unique Runemastered Lattice Sandals)"
+        },
+        {
+          "slot": "Belt",
+          "text": "Also good: +# to maximum Life; Resistances (any element, the more the better); +#% to Chaos Resistance; +# to Strength.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "+#% to Chaos Resistance",
+            "+# to Strength"
+          ]
+        },
+        {
+          "slot": "Amulet",
+          "text": "Guide uses Bonemeld (unique Gold Amulet). Look for: +1 to Level of all Minion Skills. Also good: +# to Spirit; +# to maximum Energy Shield; #% increased maximum Energy Shield; Resistances (any element, the more the better); Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance.",
+          "source": "maxroll-army",
+          "want": [
+            "+1 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to Spirit",
+            "+# to maximum Energy Shield",
+            "#% increased maximum Energy Shield",
+            "Resistances (any element, the more the better)",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance"
+          ],
+          "pick": "Bonemeld (unique Gold Amulet)"
+        },
+        {
+          "slot": "Ring",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Life; Attributes (Strength, Dexterity or Intelligence); +#% to Chaos Resistance.",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)",
+            "+#% to Chaos Resistance"
+          ]
+        },
+        {
+          "slot": "Ring (second)",
+          "text": "Also good: +#% to Lightning Resistance; +# to maximum Life; +#% to Chaos Resistance; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "nice": [
+            "+#% to Lightning Resistance",
+            "+# to maximum Life",
+            "+#% to Chaos Resistance",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        }
+      ],
       "notes": [
         {
           "text": "After the third trial, the guide respecs Loyal Hellhound into Beidat's Will (more Spirit, reserves 33% of Life). Take Loyal Hellhound again after the fourth trial (next stage).",
@@ -1207,7 +1476,158 @@
           "source": "maxroll-army"
         }
       ],
-      "gear": [],
+      "gear": [
+        {
+          "slot": "Weapon",
+          "text": "Look for: +3 to Level of all Minion Skills; Allies in your Presence deal #% increased Damage; 1% increased Spirit. Also good: #% increased Presence Area of Effect; Allies in your Presence deal # to # added Attack Physical Damage; Allies in your Presence deal # to # added Attack Lightning Damage; Allies in your Presence have +#% to all Elemental Resistances.",
+          "source": "maxroll-army",
+          "want": [
+            "+3 to Level of all Minion Skills",
+            "Allies in your Presence deal #% increased Damage",
+            "1% increased Spirit"
+          ],
+          "nice": [
+            "#% increased Presence Area of Effect",
+            "Allies in your Presence deal # to # added Attack Physical Damage",
+            "Allies in your Presence deal # to # added Attack Lightning Damage",
+            "Allies in your Presence have +#% to all Elemental Resistances"
+          ]
+        },
+        {
+          "slot": "Off hand",
+          "text": "Guide uses Prism Guardian (unique Intricate Crest Shield). Also good: +# to Spirit; +#% to all Elemental Resistances; +# to Dexterity.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to Spirit",
+            "+#% to all Elemental Resistances",
+            "+# to Dexterity"
+          ],
+          "pick": "Prism Guardian (unique Intricate Crest Shield)"
+        },
+        {
+          "slot": "Helmet",
+          "text": "Look for: +2 to Level of all Minion Skills. Also good: +# to maximum Life; Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased Energy Shield; +# to Intelligence.",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to maximum Life",
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased Energy Shield",
+            "+# to Intelligence"
+          ]
+        },
+        {
+          "slot": "Body armour",
+          "text": "Guide uses Sacrosanctum (unique Corvus Mantle). Also good: +# to Spirit; Resistances (any element, the more the better); #% increased Energy Shield; +# to maximum Energy Shield; +# to Intelligence.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to Spirit",
+            "Resistances (any element, the more the better)",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield",
+            "+# to Intelligence"
+          ],
+          "pick": "Sacrosanctum (unique Corvus Mantle)"
+        },
+        {
+          "slot": "Gloves",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased Energy Shield; +#% to Chaos Resistance; +# to maximum Life; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased Energy Shield",
+            "+#% to Chaos Resistance",
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Boots",
+          "text": "Guide uses Bones of Ullr (unique Runemastered Lattice Sandals). Also good: #% increased Reservation Efficiency of Skills which create Undead Minions.",
+          "source": "maxroll-army",
+          "nice": [
+            "#% increased Reservation Efficiency of Skills which create Undead Minions"
+          ],
+          "pick": "Bones of Ullr (unique Runemastered Lattice Sandals)"
+        },
+        {
+          "slot": "Belt",
+          "text": "Look for: Resistances (any element, the more the better); +# to maximum Life. Also good: +# to Strength; #% increased Reservation Efficiency of Minion Skills; Minions have #% increased Area of Effect; Minions have #% increased Movement Speed; Minions have #% increased maximum Life.",
+          "source": "maxroll-army",
+          "want": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life"
+          ],
+          "nice": [
+            "+# to Strength",
+            "#% increased Reservation Efficiency of Minion Skills",
+            "Minions have #% increased Area of Effect",
+            "Minions have #% increased Movement Speed",
+            "Minions have #% increased maximum Life"
+          ]
+        },
+        {
+          "slot": "Amulet",
+          "text": "Guide uses Bonemeld (unique Gold Amulet). Look for: +2 to Level of all Minion Skills. Also good: +# to Spirit; Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased maximum Energy Shield; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to Spirit",
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased maximum Energy Shield",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ],
+          "pick": "Bonemeld (unique Gold Amulet)"
+        },
+        {
+          "slot": "Ring",
+          "text": "Look for: Minions deal #% increased Damage; Resistances (any element, the more the better). Also good: +# to maximum Life; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "want": [
+            "Minions deal #% increased Damage",
+            "Resistances (any element, the more the better)"
+          ],
+          "nice": [
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Ring (second)",
+          "text": "Guide uses Evergrasping Ring (unique Pearl Ring). Also good: Enemies in your Presence Gain #% of Damage as Extra Chaos Damage; Allies in your Presence Gain #% of Damage as Extra Chaos Damage.",
+          "source": "maxroll-army",
+          "nice": [
+            "Enemies in your Presence Gain #% of Damage as Extra Chaos Damage",
+            "Allies in your Presence Gain #% of Damage as Extra Chaos Damage"
+          ],
+          "pick": "Evergrasping Ring (unique Pearl Ring)"
+        },
+        {
+          "slot": "Flask 2",
+          "text": "Guide uses Lavianga's Spirits (unique Gargantuan Mana Flask).",
+          "source": "maxroll-army",
+          "pick": "Lavianga's Spirits (unique Gargantuan Mana Flask)"
+        },
+        {
+          "slot": "Charm 2",
+          "text": "Guide uses Sanguis Heroum (unique Staunching Charm).",
+          "source": "maxroll-army",
+          "pick": "Sanguis Heroum (unique Staunching Charm)"
+        },
+        {
+          "slot": "Charm 3",
+          "text": "Guide uses Nascent Hope (unique Thawing Charm).",
+          "source": "maxroll-army",
+          "pick": "Nascent Hope (unique Thawing Charm)"
+        }
+      ],
       "notes": [
         {
           "text": "Fourth Ascendancy trial: Minion Life and Loyal Hellhound again.",
@@ -1374,7 +1794,176 @@
           "source": "maxroll-army"
         }
       ],
-      "gear": [],
+      "gear": [
+        {
+          "slot": "Weapon",
+          "text": "Look for: +4 to Level of all Minion Skills; #% increased Spirit; Allies in your Presence deal #% increased Damage. Also good: #% increased Presence Area of Effect; Allies in your Presence deal # to # added Attack Physical Damage; Allies in your Presence deal # to # added Attack Lightning Damage; Allies in your Presence have #% increased Attack Speed; Allies in your Presence have +#% to all Elemental Resistances.",
+          "source": "maxroll-army",
+          "want": [
+            "+4 to Level of all Minion Skills",
+            "#% increased Spirit",
+            "Allies in your Presence deal #% increased Damage"
+          ],
+          "nice": [
+            "#% increased Presence Area of Effect",
+            "Allies in your Presence deal # to # added Attack Physical Damage",
+            "Allies in your Presence deal # to # added Attack Lightning Damage",
+            "Allies in your Presence have #% increased Attack Speed",
+            "Allies in your Presence have +#% to all Elemental Resistances"
+          ]
+        },
+        {
+          "slot": "Off hand",
+          "text": "Also good: +# to Spirit; +#% to all Elemental Resistances; +# to Dexterity.",
+          "source": "maxroll-army",
+          "nice": [
+            "+# to Spirit",
+            "+#% to all Elemental Resistances",
+            "+# to Dexterity"
+          ]
+        },
+        {
+          "slot": "Off hand (set II)",
+          "text": "Guide uses Prism Guardian (unique Intricate Crest Shield). Look for: +2 to Level of all Minion Skills; #% increased Energy Shield; +# to maximum Energy Shield. Also good: Resistances (any element, the more the better); +# to Intelligence.",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield"
+          ],
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to Intelligence"
+          ],
+          "pick": "Prism Guardian (unique Intricate Crest Shield)"
+        },
+        {
+          "slot": "Helmet",
+          "text": "Look for: +2 to Level of all Minion Skills. Also good: Resistances (any element, the more the better); #% increased Energy Shield; +# to maximum Energy Shield; +# to maximum Life; +# to Intelligence; #% increased Spirit Reservation Efficiency.",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield",
+            "+# to maximum Life",
+            "+# to Intelligence",
+            "#% increased Spirit Reservation Efficiency"
+          ]
+        },
+        {
+          "slot": "Body armour",
+          "text": "Look for: +# to Spirit; #% increased Energy Shield; +# to maximum Energy Shield. Also good: #% increased Spirit Reservation Efficiency; Resistances (any element, the more the better); +# to Intelligence.",
+          "source": "maxroll-army",
+          "want": [
+            "+# to Spirit",
+            "#% increased Energy Shield",
+            "+# to maximum Energy Shield"
+          ],
+          "nice": [
+            "#% increased Spirit Reservation Efficiency",
+            "Resistances (any element, the more the better)",
+            "+# to Intelligence"
+          ]
+        },
+        {
+          "slot": "Gloves",
+          "text": "Also good: Resistances (any element, the more the better); +# to maximum Energy Shield; #% increased Energy Shield; +# to maximum Life; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "nice": [
+            "Resistances (any element, the more the better)",
+            "+# to maximum Energy Shield",
+            "#% increased Energy Shield",
+            "+# to maximum Life",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Boots",
+          "text": "Guide uses Bones of Ullr (unique Runemastered Lattice Sandals). Look for: 30% increased Reservation Efficiency of Skills which create Undead Minions.",
+          "source": "maxroll-army",
+          "want": [
+            "30% increased Reservation Efficiency of Skills which create Undead Minions"
+          ],
+          "pick": "Bones of Ullr (unique Runemastered Lattice Sandals)"
+        },
+        {
+          "slot": "Belt",
+          "text": "Look for: Minions' Strikes have Melee Splash; Resistances (any element, the more the better); +# to maximum Life. Also good: +# to Strength; Minions have #% increased Movement Speed; Minions have #% increased Area of Effect; Minions have #% increased maximum Life.",
+          "source": "maxroll-army",
+          "want": [
+            "Minions' Strikes have Melee Splash",
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life"
+          ],
+          "nice": [
+            "+# to Strength",
+            "Minions have #% increased Movement Speed",
+            "Minions have #% increased Area of Effect",
+            "Minions have #% increased maximum Life"
+          ]
+        },
+        {
+          "slot": "Amulet",
+          "text": "Look for: +2 to Level of all Minion Skills. Also good: +# to Spirit; +# to maximum Energy Shield; #% increased maximum Energy Shield; Resistances (any element, the more the better); +#% to Chaos Resistance; Attributes (Strength, Dexterity or Intelligence).",
+          "source": "maxroll-army",
+          "want": [
+            "+2 to Level of all Minion Skills"
+          ],
+          "nice": [
+            "+# to Spirit",
+            "+# to maximum Energy Shield",
+            "#% increased maximum Energy Shield",
+            "Resistances (any element, the more the better)",
+            "+#% to Chaos Resistance",
+            "Attributes (Strength, Dexterity or Intelligence)"
+          ]
+        },
+        {
+          "slot": "Ring",
+          "text": "Look for: Minions deal #% increased Damage; Resistances (any element, the more the better); +# to maximum Life. Also good: Minions have #% increased Attack and Cast Speed; Minions have +#% to all Elemental Resistances.",
+          "source": "maxroll-army",
+          "want": [
+            "Minions deal #% increased Damage",
+            "Resistances (any element, the more the better)",
+            "+# to maximum Life"
+          ],
+          "nice": [
+            "Minions have #% increased Attack and Cast Speed",
+            "Minions have +#% to all Elemental Resistances"
+          ]
+        },
+        {
+          "slot": "Ring (second)",
+          "text": "Guide uses Evergrasping Ring (unique Pearl Ring). Also good: Enemies in your Presence Gain #% of Damage as Extra Chaos Damage; Allies in your Presence Gain #% of Damage as Extra Chaos Damage.",
+          "source": "maxroll-army",
+          "nice": [
+            "Enemies in your Presence Gain #% of Damage as Extra Chaos Damage",
+            "Allies in your Presence Gain #% of Damage as Extra Chaos Damage"
+          ],
+          "pick": "Evergrasping Ring (unique Pearl Ring)"
+        },
+        {
+          "slot": "Flask 2",
+          "text": "Guide uses Lavianga's Spirits (unique Gargantuan Mana Flask).",
+          "source": "maxroll-army",
+          "pick": "Lavianga's Spirits (unique Gargantuan Mana Flask)"
+        },
+        {
+          "slot": "Charm 2",
+          "text": "Guide uses Sanguis Heroum (unique Staunching Charm).",
+          "source": "maxroll-army",
+          "pick": "Sanguis Heroum (unique Staunching Charm)"
+        },
+        {
+          "slot": "Charm 3",
+          "text": "Guide uses Nascent Hope (unique Thawing Charm).",
+          "source": "maxroll-army",
+          "pick": "Nascent Hope (unique Thawing Charm)"
+        }
+      ],
       "notes": [
         {
           "text": "Maxroll changes gems at level 92; the passives start at 85. Its \"Min-Max\" versions (Mageblood, +2 belt) are left out.",
@@ -1473,8 +2062,8 @@
       "read": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-14T06:20:35.075Z",
-  "updatedBy": "app",
+  "updatedAt": "2026-12-14T10:33:07.000Z",
+  "updatedBy": "agent",
   "updates": [
     {
       "at": "2026-12-14T09:14:34Z",

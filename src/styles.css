@@ -430,3 +430,13 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
 .glist .src, .advice .src, .skills .src { display: block; font-size: 13px; color: var(--faint); margin-top: 4px; }
 .refund { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--life); background: rgba(200, 65, 47, .07); }
 .refund b { font-weight: 500; }
+
+/* Gear */
+.glist.gear > li { display: block; }
+.gear .slot { font: 500 17px var(--caps); letter-spacing: .06em; color: var(--text); display: block; }
+.gear .pick { display: block; color: var(--gold-hi); margin-top: 2px; }
+.gear .lbl { display: block; font: 12.5px var(--caps); letter-spacing: .08em; color: var(--faint); margin-top: 8px; }
+.gear .stats { list-style: none; margin: 2px 0 0; padding: 0; }
+.gear .stats li { padding: 1px 0; border: 0; font-size: 15.5px; color: var(--muted); display: block; }
+.gear .stats.want li { color: var(--text); }
+p.small { font-size: 14px; }

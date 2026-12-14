@@ -136,7 +136,7 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
                 {s.gear.length > 0 && (
                   <section>
                     <h3>Gear</h3>
-                    <ul className="notes">{s.gear.map((g, j) => <li key={j}><b style={{ fontWeight: 500 }}>{g.slot}.</b> {g.text}</li>)}</ul>
+                    <p className="muted" style={{ margin: 0 }}>New gear goals for {s.gear.length} slots from here. <button className="act" onClick={() => go('gear', i)}>Gear</button></p>
                   </section>
                 )}
                 {s.notes.length > 0 && (

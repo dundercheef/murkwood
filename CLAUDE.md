@@ -96,7 +96,9 @@ Mobalytics exports; an uploaded file shows in the Build Planner on the player's 
 Plays on PlayStation (controller). Each build has its own `character` snapshot, updated from the app.
 First character: Tigg_Ole_Biddies, Witch, Infernalist (chosen 2026-12-14). From Act 2 the plan follows
 Maxroll's 1.0 Minion Army Infernalist guide; its planner data is digested in `docs/research/maxroll-pufby0g9.md`
-(`python3 scripts/maxroll-digest.py <planner id>`, then `python3 scripts/plan-from-maxroll.py`).
+(`python3 scripts/maxroll-digest.py <planner id>`, then `python3 scripts/plan-from-maxroll.py`, then
+`python3 scripts/gear-from-maxroll.py witch-contagion-minions pufby0g9 Campaign=1 "Early Mapping=6" Mid=7 Late=8`
+for each stage's gear).
 
 ## Working preferences
 Short plan before big multi-file changes; just do small fixes. Verify (typecheck, tests, screenshots)

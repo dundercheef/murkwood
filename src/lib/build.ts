@@ -46,6 +46,25 @@ export interface UncutPick {
   source: string;
 }
 
+export interface GearSlot {
+  slot: string;
+  /** the whole advice as one line (older builds have only this) */
+  text: string;
+  /** stats the source marks as required, in the game's wording */
+  want?: string[];
+  /** stats the source marks as optional */
+  nice?: string[];
+  /** a named item the source uses in this slot */
+  pick?: string;
+  source?: string;
+}
+
+/** The gear in effect at stage `si`: that stage's own, or the latest earlier stage that has some. */
+export function gearAt(b: Build, si: number): { from: number; gear: GearSlot[] } {
+  for (let i = Math.min(si, b.stages.length - 1); i >= 0; i--) if (b.stages[i].gear.length) return { from: i, gear: b.stages[i].gear };
+  return { from: -1, gear: [] };
+}
+
 export interface Stage {
   id: string;
   name: string;
@@ -56,7 +75,8 @@ export interface Stage {
   refund?: string[];
   ascendancyNodes: string[];
   skills: SkillPlan[];
-  gear: { slot: string; text: string }[];
+  /** Gear that starts at this stage; the app shows the latest gear at or before the stage you're in. */
+  gear: GearSlot[];
   notes: Note[];
 }
 
@@ -248,6 +268,7 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
         if (sk.source && !srcIds.has(sk.source)) err(at, `${sk.gem} cites unknown source "${sk.source}"`);
       }
     }
+    for (const g of s.gear) if (g.source && !srcIds.has(g.source)) err(at, `${g.slot} gear cites unknown source "${g.source}"`);
     for (const n of s.notes) {
       if (!srcIds.has(n.source)) err(at, `note cites unknown source "${n.source}"`);
       if (!n.patch) err(at, 'note has no patch tag');
@@ -266,6 +287,7 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
       if (!sk.source) gap(at, `${sk.gem} doesn't say where it came from (source)`);
       if (fromUnread(sk.source)) gap(at, `${sk.gem} rests on "${sk.source}", which was only seen in search snippets`);
     }
+    for (const g of s.gear) if (fromUnread(g.source)) gap(at, `${g.slot} gear rests on "${g.source}", only seen in search snippets`);
     for (const n of s.notes) if (fromUnread(n.source)) gap(at, `note rests on "${n.source}", only seen in search snippets: "${n.text.slice(0, 50)}…"`);
   });
   for (const u of b.uncut ?? []) if (fromUnread(u.source)) gap(`uncut ${u.pick}`, `rests on "${u.source}", only seen in search snippets`);

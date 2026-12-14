@@ -102,7 +102,7 @@ function Main({ id, onSwitch }: { id: string; onSwitch: (id: string) => void }) 
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} onEditPlan={update} />
           : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage ?? whereNext(build, data.tree)?.stage ?? 0, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} onEditPlan={update} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
-          : <GearScreen build={build} />}
+          : <GearScreen build={build} stage={stage} />}
       </main>
       {sheet === 'builds' && data && <BuildsSheet data={data} current={id} onPick={(n) => { setSheet(null); if (n !== id) onSwitch(n); }} onClose={() => setSheet(null)} />}
       {sheet === 'game' && data && <GameSheet data={data} build={build} onClose={() => setSheet(null)} />}
