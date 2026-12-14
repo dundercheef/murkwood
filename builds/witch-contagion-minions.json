@@ -8,13 +8,13 @@
   "ascendancyOptions": [
     {
       "name": "Infernalist",
-      "why": "Most minion support in 1.0: Loyal Hellhound, extra hounds from Loyal Pack, and the Demon Magus from Vassal of K'Tash.",
-      "source": "brief"
+      "why": "The one this plan follows (Maxroll's minion guide). From the official tree: Vassal of K'Tash grants a Demon Magus, Loyal Hellhound grants Summon Infernal Hound, Loyal Pack adds 2 more hounds.",
+      "source": "ggg-tree"
     },
     {
       "name": "Lich",
-      "why": "Leans into Essence Drain and Contagion instead of the minions.",
-      "source": "brief"
+      "why": "From the official tree, its notables are about spells and curses, not minions: Eldritch Empowerment (spells deal 30% more damage after an Energy Shield sacrifice), Incessant Cacophony (an extra curse), Rupture the Soul (cursed enemies can explode for Chaos damage).",
+      "source": "ggg-tree"
     }
   ],
   "summary": "Essence Drain and Contagion with skeletons through Act 1, then the Minion Army Infernalist from Maxroll: Raging Spirits, Skeletal Arsonists (later Vaal Guard spectres), the Demon Magus and Pain Offering, through to endgame. Every passive and gem is checked against the official tree and the 1.0 game files.",
@@ -208,10 +208,10 @@
       "gear": [],
       "notes": [
         {
-          "text": "Contagion first, then Essence Drain on the same enemy: when it dies both spread through the pack.",
-          "source": "deadrabb1t",
+          "text": "Contagion first, then Essence Drain on the same enemy. The game's own skill text: if the enemy dies while affected by Contagion, it spreads itself and other Chaos damage over time debuffs (Essence Drain's is one) to nearby enemies.",
+          "source": "game-data",
           "patch": "1.0.0",
-          "verified": false
+          "verified": true
         },
         {
           "text": "When you equip a Rattling Sceptre, summon one extra Skeletal Warrior with the extra Spirit (activate it with the \"+\" in the skill gem tab).",
@@ -1392,13 +1392,15 @@
       "kind": "official",
       "url": "https://github.com/grindinggear/poe2-skilltree-export",
       "author": "Grinding Gear Games",
-      "patch": "1.0.0"
+      "patch": "1.0.0",
+      "seen": "data"
     },
     {
       "id": "pob2",
       "title": "Path of Building 2 data (dev branch, not a 1.0 release)",
       "kind": "data",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "seen": "data"
     },
     {
       "id": "player",
@@ -1457,7 +1459,7 @@
       "title": "Claude's planning notes (how the guide was fitted to your character; not from a guide)",
       "kind": "guide",
       "patch": "1.0.0",
-      "seen": "full",
+      "seen": "own",
       "read": "2026-12-14"
     }
   ],

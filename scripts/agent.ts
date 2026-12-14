@@ -36,7 +36,7 @@ const save = (id: string, b: Build) => {
   writeFileSync(file(id), JSON.stringify(b, null, 2) + '\n');
 };
 const report = (issues: ReturnType<typeof validate>) =>
-  issues.forEach((i) => console.log(`${i.level === 'error' ? 'ERROR' : 'warn '}  ${i.where}: ${i.msg}`));
+  issues.forEach((i) => console.log(`${i.level === 'error' ? 'ERROR' : i.level === 'gap' ? 'GAP  ' : 'warn '}  ${i.where}: ${i.msg}`));
 
 const resolve = (q: string, cls: string): string => {
   if (tree.node(q)) return q;
@@ -49,12 +49,17 @@ const resolve = (q: string, cls: string): string => {
 const [cmd, ...args] = process.argv.slice(2);
 switch (cmd) {
   case 'check': {
+    // gaps (missing supports, empty stages, claims from unread sources) fail the check too, so work
+    // can't be called done with holes in it; --errors-only is for deploys, where a half-planned
+    // build made in the app must not block the site
+    const errorsOnly = args.includes('--errors-only');
     let bad = 0;
     for (const f of readdirSync('builds').filter((f) => f.endsWith('.json'))) {
       const issues = validate(load(f.replace('.json', '')), tree, gems);
       const errors = issues.filter((i) => i.level === 'error').length;
-      bad += errors;
-      console.log(`${errors ? 'FAIL' : 'ok  '}  builds/${f}  (${errors} errors, ${issues.length - errors} warnings)`);
+      const gaps = issues.filter((i) => i.level === 'gap').length;
+      bad += errors + (errorsOnly ? 0 : gaps);
+      console.log(`${errors || (gaps && !errorsOnly) ? 'FAIL' : 'ok  '}  builds/${f}  (${errors} errors, ${gaps} gaps, ${issues.length - errors - gaps} warnings)`);
       report(issues);
     }
     process.exit(bad ? 1 : 0);

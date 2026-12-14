@@ -181,6 +181,21 @@ describe('build validation', () => {
     expect(msgs).toMatch(/"Deadeye" is not a Witch ascendancy/);
     expect(msgs).toMatch(/Withering Touch" is a support gem/);
   });
+  it('reports gaps: no supports, no gems, no source, claims from unread sources', () => {
+    const b = seed();
+    b.stages[0].skills.push({ gem: 'Skeletal Sniper', supports: [] });
+    b.stages[1].skills = [];
+    b.stages[0].notes.push({ text: 'trust me', source: 'deadrabb1t', patch: '1.0.0', verified: false });
+    const gaps = validate(b, tree, gems).filter((i) => i.level === 'gap').map((i) => i.msg).join('\n');
+    expect(gaps).toMatch(/Skeletal Sniper has no supports planned/);
+    expect(gaps).toMatch(/Skeletal Sniper doesn't say where it came from/);
+    expect(gaps).toMatch(/no skill gems planned/);
+    expect(gaps).toMatch(/rests on "deadrabb1t", only seen in search snippets/);
+    // a gem that holds the spells it casts needs no supports
+    expect(gaps).not.toMatch(/Demon Magus/);
+    // gaps are not errors: a half-planned build made in the app still deploys
+    expect(validate(b, tree, gems).filter((i) => i.level === 'error')).toEqual([]);
+  });
   it('requires every note to cite a known source', () => {
     const b = seed();
     b.stages[0].notes.push({ text: 'x', source: 'nobody', patch: '1.0.0', verified: false });

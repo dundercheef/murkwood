@@ -7,7 +7,7 @@ export interface Advice { action: 'make' | 'level'; gem: string; why: string; so
 /** How a source was read, in words the player can judge. */
 export function sourceLabel(s?: Source): string {
   if (!s) return 'no source';
-  const how = s.seen === 'full' ? 'read in full' : s.seen === 'data' ? 'read from its data' : s.seen === 'snippets' ? 'search snippets only, not read' : 'how it was read not recorded';
+  const how = s.seen === 'full' ? 'read in full' : s.seen === 'data' ? 'read from its data' : s.seen === 'snippets' ? 'search snippets only, not read' : s.seen === 'own' ? 'own planning' : 'how it was read not recorded';
   return `${s.author ? `${s.author}, ` : ''}${s.title} · ${how}`;
 }
 

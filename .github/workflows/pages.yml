@@ -26,7 +26,7 @@ jobs:
           cache: npm
       - run: npm ci
       # A build that names a node, gem or ascendancy the 1.0 data doesn't have never ships.
-      - run: npm run agent -- check
+      - run: npm run agent -- check --errors-only
       - run: npm test
       - run: npm run build
         env:

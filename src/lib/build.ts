@@ -9,7 +9,7 @@ export interface Source {
   author?: string;
   patch?: string;
   /** How it was read: the whole source, its data files, or only search-result snippets. */
-  seen?: 'full' | 'data' | 'snippets';
+  seen?: 'full' | 'data' | 'snippets' | 'own';
   /** Date it was read (YYYY-MM-DD). */
   read?: string;
   /** Where the saved copy or digest lives in this repo, e.g. docs/research/maxroll-pufby0g9.md */
@@ -99,7 +99,8 @@ export interface Build {
 }
 
 export interface Issue {
-  level: 'error' | 'warn';
+  /** error: the plan is wrong. gap: the plan is incomplete or rests on something nobody read. */
+  level: 'error' | 'gap' | 'warn';
   where: string;
   msg: string;
 }
@@ -178,6 +179,7 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
   const out: Issue[] = [];
   const err = (where: string, msg: string) => out.push({ level: 'error', where, msg });
   const warn = (where: string, msg: string) => out.push({ level: 'warn', where, msg });
+  const gap = (where: string, msg: string) => out.push({ level: 'gap', where, msg });
 
   if (b.schema !== 1) err('build', `unknown schema ${b.schema}`);
   if (b.patch !== tree.patch) err('build', `build is for patch ${b.patch}, tree data is ${tree.patch}`);
@@ -251,6 +253,23 @@ export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
       if (!n.patch) err(at, 'note has no patch tag');
     }
   });
+
+  // completeness: what a full build needs, and nothing resting on a source nobody read
+  const unread = new Set(b.sources.filter((x) => x.seen === 'snippets').map((x) => x.id));
+  const fromUnread = (id: string | undefined) => !!id && unread.has(id);
+  b.stages.forEach((s, si) => {
+    const at = `stage ${si + 1} (${s.name})`;
+    if (s.skills.length === 0) gap(at, 'no skill gems planned');
+    for (const sk of s.skills) {
+      // a gem whose sockets hold the spells it casts (Demon Magus) needs no supports
+      if (sk.supports.length === 0 && !(sk.casts?.length)) gap(at, `${sk.gem} has no supports planned`);
+      if (!sk.source) gap(at, `${sk.gem} doesn't say where it came from (source)`);
+      if (fromUnread(sk.source)) gap(at, `${sk.gem} rests on "${sk.source}", which was only seen in search snippets`);
+    }
+    for (const n of s.notes) if (fromUnread(n.source)) gap(at, `note rests on "${n.source}", only seen in search snippets: "${n.text.slice(0, 50)}…"`);
+  });
+  for (const u of b.uncut ?? []) if (fromUnread(u.source)) gap(`uncut ${u.pick}`, `rests on "${u.source}", only seen in search snippets`);
+  for (const o of b.ascendancyOptions) if (fromUnread(o.source)) gap(`ascendancy ${o.name}`, `rests on "${o.source}", only seen in search snippets`);
 
   if (gems) {
     const known = new Map(gems.map((g) => [g.name.toLowerCase(), g]));

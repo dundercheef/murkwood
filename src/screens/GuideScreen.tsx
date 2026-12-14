@@ -4,6 +4,7 @@ import { blankStage, nextLevels } from '../lib/plan';
 import { passivesThrough, type Build } from '../lib/build';
 import { Gem, spriteStyle } from '../ui/Sprite';
 import { gemColor } from './CharacterScreen';
+import { sourceLabel } from '../lib/gemplan';
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
@@ -50,7 +51,7 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
               <span>
                 <span className="asc-name">{a.name}</span>
                 {o && <p>{o.why}</p>}
-                <span className="src">{on ? 'Chosen · tap to undo' : o ? `${src(o.source)?.title ?? o.source} · unverified` : 'Tap to choose'}</span>
+                <span className="src">{on ? 'Chosen · tap to undo' : o ? sourceLabel(src(o.source)) : 'Tap to choose'}</span>
               </span>
             </button>
           );
@@ -125,7 +126,7 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
                           <span>{k.gem}{k.supports.length > 0 && <span className="muted"> + {k.supports.join(', ')}</span>}
                             {k.casts && k.casts.length > 0 && <span className="muted"> · casts {k.casts.join(', ')}</span>}
                             {k.role && <span className="role">{k.role}</span>}
-                            {k.source && <span className="src">{src(k.source)?.author ?? src(k.source)?.title}</span>}
+                            {k.source && <span className="src">{sourceLabel(src(k.source))}</span>}
                           </span>
                         </li>
                       ))}
@@ -145,7 +146,7 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
                       {s.notes.map((n, j) => (
                         <li key={j}>
                           {n.text}
-                          <span className="src">{src(n.source)?.author ?? src(n.source)?.title} · {n.patch}{!n.verified && <> · <span className="unverified">unverified</span></>}</span>
+                          <span className="src">{sourceLabel(src(n.source))} · {n.patch}{n.verified ? ' · verified' : <> · <span className="unverified">unverified</span></>}</span>
                         </li>
                       ))}
                     </ul>

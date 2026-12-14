@@ -76,7 +76,7 @@ jobs:
               'Level 12. Took Raw Destruction and two Spell and Minion Damage nodes. Fire resistance now 18%.'>",
               "unread": ["<things you could not read>"]}
             Set top-level updatedAt to now and updatedBy to "claude-screenshots".
-            Finish by running `npm run agent -- check`; fix anything it reports in what you changed.
+            Finish by running `npm run agent -- check --errors-only`; fix any error it reports in what you changed (gaps in the plan are not yours to fill).
 
       - name: Validate and commit
         if: steps.batch.outputs.dir != ''
@@ -85,7 +85,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if npm run agent -- check; then
+          if npm run agent -- check --errors-only; then
             git rm -r -q "$DIR"
             git add builds
             git commit -m "Update character from screenshots (${DIR#inbox/})"
