@@ -1,8 +1,7 @@
 import { useEffect, useRef } from 'react';
 
-// Torchlight on stone: one warm key from the upper left and slow, dim dust drifting through it.
-// From the Tidepatch lesson: StudioBackground + dim FloatingParticles reads as dust in lamp light,
-// where an aurora reads cold and digital. WebGPU only, so the CSS layer under it is the real fallback.
+// Torchlight on stone: one warm key light from the upper left, breathing slowly. No particles:
+// the player found floating dust distracting (2026-12-14). WebGPU only; the CSS layer is the fallback.
 export function Ambience() {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
@@ -11,10 +10,9 @@ export function Ambience() {
     let inst: { destroy(): void } | null = null;
     let dead = false;
     (async () => {
-      const [{ createShader }, studio, dust] = await Promise.all([
+      const [{ createShader }, studio] = await Promise.all([
         import('shaders/js'),
         import('shaders/core/StudioBackground'),
-        import('shaders/core/FloatingParticles'),
       ]);
       if (dead) return;
       inst = await createShader(
@@ -31,17 +29,10 @@ export function Ambience() {
                 wallCurvature: 0, ambientIntensity: 30, ambientSpeed: 0.4, seed: 7,
               },
             },
-            {
-              type: 'FloatingParticles', id: 'dust',
-              props: {
-                particleColor: '#e2b878', count: 140, particleSize: 0.7, softness: 0.7, speed: 0.04,
-                angle: 75, speedVariance: 0.6, angleVariance: 50, randomness: 0.8, twinkle: 0.35, cursorStrength: 0,
-              },
-            },
           ],
         } as never,
         {
-          components: [(studio as any).default, (dust as any).default],
+          components: [(studio as any).default],
           disableTelemetry: true,
           onReady: () => document.body.classList.add('fx-ready'),
           onError: () => document.body.classList.remove('fx-ready'),

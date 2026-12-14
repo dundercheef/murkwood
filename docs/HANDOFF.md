@@ -21,6 +21,7 @@
 - Node names repeat (there are two "Living Death" nodes). The agent refuses ambiguous names.
 - `out` holds 6,612 links but `connections` (arc geometry) covers only 2,227. Draw every link from `out`, and take arc centres from either end's `connections`.
 - Atlas `meta.scale` is 0.5, so the world size of a sprite is its pixel size ÷ 0.5. The class art (1500 px) is good for hero art and the icon. Node icons are only 34 px.
+- Floating dust particles were too distracting for Manny (removed 2026-12-14); keep backgrounds still apart from the slow light.
 - shaders 5.0.1 imports from `shaders/js` and `shaders/core/<Name>`. Headless Chromium gets WebGPU with `--enable-unsafe-webgpu --use-webgpu-adapter=swiftshader`.
 - Support suggestions matched on gem tags were misleading (mostly Lineage supports), so they're removed until real 1.0 data exists.
 - Service worker: clone the response before returning it, or nothing gets cached.
