@@ -325,9 +325,10 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
 .sheet-body { padding: 18px 22px 22px; }
 .field { display: grid; gap: 4px; margin-top: 14px; }
 .field label { font: 14px var(--caps); letter-spacing: 0.1em; color: var(--muted); }
-.field input, .field select { background: transparent; border: 0; border-bottom: 1px solid var(--rule-hi); padding: 7px 0; outline: none; }
+.field input, .field select, .field textarea { width: 100%; min-width: 0; background: transparent; border: 0; border-bottom: 1px solid var(--rule-hi); padding: 7px 0; outline: none; }
 .field input:focus { border-color: var(--gold); }
 .fgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 16px; }
+.fgrid > * { min-width: 0; }
 .fgrid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .sheet-acts { display: flex; justify-content: flex-end; gap: 24px; margin-top: 26px; }
 .sheet p { font-size: 15.5px; color: var(--muted); margin: 10px 0 0; }
@@ -344,3 +345,18 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
   .vital:nth-child(even) { border-left: 1px solid var(--rule); }
   .vital:nth-child(n+3) { border-top: 1px solid var(--rule); }
 }
+
+/* ---------- screenshots ---------- */
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin-top: 14px; }
+.shots figure { margin: 0; position: relative; aspect-ratio: 16 / 10; background: #000; border: 1px solid var(--rule-hi); }
+.shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shots button { position: absolute; top: 2px; right: 2px; width: 26px; height: 26px; color: var(--text); background: rgba(0, 0, 0, 0.7); font-size: 18px; line-height: 1; }
+.pick { display: flex; align-items: center; gap: 14px; margin-top: 14px; }
+.pick input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.field textarea { resize: vertical; min-height: 64px; font: 16px/1.4 var(--serif); }
+.waiting { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.waiting b { color: var(--gold-hi); font-weight: 500; }
+
+.reading { display: inline-block; width: 7px; height: 7px; margin-right: 6px; transform: rotate(45deg); background: var(--gold); animation: blink 1.2s steps(2) infinite; }
+.update-note { margin-top: 14px; max-width: 560px; padding-left: 12px; border-left: 1px solid var(--gold-dim); font-size: 15.5px; }
+.update-note .src { display: block; }

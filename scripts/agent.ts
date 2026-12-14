@@ -7,6 +7,8 @@
 //   npm run agent -- route <build> <stage#> <node id or exact name>...
 //                                                append the fewest-points path to each target
 //   npm run agent -- unroute <build> <stage#> <node id>   drop a node (and anything cut off after it)
+//   npm run agent -- own <build> <node id or exact name>...  mark passives the player has actually taken
+//   npm run agent -- inbox                       list screenshot batches waiting in inbox/
 
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { Tree } from '../src/lib/tree.ts';
@@ -103,6 +105,25 @@ switch (cmd) {
     save(id, b);
     break;
   }
+  case 'own': {
+    const [id, ...targets] = args;
+    const b = load(id);
+    const c = b.character!;
+    for (const t of targets) {
+      const node = resolve(t, b.class);
+      if (!c.passives.includes(node)) c.passives.push(node);
+      console.log(`owned: ${tree.view(node, b.class)!.name} (#${node})`);
+    }
+    save(id, b); // refuses if any owned node doesn't connect to the start
+    break;
+  }
+  case 'inbox': {
+    let dirs: string[] = [];
+    try { dirs = readdirSync('inbox', { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort(); } catch { /* none */ }
+    if (!dirs.length) console.log('inbox is empty');
+    for (const d of dirs) console.log(`inbox/${d}: ${readdirSync(`inbox/${d}`).join(', ')}`);
+    break;
+  }
   default:
-    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 11).join('\n'));
+    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 13).join('\n'));
 }

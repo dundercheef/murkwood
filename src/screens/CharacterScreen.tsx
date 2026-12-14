@@ -1,5 +1,6 @@
 import type { GameData } from '../lib/data';
 import type { Build } from '../lib/build';
+import type { InboxBatch } from '../lib/sync';
 import { Gem, GEM_COLOR, spriteStyle } from '../ui/Sprite';
 
 
@@ -10,9 +11,14 @@ export function gemColor(data: GameData, name: string) {
   return int >= str && int >= dex && int > 0 ? GEM_COLOR.int : dex >= str && dex > 0 ? GEM_COLOR.dex : str > 0 ? GEM_COLOR.str : GEM_COLOR.none;
 }
 
-export function CharacterScreen({ data, build, go, onEdit }: {
+export function CharacterScreen({ data, build, go, onEdit, onShots, inbox }: {
   data: GameData; build: Build; go: (tab: string, stage?: number) => void; onEdit: () => void;
+  onShots: () => void; inbox: InboxBatch[];
 }) {
+  const pending = inbox.filter((b) => !b.files.some((f) => f.name === 'failed.md'));
+  const failed = inbox.filter((b) => b.files.some((f) => f.name === 'failed.md'));
+  const waiting = pending.reduce((n, b) => n + b.files.filter((f) => f.name.endsWith('.jpg')).length, 0);
+  const last = build.updates?.filter((u) => u.source === 'screenshots').at(-1);
   const c = build.character!;
   const owned = new Set(c.passives);
   const plan = build.stages.flatMap((s, i) => s.passives.map((id) => ({ id, stage: i })));
@@ -35,7 +41,20 @@ export function CharacterScreen({ data, build, go, onEdit }: {
           <div className="eyebrow">{c.platform} · {build.class}{build.ascendancy ? ` · ${build.ascendancy}` : ''}</div>
           <h1 className="hero-name">{c.name}</h1>
           <div className="hero-line">Level <b>{c.level}</b> · {c.act}, {c.zone}</div>
-          <div className="asof">From your character screen, {new Date(c.asOf + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. <button className="act quiet" onClick={onEdit} style={{ marginLeft: 8 }}>Update</button></div>
+          <div className="asof">{c.source === 'player' ? 'From your character screen' : c.source === 'screenshots' ? 'From your screenshots' : c.source}, {new Date(c.asOf + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. </div>
+          <div className="asof" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 22px', marginTop: 12 }}>
+            <button className="act" onClick={onShots}>Send screenshots</button>
+            <button className="act quiet" onClick={onEdit}>Type it in</button>
+          </div>
+          {waiting > 0 && <div className="waiting"><span className="reading" aria-hidden /> Claude is reading <b>{waiting} screenshot{waiting > 1 ? 's' : ''}</b>. This page updates by itself, usually within two minutes.</div>}
+          {failed.length > 0 && <div className="waiting" style={{ color: 'var(--life)' }}>Couldn't update from the screenshots sent {failed[0].name.slice(0, 10)}. Try sharper shots, or send them again.</div>}
+          {last && waiting === 0 && (
+            <div className="update-note">
+              <span className="src">From screenshots · {new Date(last.at).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}</span>
+              {last.summary}
+              {last.unread && last.unread.length > 0 && <span className="muted"> Couldn't read: {last.unread.join('; ')}.</span>}
+            </div>
+          )}
         </div>
       </section>
 

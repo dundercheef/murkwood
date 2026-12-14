@@ -3,6 +3,7 @@ name: Check and deploy
 on:
   push:
     branches: [main]
+    paths-ignore: ['inbox/**'] # screenshots for Claude don't change the site
   workflow_dispatch:
 
 permissions:

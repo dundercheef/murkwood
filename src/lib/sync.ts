@@ -57,6 +57,36 @@ export async function pull(s: SyncSettings, id: string): Promise<{ build: Build;
   return { build: JSON.parse(unb64(j.content)), sha: j.sha };
 }
 
+/** Full GitHub tokens: fine-grained are 93 chars, classic 40. A shorter paste was cut off. */
+export function tokenProblem(t: string): string | null {
+  if (!t) return null;
+  if (/^github_pat_/.test(t)) return t.length < 93 ? `This token is ${t.length} characters; a full one is 93. It was cut off when copied.` : null;
+  if (/^gh[pousr]_/.test(t)) return t.length < 40 ? `This token is ${t.length} characters; a full one is 40. It was cut off when copied.` : null;
+  return 'This doesn\'t look like a GitHub token. They start with github_pat_.';
+}
+
+export interface InboxBatch { name: string; files: { name: string; path: string; sha: string }[] }
+
+/** Screenshot batches waiting in inbox/<batch>/ for the agent to read. */
+export async function listInbox(s: SyncSettings): Promise<InboxBatch[]> {
+  const r = await api(s, `contents/inbox?ref=${encodeURIComponent(s.branch)}`);
+  if (r.status === 404) return [];
+  if (!r.ok) throw new SyncError(r.status, explain(r.status, s));
+  const dirs = (await r.json() as { name: string; type: string }[]).filter((d) => d.type === 'dir');
+  return Promise.all(dirs.map(async (d) => {
+    const rr = await api(s, `contents/inbox/${d.name}?ref=${encodeURIComponent(s.branch)}`);
+    const files = rr.ok ? (await rr.json() as { name: string; path: string; sha: string }[]) : [];
+    return { name: d.name, files: files.map(({ name, path, sha }) => ({ name, path, sha })) };
+  }));
+}
+
+/** Create one file (base64 content) with its own commit. */
+export async function putFile(s: SyncSettings, path: string, base64: string, message: string): Promise<void> {
+  const r = await api(s, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message, content: base64, branch: s.branch }) });
+  if (!r.ok) throw new SyncError(r.status, explain(r.status, s));
+}
+export const textB64 = (t: string) => b64(t);
+
 export type PushResult = { ok: true; sha: string } | { ok: false; conflict: boolean; message: string };
 
 export async function push(s: SyncSettings, b: Build, sha: string | null, what: string): Promise<PushResult> {

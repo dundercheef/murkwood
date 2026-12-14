@@ -99,6 +99,12 @@ describe('GitHub sync', () => {
     expect(err).toBeInstanceOf(SyncError);
     expect(err.message).toMatch(/did not accept the token/);
   });
+  it('spots a token that was cut off when copied', async () => {
+    const { tokenProblem } = await import('../src/lib/sync');
+    expect(tokenProblem('github_pat_' + 'a'.repeat(44))).toMatch(/55 characters; a full one is 93/);
+    expect(tokenProblem('github_pat_' + 'a'.repeat(82))).toBeNull();
+    expect(tokenProblem('hello')).toMatch(/doesn't look like a GitHub token/);
+  });
   it('never writes without a token', async () => {
     const { push } = await import('../src/lib/sync');
     const f = vi.fn(); vi.stubGlobal('fetch', f);

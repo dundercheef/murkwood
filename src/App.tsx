@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { loadGameData, type GameData } from './lib/data';
 import { BUNDLED, useBuild, type SyncState } from './lib/useBuild';
-import { loadSettings, saveSettings, type SyncSettings } from './lib/sync';
+import { listInbox, loadSettings, saveSettings, tokenProblem, type InboxBatch, type SyncSettings } from './lib/sync';
+import { ShotsSheet } from './ui/ShotsSheet';
 import type { Build, Character } from './lib/build';
 import { Ambience } from './ui/Ambience';
 import { CharacterScreen } from './screens/CharacterScreen';
@@ -38,7 +39,22 @@ export default function App() {
   const [data, setData] = useState<GameData | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
   const [{ tab, stage }, setRoute] = useState(fromHash);
-  const [sheet, setSheet] = useState<'sync' | 'edit' | null>(null);
+  const [sheet, setSheet] = useState<'sync' | 'edit' | 'shots' | null>(null);
+  const [inbox, setInbox] = useState<InboxBatch[]>([]);
+  const checkInbox = () => { const s = loadSettings(); if (s.token) listInbox(s).then(setInbox, () => {}); };
+  useEffect(() => {
+    checkInbox();
+    const on = () => document.visibilityState === 'visible' && checkInbox();
+    document.addEventListener('visibilitychange', on);
+    return () => document.removeEventListener('visibilitychange', on);
+  }, []);
+  const working = inbox.some((b) => !b.files.some((f) => f.name === 'failed.md'));
+  useEffect(() => {
+    if (!working) return;
+    const t = setInterval(() => { checkInbox(); refresh(); }, 15000);
+    return () => clearInterval(t);
+  }, [working, refresh]);
+  useEffect(() => { if (!working) refresh(); }, [working, refresh]); // pick up the result as the batch clears
 
   useEffect(() => { loadGameData(build.class).then(setData, (e) => setFailed(String(e))); }, [build.class]);
   useEffect(() => {
@@ -72,12 +88,13 @@ export default function App() {
       <main className={tab === 'tree' ? 'bleed' : ''}>
         {failed ? <div className="loading">Could not load the tree data. {failed}</div>
           : !data ? <div className="loading">Reading the tree</div>
-          : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} />
+          : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} inbox={inbox} />
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
           : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onToggleOwned={toggleOwned} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>
+      {sheet === 'shots' && <ShotsSheet onClose={() => setSheet(null)} onSent={() => { setSheet(null); checkInbox(); }} />}
       {sheet === 'sync' && <SyncSheet sync={sync} onClose={() => setSheet(null)} onSaved={() => { setSheet(null); refresh(); }} onDiscard={discardLocal} />}
       {sheet === 'edit' && build.character && (
         <EditSheet c={build.character} onClose={() => setSheet(null)}
@@ -124,6 +141,7 @@ function SyncSheet({ sync, onClose, onSaved, onDiscard }: { sync: SyncState; onC
         <label>Access token</label>
         <input {...f('token')} type="password" autoComplete="off" placeholder="Only needed to save changes" />
       </div>
+      {tokenProblem(s.token) && <p style={{ color: 'var(--life)' }}>{tokenProblem(s.token)}</p>}
       <p>Make a fine-grained token on GitHub (Settings, Developer settings) for this one repo, with Contents set to read and write. It stays on this device.</p>
       <div className="sheet-acts">
         {sync.kind === 'conflict' && <button className="act quiet" onClick={() => { onDiscard(); onClose(); }}>Use the repo's copy</button>}

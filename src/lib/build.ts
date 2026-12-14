@@ -69,6 +69,8 @@ export interface Build {
   sources: Source[];
   updatedAt: string;
   updatedBy: string;
+  /** What changed and why, newest last (screenshot reads, agent edits). */
+  updates?: { at: string; source: 'screenshots' | 'agent' | 'app'; summary: string; unread?: string[] }[];
 }
 
 export interface Issue {

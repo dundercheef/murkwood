@@ -25,8 +25,17 @@ The app (React PWA on GitHub Pages) and you (the agent) read and write the **sam
 - `npm run agent -- find "<text>" [Class]` search node names and stats (class-aware)
 - `npm run agent -- route witch-contagion-minions <stage#> "<Node name>"|<id> ...` add the fewest-points path
 - `npm run agent -- unroute witch-contagion-minions <stage#> <id>`
+- `npm run agent -- own witch-contagion-minions <id|"Name"> ...` mark passives the player actually took
+- `npm run agent -- inbox` list screenshot batches waiting in `inbox/`
 - `npm run data` re-snapshot after a patch (see below)
 - `npm run dev`, `npm test`, `npm run typecheck`, `npm run build`
+
+## Screenshots
+The app's "Send screenshots" uploads `inbox/<batch>/NN.jpg` plus `note.md` (written last). That push starts
+`.github/workflows/screenshots.yml`, which runs Claude on the batch, lets it change only `character` (and a
+chosen `ascendancy`), appends to `updates`, runs the build check, then deletes the batch, or writes
+`failed.md` and restores the build. It needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`).
+In a normal session, "update from screenshots" means: do the same steps by hand for any batch still waiting.
 
 ## After each 1.0.x patch
 1. `git -C data/raw/src pull` (clone https://github.com/grindinggear/poe2-skilltree-export into
