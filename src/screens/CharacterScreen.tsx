@@ -11,9 +11,9 @@ export function gemColor(data: GameData, name: string) {
   return int >= str && int >= dex && int > 0 ? GEM_COLOR.int : dex >= str && dex > 0 ? GEM_COLOR.dex : str > 0 ? GEM_COLOR.str : GEM_COLOR.none;
 }
 
-export function CharacterScreen({ data, build, go, onEdit, onShots, inbox }: {
+export function CharacterScreen({ data, build, go, onEdit, onShots, onGame, inbox }: {
   data: GameData; build: Build; go: (tab: string, stage?: number) => void; onEdit: () => void;
-  onShots: () => void; inbox: InboxBatch[];
+  onShots: () => void; onGame: () => void; inbox: InboxBatch[];
 }) {
   const pending = inbox.filter((b) => !b.files.some((f) => f.name === 'failed.md'));
   const failed = inbox.filter((b) => b.files.some((f) => f.name === 'failed.md'));
@@ -40,6 +40,7 @@ export function CharacterScreen({ data, build, go, onEdit, onShots, inbox }: {
           <div className="asof" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 22px', marginTop: 12 }}>
             <button className="act" onClick={onShots}>Send screenshots</button>
             <button className="act quiet" onClick={onEdit}>Type it in</button>
+            <button className="act quiet" onClick={onGame}>Put the plan in the game</button>
           </div>
           {waiting > 0 && <div className="waiting"><span className="reading" aria-hidden /> Claude is reading <b>{waiting} screenshot{waiting > 1 ? 's' : ''}</b>. This page updates by itself, usually within two minutes.</div>}
           {failed.length > 0 && <div className="waiting" style={{ color: 'var(--life)' }}>Couldn't update from the screenshots sent {failed[0].name.slice(0, 10)}. Try sharper shots, or send them again.</div>}

@@ -79,7 +79,7 @@ export interface Issue {
   msg: string;
 }
 
-export interface GemInfo { name: string; type: string; tags: string[]; support: boolean }
+export interface GemInfo { name: string; type: string; tags: string[]; support: boolean; /** game path used by .build files, verbatim */ id?: string }
 
 /** All passives up to and including stage `i` (stages only list what is new). */
 export const passivesThrough = (b: Build, i: number) => b.stages.slice(0, i + 1).flatMap((s) => s.passives);

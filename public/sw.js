@@ -2,10 +2,13 @@
 // Patch data and art: cache first, because a given patch folder never changes.
 // GitHub API calls are never cached here; the app keeps its own copy for offline.
 const SHELL = 'shell-v3';
-const DATA = 'data-v1';
+const DATA = 'data-v2'; // v2: tree.json and gems.json gained game ids for .build files
 
 self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener('activate', (e) => e.waitUntil(
+  caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== SHELL && k !== DATA).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()),
+));
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);

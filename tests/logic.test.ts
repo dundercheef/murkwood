@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { Tree } from '../src/lib/tree';
+import { toBuildFile } from '../src/lib/buildfile';
 import { validate, passivesThrough, whereNext, type Build } from '../src/lib/build';
 
 const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
@@ -60,6 +61,40 @@ describe('where the player is', () => {
     expect(whereNext(b, tree)).toEqual({ target: s1[6], stage: 0, path: [s1[5], s1[6]] });
     b.character!.passives = [];
     expect(whereNext(b, tree)!.path).toEqual(s1.slice(0, 5)); // Raw Destruction is the first notable
+  });
+});
+
+describe('in-game .build file', () => {
+  const b: Build = JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+  const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
+  it('uses GGG passive ids in plan order, like real exports', () => {
+    const { file, problems } = toBuildFile(b, tree, gems);
+    expect(problems).toEqual([]);
+    expect(file!.passives).toHaveLength(b.stages.reduce((n, s) => n + s.passives.length, 0));
+    // node 4739 etc.; the same four open a real Mobalytics Sorceress export
+    expect(file!.passives.slice(0, 4).map((p) => p.id)).toEqual(['spells18', 'spells15', 'spell_criticals2__', 'spell_criticals1']);
+    expect(file!.passives[0].level_interval).toEqual([1, 100]);
+    expect(file!.name.length).toBeLessThanOrEqual(40);
+    expect(file!.ascendancy).toBeUndefined(); // not chosen yet
+    expect(/[^\x00-\x7f]/.test(JSON.stringify(file))).toBe(false);
+  });
+  it('copies gem paths verbatim, including the traps', () => {
+    const ids = toBuildFile(b, tree, gems).file!.skills.map((s) => s.id);
+    expect(ids).toContain('Metadata/Items/Gem/SkillGemUnearth'); // singular "Gem" is real
+    expect(ids).toContain('Metadata/Items/Gems/SkillGemSkeletalSniper'); // not the earlier duplicate in Gems.lua
+    expect(ids).toContain('Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill');
+    expect(new Set(ids).size).toBe(ids.length); // each gem once
+  });
+  it('refuses to guess', () => {
+    const odd = structuredClone(b);
+    odd.stages[0].skills.push({ gem: 'Spark', supports: [] }); // two gems share that name
+    odd.stages[0].skills.push({ gem: 'Not A Gem', supports: [] });
+    const r = toBuildFile(odd, tree, gems);
+    expect(r.file).toBeUndefined();
+    expect(r.problems.join(' ')).toMatch(/Spark.*2 different gems.*Not A Gem/);
+  });
+  it('maps a chosen ascendancy to its game id', () => {
+    expect(toBuildFile({ ...b, ascendancy: 'Lich' }, tree, gems).file!.ascendancy).toBe('Witch3');
   });
 });
 

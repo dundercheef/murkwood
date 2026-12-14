@@ -27,6 +27,7 @@ The app (React PWA on GitHub Pages) and you (the agent) read and write the **sam
 - `npm run agent -- unroute witch-contagion-minions <stage#> <id>`
 - `npm run agent -- own witch-contagion-minions <id|"Name"> ...` mark passives the player actually took
 - `npm run agent -- inbox` list screenshot batches waiting in `inbox/`
+- `npm run agent -- buildfile witch-contagion-minions [out]` write the in-game Build Planner `.build` file
 - `npm run data` re-snapshot after a patch (see below)
 - `npm run dev`, `npm test`, `npm run typecheck`, `npm run build`
 
@@ -36,6 +37,14 @@ The app's "Send screenshots" uploads `inbox/<batch>/NN.jpg` plus `note.md` (writ
 chosen `ascendancy`), appends to `updates`, runs the build check, then deletes the batch, or writes
 `failed.md` and restores the build. It needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`).
 In a normal session, "update from screenshots" means: do the same steps by hand for any batch still waiting.
+
+## In-game .build file
+`src/lib/buildfile.ts` turns the plan into GGG's Build Planner format (the app's "Put the plan in the game").
+Passive ids are the tree export's `id` (`gid` in our snapshot); gem ids are PoB2's `gameId`, copied verbatim
+(mixed `Gem/`/`Gems/` spelling is real; Gems.lua repeats some keys and the later entry wins). It refuses to
+export rather than guess. Verified 2026-12-14 against the extracted 1.0 game data (repoe-fork/poe2) and real
+Mobalytics exports; whether uploads reach the player's PS5 is not yet confirmed. Details:
+`docs/research-build-sites.md`.
 
 ## After each 1.0.x patch
 1. `git -C data/raw/src pull` (clone https://github.com/grindinggear/poe2-skilltree-export into

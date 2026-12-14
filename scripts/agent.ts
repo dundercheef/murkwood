@@ -9,9 +9,11 @@
 //   npm run agent -- unroute <build> <stage#> <node id>   drop a node (and anything cut off after it)
 //   npm run agent -- own <build> <node id or exact name>...  mark passives the player has actually taken
 //   npm run agent -- inbox                       list screenshot batches waiting in inbox/
+//   npm run agent -- buildfile <build> [out]     write the in-game Build Planner .build file
 
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { Tree } from '../src/lib/tree.ts';
+import { toBuildFile, serializeBuildFile, buildFileName } from '../src/lib/buildfile.ts';
 import { validate, passivesThrough, type Build, type GemInfo } from '../src/lib/build.ts';
 
 const manifest = JSON.parse(readFileSync('public/data/manifest.json', 'utf8'));
@@ -124,6 +126,14 @@ switch (cmd) {
     for (const d of dirs) console.log(`inbox/${d}: ${readdirSync(`inbox/${d}`).join(', ')}`);
     break;
   }
+  case 'buildfile': {
+    const { file: f, problems } = toBuildFile(load(args[0]), tree, gems);
+    if (!f) { problems.forEach((p) => console.log('ERROR  ' + p)); process.exitCode = 1; break; }
+    const out = args[1] ?? buildFileName(f);
+    writeFileSync(out, serializeBuildFile(f));
+    console.log(`wrote ${out}: ${f.passives.length} passives, ${f.skills.length} skills${f.ascendancy ? ', ascendancy ' + f.ascendancy : ''}`);
+    break;
+  }
   default:
-    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 13).join('\n'));
+    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 14).join('\n'));
 }

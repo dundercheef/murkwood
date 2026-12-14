@@ -32,6 +32,19 @@ The format (from GGG's docs as quoted by PraedythXIV/poe2-build-converter, MIT, 
   `lightning34` "Principal Infusion", which the Witch sees as Entropy). Probably yes, since the game applies
   the swap.
 
+## What we verified for our exporter (2026-12-14)
+- All 5,422 node number -> id pairs in our tree snapshot match the game's own extracted 1.0 data
+  (repoe-fork/poe2 `passive_skill_trees/Default.json`, commit 7e93110, 2026-12-13): 0 mismatches.
+- Every passive (45) and skill (6) id in our file exists in that game data; Witch1 (Infernalist) and
+  Witch3 (Lich) exist as ascendancy ids.
+- Our first four passive ids are the same four that open a real Mobalytics Sorceress export.
+- Traps found and handled: PoB2's Gems.lua lists `SkillGemSkeletalSniper` twice with different gameIds
+  (Lua keeps the later one, `.../SkillGemSkeletalSniper`, which real PoB exports also use); Unearth and Mana
+  Drain really are `Metadata/Items/Gem/...` (singular); Skeletal Warrior is `...SkeletalWarriorWeaponSkill`.
+- Real files keep names to 40 characters and use plain ASCII; ours does too.
+- Still unconfirmed: whether the uploaded file shows up in the PS5 Build Planner, and whether the planner
+  treats `level_interval` exactly as "from this level on". Only the game can confirm these.
+
 ## Mobalytics
 - Planner: build overview, strengths/weaknesses, gear with priority order, **passive notable priority**,
   atlas tree, quest rewards; exports PoB code, loot filter and in-game build file; "subscribe" pushes the

@@ -106,6 +106,8 @@ for (const [id, n] of Object.entries(N)) {
     name: n.name, kind, x: Math.round(n.x * 10) / 10, y: Math.round(n.y! * 10) / 10,
     stats: (n.stats ?? []).map(cleanStat),
   };
+  // GGG's PassiveSkills id (e.g. "spells18"): what the in-game Build Planner's .build files use
+  if ((n as any).id) out.gid = (n as any).id;
   if (n.icon && kind !== 'mastery') {
     const s = sprite(`${iconKind}Active:${n.icon}`);
     if (s >= 0) { out.sprite = s; sprite(`${iconKind}Inactive:${n.icon}`); }
@@ -148,15 +150,20 @@ let gems: any[] = [];
 let pobMeta: any = null;
 if (existsSync(POB)) {
   const lua = readFileSync(join(POB, 'src/Data/Gems.lua'), 'utf8');
-  const blocks = lua.split(/\n\t\["Metadata\/Items\/Gems\//).slice(1);
-  for (const b of blocks) {
+  // Gems.lua is a Lua table: when a key appears twice, the later entry is the real one
+  // (Skeletal Sniper is listed twice with different gameIds). Keep the last block per key.
+  const byKey = new Map<string, string>();
+  const parts = lua.split(/\n\t\["(Metadata\/Items\/Gems?\/[^"]+)"\] = \{/);
+  for (let i = 1; i < parts.length; i += 2) { byKey.delete(parts[i]); byKey.set(parts[i], parts[i + 1]); }
+  for (const b of byKey.values()) {
     const g = (k: string) => b.match(new RegExp(`\\n\\t\\t${k} = "([^"]*)"`))?.[1];
     const num = (k: string) => Number(b.match(new RegExp(`\\n\\t\\t${k} = (\\d+)`))?.[1] ?? 0);
     const name = g('name');
     if (!name) continue;
     const tagStr = g('tagString') ?? '';
     const support = /\n\t\t\tsupport = true/.test(b);
-    gems.push({ name, type: g('gemType') ?? '', tags: tagStr ? tagStr.split(', ') : [], support,
+    // gameId is the exact path .build files use, mixed Gem/Gems spelling and all; never rebuild it
+    gems.push({ name, id: g('gameId'), type: g('gemType') ?? '', tags: tagStr ? tagStr.split(', ') : [], support,
       req: { str: num('reqStr'), dex: num('reqDex'), int: num('reqInt') }, tier: num('Tier') });
   }
   const c = sh('git log -1 "--format=%H|%cI"', POB).split('|');

@@ -370,3 +370,10 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
   background: rgba(10, 8, 6, 0.94); border: 1px solid #4a3d2a; color: var(--text); animation: rise 0.18s ease-out;
 }
 @media (max-width: 720px) { .undo { bottom: calc(var(--nav-h) + 14px + env(safe-area-inset-bottom)); } }
+
+/* "Put the plan in the game" */
+.steps { margin: 14px 0; padding-left: 1.3em; display: grid; gap: 12px; }
+.steps li::marker { color: var(--gold-dim); font-family: var(--caps); }
+.steps a { color: var(--gold); }
+.problems { margin: 8px 0 0; padding-left: 1.2em; color: var(--muted); }
+.sheet-body .small { font-size: 14.5px; line-height: 1.45; }

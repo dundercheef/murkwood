@@ -16,6 +16,8 @@ export interface TreeNode {
   multipleChoice?: boolean;
   choiceOption?: boolean;
   free?: boolean;
+  /** GGG PassiveSkills id, used by the in-game Build Planner (.build files) */
+  gid?: string;
 }
 
 export interface TreeClass {

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { loadGameData, type GameData } from './lib/data';
 import { BUNDLED, useBuild, type SyncState } from './lib/useBuild';
 import { listInbox, loadSettings, saveSettings, tokenProblem, type InboxBatch, type SyncSettings } from './lib/sync';
+import { GameSheet } from './ui/GameSheet';
 import { ShotsSheet } from './ui/ShotsSheet';
 import { whereNext, type Build, type Character } from './lib/build';
 import { Ambience } from './ui/Ambience';
@@ -40,7 +41,7 @@ export default function App() {
   const [data, setData] = useState<GameData | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
   const [{ tab, stage }, setRoute] = useState(fromHash);
-  const [sheet, setSheet] = useState<'sync' | 'edit' | 'shots' | null>(null);
+  const [sheet, setSheet] = useState<'sync' | 'edit' | 'shots' | 'game' | null>(null);
   const [inbox, setInbox] = useState<InboxBatch[]>([]);
   const checkInbox = () => { const s = loadSettings(); if (s.token) listInbox(s).then(setInbox, () => {}); };
   useEffect(() => {
@@ -85,12 +86,13 @@ export default function App() {
       <main className={tab === 'tree' ? 'bleed' : ''}>
         {failed ? <div className="loading">Could not load the tree data. {failed}</div>
           : !data ? <div className="loading">Reading the tree</div>
-          : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} inbox={inbox} />
+          : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} onGame={() => setSheet('game')} inbox={inbox} />
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
           : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage ?? whereNext(build, data.tree)?.stage ?? 0, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>
+      {sheet === 'game' && data && <GameSheet data={data} build={build} onClose={() => setSheet(null)} />}
       {sheet === 'shots' && <ShotsSheet onClose={() => setSheet(null)} onSent={() => { setSheet(null); checkInbox(); }} />}
       {sheet === 'sync' && <SyncSheet sync={sync} onClose={() => setSheet(null)} onSaved={() => { setSheet(null); refresh(); }} onDiscard={discardLocal} />}
       {sheet === 'edit' && build.character && (
