@@ -42,7 +42,7 @@ const raw = JSON.parse(readFileSync(join(RAW, 'data.json'), 'utf8'));
 const N: Record<string, RawNode> = raw.nodes;
 
 // "[Minion|Minions] deal [Spell] Damage" -> "Minions deal Spell Damage"
-export const cleanStat = (s: string) => s.replace(/\[([^\]|]+)\|([^\]]+)\]/g, '$2').replace(/\[([^\]]+)\]/g, '$1');
+export const cleanStat = (s: string) => s.replace(/<[a-z]+>\{([^}]*)\}/g, '$1').replace(/\[([^\]|]+)\|([^\]]+)\]/g, '$2').replace(/\[([^\]]+)\]/g, '$1');
 
 // ---------- sprites ----------
 type Frame = { frame: { x: number; y: number; w: number; h: number } };

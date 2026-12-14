@@ -7,6 +7,8 @@ export interface GemFile {
   patch: string;
   note: string;
   source: { repo: string; commit: string; date: string; version: string; verifiedFor1_0: boolean } | null;
+  /** the extracted 1.0 game files every gem was checked against */
+  game?: { repo: string; commit: string; date: string; checked: number; missing: string[] } | null;
   gems: (GemInfo & { req: { str: number; dex: number; int: number }; tier: number })[];
 }
 

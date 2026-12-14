@@ -79,6 +79,12 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
             </div>
             <div className="stage-body">
               <section>
+                {(s.refund?.length ?? 0) > 0 && (
+                  <div className="refund">
+                    <b>Refund first</b> ({s.refund!.length}, each refund costs gold):{' '}
+                    {s.refund!.map((id) => view(id)?.name ?? id).join(', ')}
+                  </div>
+                )}
                 <h3>Passives, in order</h3>
                 {s.passives.length === 0 && <p className="muted">Nothing planned yet. On the tree, tap a passive and choose "Plan it in {ROMAN[i]}".</p>}
                 <ol className="order">
@@ -100,6 +106,15 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
                 </ol>
               </section>
               <div className="side">
+                {s.ascendancyNodes.length > 0 && (
+                  <section>
+                    <h3>Ascendancy</h3>
+                    <ul className="notes">{s.ascendancyNodes.map((id) => {
+                      const n = view(id);
+                      return <li key={id}><b style={{ fontWeight: 500 }}>{n?.name ?? id}</b>{n?.kind === 'notable' && n.stats.length > 0 && <span className="src">{n.stats.join(' · ')}</span>}</li>;
+                    })}</ul>
+                  </section>
+                )}
                 {s.skills.length > 0 && (
                   <section>
                     <h3>Skills</h3>
@@ -108,7 +123,9 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
                         <li key={k.gem}>
                           <Gem color={gemColor(data, k.gem)} />
                           <span>{k.gem}{k.supports.length > 0 && <span className="muted"> + {k.supports.join(', ')}</span>}
+                            {k.casts && k.casts.length > 0 && <span className="muted"> · casts {k.casts.join(', ')}</span>}
                             {k.role && <span className="role">{k.role}</span>}
+                            {k.source && <span className="src">{src(k.source)?.author ?? src(k.source)?.title}</span>}
                           </span>
                         </li>
                       ))}
@@ -149,7 +166,7 @@ export function GuideScreen({ data, build, go, chooseAsc, onEditPlan }: {
 
       <footer className="legal">
         Passive tree and art from GGG's official export ({tree.data.source.commit.slice(0, 7)}, "{tree.data.source.message}").
-        Gem data from Path of Building 2, not yet released for 1.0. Guide notes are opinions and say whose.
+        Gem data from Path of Building 2, checked against the extracted 1.0 game files{data.gems.game ? ` (repoe-fork/poe2 ${data.gems.game.commit.slice(0, 7)})` : ''}. Guide notes are opinions and say whose.
         This app is not affiliated with or endorsed by Grinding Gear Games.
       </footer>
     </>

@@ -405,3 +405,28 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
 .stage-edit { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 0 16px; align-items: end; width: 100%; }
 .add-stage { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 8px 0 40px; }
 @media (max-width: 720px) { .stage-edit { grid-template-columns: minmax(0, 1fr) 90px; } .stage-edit .act { grid-column: 1 / -1; justify-self: start; margin-top: 12px; } }
+
+/* Gems: stage picker, uncut gem helper, supports */
+.stage-pick { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 6px; }
+.stage-pick button, .seg button { font: 15px var(--caps); letter-spacing: .06em; color: var(--muted); background: none; border: 1px solid var(--rule); padding: 6px 12px; min-width: 44px; min-height: 40px; cursor: pointer; }
+.stage-pick button[aria-pressed='true'], .seg button[aria-pressed='true'] { color: var(--gold-hi); border-color: var(--gold); }
+.uncut { margin: 18px 0 8px; padding: 14px 16px 10px; border: 1px solid var(--rule); background: var(--stone); }
+.uncut h3 { margin: 0 0 10px; }
+.uncut-row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.seg { display: flex; }
+.seg button + button { border-left: 0; }
+.lvl-pick { display: flex; gap: 8px; align-items: center; font: 15px var(--caps); color: var(--muted); letter-spacing: .06em; }
+.lvl-pick select { font: 16px var(--serif); background: var(--ink); color: var(--text); border: 1px solid var(--rule); padding: 6px 8px; min-height: 40px; }
+.advice { list-style: none; margin: 12px 0 6px; padding: 0; }
+.advice li { display: grid; grid-template-columns: 15px 1fr; gap: 12px; padding: 8px 0; border-top: 1px solid rgba(58, 49, 38, .6); align-items: baseline; }
+.advice b { font-weight: 500; color: var(--gold-hi); }
+.advice .gem, .sup .gem { transform: rotate(45deg); }
+.stage-title { margin-top: 26px; }
+.sups { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+.sup { display: inline-flex; gap: 7px; align-items: center; font-size: 15.5px; color: var(--text); }
+.sup.have::after { content: 'have'; font: 12px var(--caps); letter-spacing: .08em; color: var(--dex); margin-left: 2px; }
+.glist .role, .advice .role { display: block; font-size: 15px; color: var(--muted); }
+.glist .note { display: block; font-size: 14.5px; color: var(--muted); margin-top: 6px; font-style: italic; }
+.glist .src, .advice .src, .skills .src { display: block; font-size: 13px; color: var(--faint); margin-top: 4px; }
+.refund { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--life); background: rgba(200, 65, 47, .07); }
+.refund b { font-weight: 500; }

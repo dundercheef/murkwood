@@ -59,7 +59,9 @@ export function toBuildFile(b: Build, tree: Tree, gems: GemInfo[]): { file?: Bui
     return null;
   };
 
-  // each gem once, from the first stage that uses it; its jobs per stage become the note
+  // each gem once, from the first stage that uses it until the stage after the last one that does
+  // (supports the same, per skill); its jobs per stage become the note
+  const endAfter = (si: number) => (si + 1 < b.stages.length ? fromLevel(b.stages[si + 1].levels) : 100);
   const skills: BuildFile['skills'] = [];
   const seen = new Map<string, BuildFile['skills'][number]>();
   b.stages.forEach((s, si) => {
@@ -69,13 +71,21 @@ export function toBuildFile(b: Build, tree: Tree, gems: GemInfo[]): { file?: Bui
       const prev = seen.get(key);
       if (prev) {
         if (role && !prev.additional_text?.includes(`: ${role}.`)) prev.additional_text = `${prev.additional_text ? prev.additional_text + ' ' : ''}Stage ${ROMAN[si]}: ${role}.`;
+        prev.level_interval = [prev.level_interval![0], endAfter(si)];
+        for (const n of k.supports) {
+          const sid = gemId(n, true);
+          if (!sid) continue;
+          const had = prev.support_skills?.find((x) => x.id === sid);
+          if (had) had.level_interval = [had.level_interval![0], endAfter(si)];
+          else (prev.support_skills ??= []).push({ id: sid, level_interval: [fromLevel(s.levels), endAfter(si)] });
+        }
         continue;
       }
       const id = gemId(k.gem, false);
       if (!id) continue;
-      const sk: BuildFile['skills'][number] = { id, level_interval: [fromLevel(s.levels), 100] };
+      const sk: BuildFile['skills'][number] = { id, level_interval: [fromLevel(s.levels), endAfter(si)] };
       if (role) sk.additional_text = `Stage ${ROMAN[si]}: ${role}.`;
-      const sup = k.supports.map((n) => gemId(n, true)).filter((x): x is string => !!x).map((sid) => ({ id: sid, level_interval: [fromLevel(s.levels), 100] as Interval }));
+      const sup = k.supports.map((n) => gemId(n, true)).filter((x): x is string => !!x).map((sid) => ({ id: sid, level_interval: [fromLevel(s.levels), endAfter(si)] as Interval }));
       if (sup.length) sk.support_skills = sup;
       seen.set(key, sk);
       skills.push(sk);

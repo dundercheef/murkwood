@@ -105,6 +105,21 @@ describe('in-game .build file', () => {
     expect(ids).toContain('Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill');
     expect(new Set(ids).size).toBe(ids.length); // each gem once
   });
+  it('gives each gem and support the levels the plan uses it for', () => {
+    const p = structuredClone(b);
+    p.stages = p.stages.slice(0, 2).map((st) => ({ ...st, refund: [] }));
+    p.stages[0].levels = '1-15'; p.stages[1].levels = '15-30';
+    p.stages[0].skills = [{ gem: 'Contagion', supports: ['Unleash'] }, { gem: 'Unearth', supports: ['Brutality I'] }];
+    p.stages[1].skills = [{ gem: 'Unearth', supports: ['Brutality II'] }];
+    const f = toBuildFile(p, tree, gems).file!;
+    const by = (end: string) => f.skills.find((s) => s.id.endsWith(end))!;
+    expect(by('SkillGemContagion').level_interval).toEqual([1, 15]); // dropped after stage I
+    const un = by('SkillGemUnearth');
+    expect(un.level_interval).toEqual([1, 100]);
+    expect(un.support_skills!.map((x) => [x.id.split('/').pop(), x.level_interval])).toEqual([
+      ['SupportGemBrutality', [1, 15]], ['SupportGemBrutalityTwo', [15, 100]],
+    ]);
+  });
   it('refuses to guess', () => {
     const odd = structuredClone(b);
     odd.stages[0].skills.push({ gem: 'Spark', supports: [] }); // two gems share that name

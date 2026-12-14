@@ -1136,13 +1136,13 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | 36564 | Beidat's Gaze | notable | Reserves 33% of Life; +1 to Maximum Mana per 6 Maximum Life |
 | 24039 | Beidat's Hand | notable | Reserves 33% of Life; +1 to Maximum Energy Shield per 8 Maximum Life |
 | 46644 | Beidat's Will | notable | Reserves 33% of Life; +1 to Maximum Spirit per 25 Maximum Life |
-| 25239 | Demonic Possession | notable | Grants Skill: <underline>{Demon Form} |
+| 25239 | Demonic Possession | notable | Grants Skill: Demon Form |
 | 18158 | Infernal Covenant | notable |  |
-| 17754 | Loyal Hellhound | notable | Grants Skill: <underline>{Summon Infernal Hound} |
+| 17754 | Loyal Hellhound | notable | Grants Skill: Summon Infernal Hound |
 | 10694 | Loyal Pack | notable | Summon 2 additional Infernal Hounds |
 | 61267 | Mastered Darkness | notable | Demonflame has no maximum |
-| 34419 | Pyromantic Pact | notable | Gain 5% of Damage as Extra Fire Damage; Grants Skill: <underline>{Pyromantic Pact} |
-| 13174 | Vassal of K'Tash | notable | Grants Skill: <underline>{Demon Magus} |
+| 34419 | Pyromantic Pact | notable | Gain 5% of Damage as Extra Fire Damage; Grants Skill: Pyromantic Pact |
+| 13174 | Vassal of K'Tash | notable | Grants Skill: Demon Magus |
 | 63484 | Cooldown Recovery Rate | normal | 6% increased Cooldown Recovery Rate |
 | 7793 | Life | normal | 3% increased maximum Life |
 | 8854 | Life | normal | 3% increased maximum Life |
@@ -1159,12 +1159,12 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 26282 | Blood Barbs | notable | Grants Skill: <underline>{Exsanguinate} |
+| 26282 | Blood Barbs | notable | Grants Skill: Exsanguinate |
 | 31223 | Crimson Power | notable | Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour |
-| 65518 | Dominion of Blood | notable | Grants Skill: <underline>{Dominate} |
+| 65518 | Dominion of Blood | notable | Grants Skill: Dominate |
 | 56162 | Grasping Wounds | notable | 25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead |
-| 8415 | Sanguimancy | notable | Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: <underline>{Life Remnants} |
-| 52703 | Sanguine Tides | notable | Life Leech effects are not removed when Unreserved Life is Filled; Grants Skill: <underline>{Blood Reservoir} |
+| 8415 | Sanguimancy | notable | Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants |
+| 52703 | Sanguine Tides | notable | Life Leech effects are not removed when Unreserved Life is Filled; Grants Skill: Blood Reservoir |
 | 26383 | Sunder the Flesh | notable | Base Critical Hit Chance for Spells is 15% |
 | 23416 | Vitality Siphon | notable | 20% of Spell Damage Leeched as Life |
 | 27667 | Whispers of the Flesh | notable | Targets Cursed by you have 100% reduced Life Regeneration Rate; Targets Cursed by you have at least 15% of Life Reserved |
@@ -1206,10 +1206,10 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 |---|---|---|---|
 | 37336 | Avidity | notable | 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge |
 | 24226 | Bullseye | notable | Apply 10 Critical Weakness to Enemies when Consuming a Mark on them |
-| 59913 | Called Shots | notable | Grants Skill: <underline>{Called Shots} |
+| 59913 | Called Shots | notable | Grants Skill: Called Shots |
 | 12033 | Endless Munitions | notable | Skills fire an additional Projectile |
 | 30 | Gathering Winds | notable | Gain Tailwind on Skill use |
-| 5817 | Mirage Deadeye | notable | Grants Skill: <underline>{Mirage Deadeye} |
+| 5817 | Mirage Deadeye | notable | Grants Skill: Mirage Deadeye |
 | 42416 | Projectile Proximity Specialisation | notable |  |
 | 23508 | Thrilling Chase | notable | Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled |
 | 24295 | Frenzy Charge Duration | normal | 25% increased Frenzy Charge Duration |
@@ -1288,9 +1288,9 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Node | Name | Kind | Stats |
 |---|---|---|---|
 | 36189 | Bannerlord | notable |  |
-| 52006 | Esteemed Mentor | notable | Grants Skill: <underline>{Summon Squire} |
-| 7040 | Glorious Entrance | notable | Grants Skill: <underline>{Liberator's Chariot} |
-| 39210 | Honourbound | notable | Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence; Gain 4 Valour per 10 Glory consumed; Grants Skill: <underline>{Honourbound Blade} |
+| 52006 | Esteemed Mentor | notable | Grants Skill: Summon Squire |
+| 7040 | Glorious Entrance | notable | Grants Skill: Liberator's Chariot |
+| 39210 | Honourbound | notable | Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence; Gain 4 Valour per 10 Glory consumed; Grants Skill: Honourbound Blade |
 | 52121 | Lead the Crusade | notable | Skills which require Glory generate 3 Glory every 2 seconds |
 | 14460 | Oathsworn | notable | When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds |
 | 60095 | Righteous Bastion | notable | Gain Guard for 4 seconds equal to 25% of Damage Blocked |
@@ -1308,10 +1308,10 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Node | Name | Kind | Stats |
 |---|---|---|---|
 | 63282 | Dark Fortune | notable | Regenerate 3 Darkness per second; Darkness Remnants you create also grant 5 Shadowcloak |
-| 19530 | First Blood | notable | Grants Skill: <underline>{Bloodstalker} |
-| 11312 | Into the Shadows | notable | Grants Skill: <underline>{Into The Shadows} |
+| 19530 | First Blood | notable | Grants Skill: Bloodstalker |
+| 11312 | Into the Shadows | notable | Grants Skill: Into The Shadows |
 | 22050 | Lethal Venom | notable | Poisons you inflict deal Damage 30% faster; Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison; Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds |
-| 20159 | Marked for Death | notable | Grants Skill: <underline>{Assassin's Mark} |
+| 20159 | Marked for Death | notable | Grants Skill: Assassin's Mark |
 | 1053 | Prospero's Blade | notable | Unlocks: Soul Contracts Unique Bosses drop Prospero's Coins when slain You can equip up to 2 Prospero's Coins |
 | 12799 | Reaper's Touch | notable | Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies; 15% more Damage against Rare and Unique enemies |
 | 29307 | Soul Collector | notable | Gain 1 Killstreak per Power of slain enemies |
@@ -1331,11 +1331,11 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 |---|---|---|---|
 | 58418 | Expert Planning | notable | Non-Instant Skills with Cooldowns have +1 Cooldown Use; 30% increased Cooldown Recovery Rate |
 | 52001 | Leave No Trace | notable | Non-Persistent Area Fire Skills are Detonators; Skills detonated by Detonators deal 20% more Damage |
-| 1226 | Perfect Crime | notable | 20% of Damage from Hits is taken from your nearest Shade's Life before you; Grants Skill: <underline>{Scapegoat} |
+| 1226 | Perfect Crime | notable | 20% of Damage from Hits is taken from your nearest Shade's Life before you; Grants Skill: Scapegoat |
 | 27091 | Stolen Sight | notable | Enemies Blinded by you have 30% reduced Critical Hit Chance; You have Stolen Sight while a Blinded enemy is in your Presence |
 | 15622 | Target: Cadigan's Forge | notable | You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:; • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; • Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation |
 | 29322 | Target: Maligaro's Workshop | notable | You discovered Maligaro's Workshop and stole the Black Venom, granting:; • Impales inflicted are Spectral; • Chaos area damage dealt when Extracting Impales inflicts Neurotoxin |
-| 38263 | Target: The Lord's Labyrinth | notable | You secretly entered the Lord's Labyrinth, taking its defences for your own: • Trigger Dart Traps when one of your Hazards detonate; Grants Skill: <underline>{Dart Traps} |
+| 38263 | Target: The Lord's Labyrinth | notable | You secretly entered the Lord's Labyrinth, taking its defences for your own: • Trigger Dart Traps when one of your Hazards detonate; Grants Skill: Dart Traps |
 | 42151 | The Grand Heist | notable |  |
 | 1894 | Blind Effect | normal | 15% increased Blind Effect |
 | 36668 | Cooldown Recovery Rate | normal | 8% increased Cooldown Recovery Rate |
@@ -1373,10 +1373,10 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 39411 | Answered Call | notable | +1 to maximum number of Summoned Totems; Trigger Ancestral Spirits when you Summon a Totem; Grants Skill: <underline>{Ancestral Spirits} |
+| 39411 | Answered Call | notable | +1 to maximum number of Summoned Totems; Trigger Ancestral Spirits when you Summon a Totem; Grants Skill: Ancestral Spirits |
 | 58704 | Anvil's Weight | notable | Break Armour equal to 10% of Hit Damage dealt |
 | 36659 | Imploding Impacts | notable | Fully Broken Armour you inflict increases all Damage Taken from Hits instead; You can Break Enemy Armour to below 0 |
-| 6127 | Jade Heritage | notable | Gain a stack of Jade every second; Grants Skill: <underline>{Encase in Jade} |
+| 6127 | Jade Heritage | notable | Gain a stack of Jade every second; Grants Skill: Encase in Jade |
 | 23005 | Renly's Training | notable | Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value |
 | 52068 | Turtle Charm | notable | You take 15% of damage from Blocked Hits; Maximum Block chance is 75% |
 | 47097 | Warcaller's Bellow | notable | Warcries Explode Corpses dealing 25% of their Life as Physical Damage; Warcries do not expend their Cooldown when used |
@@ -1394,18 +1394,18 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 60298 | Against the Anvil | notable | Grants Skill: <underline>{Temper Weapon} |
+| 60298 | Against the Anvil | notable | Grants Skill: Temper Weapon |
 | 57959 | Coal Stoker | notable | Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value |
 | 64962 | Dedication to Kitava | notable | Body Armour grants +100% of Armour also applies to Chaos Damage |
 | 13772 | Flowing Metal | notable | Body Armour grants +50% of Armour also applies to Elemental Damage |
 | 48537 | Forged in Flame | notable | Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance |
-| 22541 | Heat of the Forge | notable | Grants Skill: <underline>{Fire Spell on Hit} |
+| 22541 | Heat of the Forge | notable | Grants Skill: Fire Spell on Hit |
 | 25438 | Heatproofing | notable | Body Armour grants Unaffected by Damaging Ailments |
 | 110 | Internal Layer | notable | Body Armour grants Hits against you have 100% reduced Critical Damage Bonus |
 | 60913 | Kitavan Engraving | notable | Body Armour grants 15% increased maximum Life |
 | 16276 | Kitavan Imprint | notable | Body Armour grants 60% increased Glory generation |
 | 8525 | Leather Bindings | notable | Body Armour grants regenerate 3% of maximum Life per second |
-| 47184 | Living Weapon | notable | Grants Skill: <underline>{Manifest Weapon} |
+| 47184 | Living Weapon | notable | Grants Skill: Manifest Weapon |
 | 9997 | Molten Symbol | notable | Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage |
 | 9988 | Smith's Masterwork | notable | Can only use a Normal Body Armour; +200 to Armour for each Connected Notable Passive Skill Allocated |
 | 20195 | Spiked Plates | notable | Body Armour grants 100% increased Thorns damage |
@@ -1431,7 +1431,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | 18849 | Shaper of Winter | notable | All Damage from Hits Contributes to Chill Magnitude |
 | 49189 | Storm's Recollection | notable | Remnants can be collected from 50% further away; Remnants you create reappear once, 3 seconds after being collected |
 | 2857 | Strike Twice | notable | Targets can be affected by two of your Shocks at the same time; 25% less Magnitude of Shock you inflict |
-| 12882 | Tempest Caller | notable | Trigger Elemental Storm on Critical Hit with Spells; Grants Skill: <underline>{Elemental Storm} |
+| 12882 | Tempest Caller | notable | Trigger Elemental Storm on Critical Hit with Spells; Grants Skill: Elemental Storm |
 | 13673 | Chill Duration | normal | 25% increased Chill Duration on Enemies |
 | 29398 | Chill Duration | normal | 25% increased Chill Duration on Enemies |
 | 7246 | Mana Regeneration | normal | 12% increased Mana Regeneration Rate |
@@ -1448,13 +1448,13 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Node | Name | Kind | Stats |
 |---|---|---|---|
 | 49049 | Apex of the Moment | notable | Enemies in your Presence are Slowed by 20% |
-| 26638 | Footprints in the Sand | notable | Grants Skill: <underline>{Temporal Rift} |
-| 42035 | Inevitability | notable | Grants Skill: <underline>{Inevitable Agony} |
+| 26638 | Footprints in the Sand | notable | Grants Skill: Temporal Rift |
+| 42035 | Inevitability | notable | Grants Skill: Inevitable Agony |
 | 10987 | Now and Again | notable | Cascadable Spells have 20% chance to Echo; Repeatable Spells have 20% chance to Repeat an additional time |
 | 28153 | Phased Form | notable | Take 30% less Damage; 4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage |
 | 10731 | Quicksand Hourglass | notable | Grants Sands of Time |
-| 58747 | Ultimate Command | notable | Grants Skill: <underline>{Time Freeze} |
-| 3605 | Unbound Encore | notable | Grants Skill: <underline>{Time Snap} |
+| 58747 | Ultimate Command | notable | Grants Skill: Time Freeze |
+| 3605 | Unbound Encore | notable | Grants Skill: Time Snap |
 | 50219 | Area of Effect | normal | 8% increased Area of Effect |
 | 18678 | Buff Expiry Rate | normal | Buffs on you expire 10% slower |
 | 63002 | Buff Expiry Rate | normal | Buffs on you expire 10% slower |
@@ -1468,20 +1468,20 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 13289 | Barya of Kelari | notable | Grants Skill: <underline>{Kelari, the Tainted Sands} |
-| 32705 | Barya of Navira | notable | Grants Skill: <underline>{Navira, the Last Mirage} |
-| 34207 | Barya of Ruzhan | notable | Grants Skill: <underline>{Ruzhan, the Blazing Sword} |
+| 13289 | Barya of Kelari | notable | Grants Skill: Kelari, the Tainted Sands |
+| 32705 | Barya of Navira | notable | Grants Skill: Navira, the Last Mirage |
+| 34207 | Barya of Ruzhan | notable | Grants Skill: Ruzhan, the Blazing Sword |
 | 36891 | Baryanic Leylines | notable | Non-Unique Time-Lost Jewels have 40% increased radius |
 | 20701 | Instruments of Power | notable | You can equip a Focus while wielding a Staff; 50% reduced bonuses gained from Equipped Focus |
-| 23265 | Kelari's Deception | notable | Grants Skill: <underline>{Kelari's Deception} |
-| 25653 | Kelari's Judgement | notable | Grants Skill: <underline>{Kelari's Judgement} |
-| 36109 | Kelari's Malediction | notable | Grants Skill: <underline>{Kelari's Malediction} |
-| 10561 | Navira's Fracturing | notable | Grants Skill: <underline>{Navira's Fracturing} |
-| 45602 | Navira's Oasis | notable | Grants Skill: <underline>{Navira's Oasis} |
-| 43426 | Navira's Well | notable | Grants Skill: <underline>{Navira's Well} |
-| 14131 | Ruzhan's Fury | notable | Grants Skill: <underline>{Ruzhan's Fury} |
-| 64591 | Ruzhan's Gambit | notable | Grants Skill: <underline>{Ruzhan's Gambit} |
-| 25683 | Ruzhan's Reckoning | notable | Grants Skill: <underline>{Ruzhan's Reckoning} |
+| 23265 | Kelari's Deception | notable | Grants Skill: Kelari's Deception |
+| 25653 | Kelari's Judgement | notable | Grants Skill: Kelari's Judgement |
+| 36109 | Kelari's Malediction | notable | Grants Skill: Kelari's Malediction |
+| 10561 | Navira's Fracturing | notable | Grants Skill: Navira's Fracturing |
+| 45602 | Navira's Oasis | notable | Grants Skill: Navira's Oasis |
+| 43426 | Navira's Well | notable | Grants Skill: Navira's Well |
+| 14131 | Ruzhan's Fury | notable | Grants Skill: Ruzhan's Fury |
+| 64591 | Ruzhan's Gambit | notable | Grants Skill: Ruzhan's Gambit |
+| 25683 | Ruzhan's Reckoning | notable | Grants Skill: Ruzhan's Reckoning |
 | 56857 | Sacred Rituals | notable | 60% of your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour |
 | 46091 | The Fourth Teaching | notable | 40% more Energy Shield Recharge Rate while on Low Energy Shield; -1 second to base Energy Shield Recharge delay |
 | 2810 | Varashta's Intuition | notable | 100% of Elemental Damage is taken from Mana before Life |
@@ -1497,7 +1497,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 |---|---|---|---|
 | 47312 | Azmeri Brew | notable | Life Flasks also recover Mana Mana Flasks also recover Life |
 | 9294 | Critical Strike | notable | Chance to Hit with Attacks can exceed 100% Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks |
-| 7979 | Elemental Surge | notable | When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge; Grants Skill: <underline>{Elemental Surge} |
+| 7979 | Elemental Surge | notable | When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge; Grants Skill: Elemental Surge |
 | 35187 | In for the Kill | notable | 20% increased Movement Speed while an enemy with an Open Weakness is in your Presence; 40% increased Skill Speed while an enemy with an Open Weakness is in your Presence |
 | 3065 | Mystic Harvest | notable | Life Leech recovers based on your Elemental damage as well as Physical damage |
 | 41008 | Penetrate | notable | Attacks using your Weapons have Added Physical Damage equal to 25% of the Accuracy Rating on the Weapon |
@@ -1519,14 +1519,14 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Node | Name | Kind | Stats |
 |---|---|---|---|
 | 56489 | Idolatry | notable | Companions deal 10% increased damage per Idol in your Equipment; 2% increased Reservation Efficiency of Skills per Idol in your Equipment; -4% to all Elemental Resistances per non-Idol Augment in your Equipment |
-| 46070 | Primal Bounty | notable | Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 Expend an Owl Feather when you Dodge to trigger Primal Bounty; Grants Skill: <underline>{Primal Bounty} |
+| 46070 | Primal Bounty | notable | Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 Expend an Owl Feather when you Dodge to trigger Primal Bounty; Grants Skill: Primal Bounty |
 | 28254 | Sacred Unity | notable | Bear Spirit gains Embrace of the Wild; Vivid Stags leap towards enemies; Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground |
 | 27773 | The Catha's Guidance | notable | Gain a Vivid Wisp when Vivid Stampede ends; Stags deal 20% more damage per leap; Stags have 20% more Shock Magnitude per leap |
 | 4367 | The Mhacha's Gift | notable | Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more Empowerment effect per additional Feather expended; Gain Owl Feathers 50% faster |
 | 765 | The Mórrigan's Balance | notable | Companions gain added Attack damage equal to 60% of your main hand Weapon's damage |
 | 39887 | The Natural Order | notable | Tame Beast can capture Unique Beasts Can have up to one Unique Tamed Beast summoned; Unique Tamed Beasts have 30% increased movement speed; Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds |
-| 41401 | Vivid Stampede | notable | Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 Expend all Vivid Wisps to trigger Vivid Stampede when you Attack; Grants Skill: <underline>{Vivid Stampede} |
-| 62743 | Wild Protector | notable | Grants Skill: <underline>{Wild Protector} |
+| 41401 | Vivid Stampede | notable | Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 Expend all Vivid Wisps to trigger Vivid Stampede when you Attack; Grants Skill: Vivid Stampede |
+| 62743 | Wild Protector | notable | Grants Skill: Wild Protector |
 | 45228 | Companion Life and Area | normal | Companions have 10% increased Area of Effect; Companions have 15% increased maximum Life |
 | 26294 | Movement Speed | normal | 2% increased Movement Speed |
 | 62702 | Movement Speed | normal | 2% increased Movement Speed |
@@ -1540,9 +1540,9 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 30233 | As the Whispers Demand | notable | Grants Skill: <underline>{Ritual Sacrifice} |
-| 37046 | Corrupted Lifeforce | notable | 15% more Damage against Enemies affected by Blood Boils; Grants Skill: <underline>{Blood Boil} |
-| 38813 | Devotion to the King | notable | Grants Skill: <underline>{Queen's Procession} |
+| 30233 | As the Whispers Demand | notable | Grants Skill: Ritual Sacrifice |
+| 37046 | Corrupted Lifeforce | notable | 15% more Damage against Enemies affected by Blood Boils; Grants Skill: Blood Boil |
+| 38813 | Devotion to the King | notable | Grants Skill: Queen's Procession |
 | 4891 | Intricate Sigils | notable | +1 Charm Slot; 20% more Charm Charges gained |
 | 18280 | Mind Phylacteries | notable | Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges |
 | 7068 | Mystic Attunement | notable | 25% increased bonuses gained from Equipped Rings and Amulets |
@@ -1570,7 +1570,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | 32637 | Stay Light, Use Cover | notable | Defend with 200% of Armour; Enemies have an Accuracy Penalty against you based on Distance; Maximum Chance to Evade is 50%; Maximum Physical Damage Reduction is 50% |
 | 4086 | Strategic Embankments | notable | Totems you place grant Embankment Auras |
 | 44746 | Suppressing Fire | notable | 40% more Immobilisation buildup |
-| 1988 | Unleash Hell! | notable | Grants Skill: <underline>{Supporting Fire} |
+| 1988 | Unleash Hell! | notable | Grants Skill: Supporting Fire |
 | 16249 | Watch How I Do It | notable | Allies in your Presence gain added Attack Damage equal to 25% of your main hand Weapon's damage |
 | 10371 | Whoever Pays Best | notable | Banners gain 5 Glory per second; Skills can store up to double their maximum Glory |
 | 30151 | Armour and Evasion | normal | 15% increased Armour and Evasion Rating |
@@ -1591,7 +1591,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | 6935 | Ceremonial Ablution | notable | Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits |
 | 17646 | Judge, Jury, and Executioner | notable | Decimating Strike |
 | 46535 | No Mercy | notable | Deal up to 40% more Damage to Enemies based on their missing Concentration |
-| 38601 | Obsessive Rituals | notable | 50% less Armour and Evasion Rating; Grants Skill: <underline>{Sorcery Ward} |
+| 38601 | Obsessive Rituals | notable | 50% less Armour and Evasion Rating; Grants Skill: Sorcery Ward |
 | 61973 | Pitiless Killer | notable | Culling Strike |
 | 8272 | Weapon Master | notable | 100 Passive Skill Points become Weapon Set Skill Points |
 | 3704 | Witchbane | notable | Enemies have Maximum Concentration equal to 30% of their Maximum Life; Break enemy Concentration on Hit equal to 100% of Damage Dealt; Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds |
@@ -1612,7 +1612,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | 53108 | Adaptive Capability | notable | Attribute Requirements of Gems can be satisified by your highest Attribute |
 | 14429 | Advanced Thaumaturgy | notable | Gem Quality grants Socketed Skills an additional effect |
 | 58591 | Enhanced Effectiveness | notable | 20% less Attributes; Inherent bonuses gained from Attributes are doubled |
-| 11641 | Essence of Virtue | notable | Grants Skill: <underline>{Virtuous Barrier} |
+| 11641 | Essence of Virtue | notable | Grants Skill: Virtuous Barrier |
 | 30996 | Gem Studded | notable | For each colour of Socketed Support Gem that is most numerous, gain: •Red: Hits against you have no Critical Damage Bonus •Blue: Skills have 30% less cost •Green: 40% less Movement Speed Penalty from using Skills while Moving |
 | 60287 | Implanted Gems | notable |  |
 | 57819 | Integrated Efficiency | notable | Skills deal 20% increased Damage per Connected Red Support Gem; Skills have 6% increased Skill Speed per Connected Green Support Gem; Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem |
@@ -1630,9 +1630,9 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 19370 | Hollow Focus Technique | notable | Grants Skill: <underline>{Hollow Focus} |
-| 1739 | Hollow Form Technique | notable | Grants Skill: <underline>{Hollow Form} |
-| 17356 | Hollow Resonance Technique | notable | Grants Skill: <underline>{Hollow Resonance} |
+| 19370 | Hollow Focus Technique | notable | Grants Skill: Hollow Focus |
+| 1739 | Hollow Form Technique | notable | Grants Skill: Hollow Form |
+| 17356 | Hollow Resonance Technique | notable | Grants Skill: Hollow Resonance |
 | 41751 | Martial Adept | notable | When you gain Combo, gain an additional Combo; -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills |
 | 61586 | Martial Master | notable | Skills can build and retain Combo regardless of Weapon Set; Gain Combo from all Attack Hits |
 | 39552 | Runic Meridians | notable | Can tattoo Runes onto your body, gaining additional Rune-only sockets: • 1 Helmet socket • 2 Body Armour sockets • 1 Gloves socket • 1 Boots socket |
@@ -1651,10 +1651,10 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 64031 | ...and I Shall Rage | notable | Grants Skill: <underline>{Unbound Avatar} |
+| 64031 | ...and I Shall Rage | notable | Grants Skill: Unbound Avatar |
 | 65173 | ...and Protect me from Harm | notable | Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating; 25% less Evasion Rating |
-| 52448 | ...and Scatter Them to the Winds | notable | Trigger Elemental Expression on Melee Critical Hit; Grants Skill: <underline>{Elemental Expression} |
-| 12876 | Faith is a Choice | notable | Grants Skill: <underline>{Meditate} |
+| 52448 | ...and Scatter Them to the Winds | notable | Trigger Elemental Expression on Melee Critical Hit; Grants Skill: Elemental Expression |
+| 12876 | Faith is a Choice | notable | Grants Skill: Meditate |
 | 23587 | I am the Blizzard... | notable | Gain 15% of Damage as Extra Cold Damage; On Freezing Enemies create Chilled Ground |
 | 7621 | I am the Thunder... | notable | Gain 15% of Damage as Extra Lightning Damage; 25% chance on Shocking Enemies to created Shocked Ground |
 | 8143 | Lead me through Grace... | notable | +1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour; +1 to Spirit for every 20 Evasion Rating on Equipped Body Armour; Cannot gain Spirit from Equipment |
@@ -1675,16 +1675,16 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 34567 | Archon of Chayula | notable | Grants Skill: <underline>{Archon of Chayula} |
+| 34567 | Archon of Chayula | notable | Grants Skill: Archon of Chayula |
 | 59759 | Chayula's Gift | notable | +10% to Maximum Chaos Resistance; 20% of Physical Damage taken as Chaos Damage; Chaos Resistance is doubled |
-| 31116 | Grasp of the Void | notable | Grants Skill: <underline>{Void Illusion} |
-| 34817 | Herald of the Dreamer | notable | Grants Skill: <underline>{Herald of Chayula} |
+| 31116 | Grasp of the Void | notable | Grants Skill: Void Illusion |
+| 34817 | Herald of the Dreamer | notable | Grants Skill: Herald of Chayula |
 | 52395 | Lucid Dreaming | notable | Remnants you create have 50% increased effect; Remnants can be collected from 50% further away |
-| 18826 | Order of the Keepers | notable | Grants Skill: <underline>{Keeper of the Flame} |
+| 18826 | Order of the Keepers | notable | Grants Skill: Keeper of the Flame |
 | 25781 | Sap of Nightmares | notable | Leech recovers based on Chaos Damage as well as Physical Damage |
-| 41076 | Shared Teachings | notable | You and your Keeper of the Flame Melee Hits grant the other Flame Training; Grants Skill: <underline>{Dreamer's Path} |
+| 41076 | Shared Teachings | notable | You and your Keeper of the Flame Melee Hits grant the other Flame Training; Grants Skill: Dreamer's Path |
 | 3781 | Threads of Chaos | notable |  |
-| 50098 | Waking Dream | notable | Grants Skill: <underline>{Into the Breach} |
+| 50098 | Waking Dream | notable | Grants Skill: Into the Breach |
 | 32771 | Chaos Damage | normal | 11% increased Chaos Damage |
 | 47344 | Chaos Damage | normal | 11% increased Chaos Damage |
 | 60251 | Chaos Damage | normal | 11% increased Chaos Damage |
@@ -1700,9 +1700,9 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 
 | Node | Name | Kind | Stats |
 |---|---|---|---|
-| 4197 | Converging Paths | notable | Grants Skill: <underline>{Moment of Vulnerability} |
+| 4197 | Converging Paths | notable | Grants Skill: Moment of Vulnerability |
 | 32905 | Entwined Realities | notable | Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree |
-| 37782 | Fateful Vision | notable | Grants Skill: <underline>{Align Fate} |
+| 37782 | Fateful Vision | notable | Grants Skill: Align Fate |
 | 55135 | Forced Outcome | notable | Inevitable Critical Hits |
 | 30904 | Harmony Within | notable | Hit damage is taken from Mana before Life if your current Mana is higher than your current Life; 15% less maximum Life; 15% less maximum Mana |
 | 34313 | The Lesser Harm | notable | Enemy Critical Hit Chance against you is Unlucky; Damage of Enemies Hitting you is Unlucky |
@@ -1722,7 +1722,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Node | Name | Kind | Stats |
 |---|---|---|---|
 | 61983 | Avatar of Evolution | notable | 5% of Physical Damage taken as Fire Damage; 5% of Physical Damage taken as Lightning Damage; 5% of Physical Damage taken as Cold Damage; Adaptations have a duration of 5 seconds; Double Adaptation Effect |
-| 28745 | Bringer of the Apocalypse | notable | Grants Skill: <underline>{Apocalypse} |
+| 28745 | Bringer of the Apocalypse | notable | Grants Skill: Apocalypse |
 | 56933 | Druidic Champion | notable | Every 2 Rage also grants 1% more Spell damage |
 | 35762 | Furious Wellspring | notable | No Inherent loss of Rage; Regenerate 6% of your maximum Rage per second; Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate; Skills have +5 to Rage cost; +7 to Maximum Rage |
 | 58646 | Reactive Growth | notable | Adapt to the highest Elemental Damage Type of each Hit you take; 10% less Elemental Damage taken; 10% less Damage taken of each Elemental Damage Type per matching Adaptation |
@@ -1765,7 +1765,7 @@ Some classes and ascendancies see certain nodes under other names; those are lis
 | Witch | 58362 | Elemental Ailment Chance | Physical Damage | 10% increased Physical Damage |
 | Witch | 60230 | Elemental Damage | Spell and Minion Damage | 8% increased Spell Damage; Minions deal 8% increased Damage |
 | Witch | 64046 | Principal Infusion | Entropy | 20% increased Chaos Damage; 18% increased Skill Effect Duration |
-| Witch3b | 2516 | Price of Power | Steward of Kulemak | Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition; Grants Skill: <underline>{Abyssal Apparition} |
+| Witch3b | 2516 | Price of Power | Steward of Kulemak | Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition; Grants Skill: Abyssal Apparition |
 | Witch3b | 2877 | Blackened Heart | Unwilling Offering | Your Offerings can target Enemies in Culling range; Your Offerings affect you instead of your Minions; Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy |
 | Witch3b | 2995 | Energy Shield if Consumed Power Charge | Energy Shield if Consumed Power Charge | 30% increased maximum Energy Shield if you've consumed a Power Charge Recently |
 | Witch3b | 8611 | Curse Area | Curse Area | 15% increased Area of Effect of Curses |
