@@ -4,7 +4,7 @@
   "title": "Rotting Host",
   "patch": "1.0.0",
   "class": "Witch",
-  "ascendancy": null,
+  "ascendancy": "Infernalist",
   "ascendancyOptions": [
     {
       "name": "Infernalist",
@@ -315,6 +315,6 @@
       "patch": "1.0.0"
     }
   ],
-  "updatedAt": "2026-12-14T02:51:33.489Z",
+  "updatedAt": "2026-12-14T06:20:35.075Z",
   "updatedBy": "app"
 }
