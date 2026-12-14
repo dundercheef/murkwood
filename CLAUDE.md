@@ -68,6 +68,15 @@ chosen `ascendancy`), appends to `updates`, runs the build check, then deletes t
 `failed.md` and restores the build. It needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`).
 In a normal session, "update from screenshots" means: do the same steps by hand for any batch still waiting.
 
+Naming what's in a photo: never from memory.
+- Gems without readable text: `python3 scripts/gem-icons.py compare <image> x y w h --kind support --color b --max-tier <level>`
+  writes one sheet, the crop above every candidate from the game's own icons (`data/gem-icons/`, rebuilt by
+  `python3 scripts/gem-icons.py build` after a patch). Pick by eye; if no picture clearly matches, say unsure.
+  Pixel scoring was tried and failed on photos of a TV (right icon ranked 5th to 48th), so there is none.
+- Passives: `python3 scripts/tree-region.py <build> [--radius 3500]` draws the official tree around the class
+  start with ids and the class's names; match shape and icons.
+- Show the sheets to the player as proof (the workflow uploads them as the run's `screenshot-proof` artifact).
+
 ## In-game .build file
 `src/lib/buildfile.ts` turns the plan into GGG's Build Planner format (the app's "Put the plan in the game").
 Passive ids are the tree export's `id` (`gid` in our snapshot); gem ids are PoB2's `gameId`, copied verbatim
@@ -79,8 +88,8 @@ Mobalytics exports; an uploaded file shows in the Build Planner on the player's 
 ## After each 1.0.x patch
 1. `git -C data/raw/src pull` (clone https://github.com/grindinggear/poe2-skilltree-export into
    `data/raw/src` first if missing), the same for PoB2 into `data/raw/pob2` and the game files in `data/raw/repoe`.
-2. Bump `PATCH` in `scripts/build-data.ts`, run `npm run data`, then `python3 scripts/class-thumbs.py` and
-   `npm run agent -- atlas`; the old patch folder stays.
+2. Bump `PATCH` in `scripts/build-data.ts`, run `npm run data`, then `python3 scripts/class-thumbs.py`,
+   `python3 scripts/gem-icons.py build` and `npm run agent -- atlas`; the old patch folder stays.
 3. Update `patch` in each build, run `npm run agent -- check`, fix what it reports, commit.
 
 ## The player

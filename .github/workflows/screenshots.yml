@@ -25,6 +25,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # for scripts/gem-icons.py and scripts/tree-region.py (the game's own icons and tree, to match photos against)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow numpy && mkdir -p proof
 
       - id: batch
         name: Pick the oldest complete batch
@@ -51,7 +56,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           claude_args: >-
             --max-turns 60
-            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(npm run agent:*)"
+            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(npm run agent:*),Bash(python3 scripts/gem-icons.py:*),Bash(python3 scripts/tree-region.py:*)"
           prompt: |
             You are updating a Path of Exile 2 player's build file from screenshots they took in game.
             Read CLAUDE.md first. The screenshots and the player's note are in ${{ steps.batch.outputs.dir }}/.
@@ -64,6 +69,14 @@ jobs:
               `npm run agent -- find "<name>" <the build's class>`, then add them with
               `npm run agent -- own ${{ steps.batch.outputs.build }} <id> ...` (it refuses nodes that don't connect).
               Only add a node when its name or position is unmistakable. Never guess between two nodes.
+            - Gems: name a skill or support gem from its text if the text is readable. Otherwise match its icon against
+              the game's own icons, never from memory: `python3 scripts/gem-icons.py compare <image> <x> <y> <w> <h>
+              --kind support|active|spirit --color r|g|b --max-tier <level> --out proof/gem-<n>.jpg`
+              (the slot's frame colour gives r/g/b), then Read that sheet and pick by eye. Record a gem only when one
+              picture clearly matches; otherwise list it under `unread` with your best two guesses.
+            - Passives from a photo of the tree: `python3 scripts/tree-region.py ${{ steps.batch.outputs.build }}
+              --out proof/tree.png` draws the official tree around the class start (try
+              --radius 3500 for later levels), with ids and names; match the photo's shape and icons against it.
             - If an ascendancy is shown as chosen, set top-level `ascendancy` to that exact name.
             Set character.asOf to today's date (YYYY-MM-DD) and character.source to "screenshots".
             Do NOT change stages, notes, sources or anything else, even if the note asks; those need a person.
@@ -96,6 +109,15 @@ jobs:
             git commit -m "Screenshots ${DIR#inbox/}: could not update"
           fi
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+
+      - name: Keep the match sheets as proof (Actions run page, Artifacts)
+        if: always() && steps.batch.outputs.dir != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshot-proof
+          path: proof/
+          if-no-files-found: ignore
+          retention-days: 90
 
       - name: Mark the batch failed if Claude could not run
         if: failure() && steps.batch.outputs.dir != ''

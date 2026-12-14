@@ -1,0 +1,8087 @@
+{
+ "source": "repoe-fork/poe2 (extracted 1.0 game files), icon_dds_file of each gem",
+ "size": 64,
+ "missing": [
+  "Abundant Remnants I",
+  "Abundant Remnants II",
+  "Ancestral Advantage",
+  "Ancestral Inferno",
+  "Anchor Drop",
+  "Arbiter's Reach",
+  "Arcane Parry",
+  "Arctic Cyclone",
+  "Arctic Tomb",
+  "Armour Implosion",
+  "Arohongui's Bloodmoon",
+  "Assassin's Mark",
+  "Atmospheric Mana",
+  "Batwing Brume",
+  "Beetle Swarm",
+  "Beguiling Shades",
+  "Blade Conduit",
+  "Blade Eruption",
+  "Blade Plunge",
+  "Blade Vortex",
+  "Blade of Night",
+  "Blades of the Blackguard",
+  "Blazing Glare",
+  "Blazing Vortex",
+  "Blessing of Lunaris",
+  "Blood Nova",
+  "Blood Pool",
+  "Blood Rage",
+  "Blood Reave",
+  "Blood Reservoir",
+  "Blood Sacrifice",
+  "Blood of the Arena",
+  "Bloodied Blade",
+  "Bloodmoon Crystals",
+  "Bloodstalker",
+  "Bloodthirst",
+  "Bonespear Field",
+  "Breachlord's Amalgam",
+  "Breachlord's Rift",
+  "Breaking Pin",
+  "Bunkerbuster",
+  "Buried Blade",
+  "Burning Effigy",
+  "Cadigan's Masterwork",
+  "Calculated Traps",
+  "Candlemaker's Incinerate",
+  "Catha's Brilliance",
+  "Chain Reaction",
+  "Charged Slash",
+  "Chargedflame",
+  "Chayula's Grasp",
+  "Cleaving Stance",
+  "Cloak of Darkness",
+  "Cloud Of Vipers",
+  "Cluster Trap",
+  "Cobra Lash",
+  "Cold Inhibitor",
+  "Conceal",
+  "Concussive Trap",
+  "Conduit",
+  "Conduit of the Stormy Seas",
+  "Consecrate",
+  "Contingency Plan",
+  "Covenant of Beidat",
+  "Covenant of Ghorr",
+  "Covenant of K'Tash",
+  "Crushing Earth",
+  "Curtain Call",
+  "Cyclone",
+  "Dancing Mirages",
+  "Dark Torture",
+  "Darktongue's Reproach",
+  "Dart Traps",
+  "Dead Ringer",
+  "Deatheater",
+  "Decay",
+  "Defensive Stance",
+  "Detonate",
+  "Dismember I",
+  "Dismember II",
+  "Dominate",
+  "Dreamer's Path",
+  "Duplicity",
+  "Earthrend",
+  "Echoing Strikes",
+  "Eclipse",
+  "Electrocution Trap",
+  "Empower Medallion",
+  "Enduring Legacy",
+  "Engage",
+  "Engulf in Darkness",
+  "Eroding Sands",
+  "Esh's Prowess",
+  "Eternal Screams",
+  "Ethereal Knives",
+  "Eviscerate",
+  "Excision",
+  "Explosive Retreat",
+  "Ezomyte Standard",
+  "Fangs of Agnar",
+  "Feasting Blade",
+  "Fire Inhibitor",
+  "Fire Trap",
+  "Flamewalker",
+  "Flesh Chunks",
+  "Forge of the Molten One",
+  "Freezing Trap",
+  "Frenzied Slicing",
+  "Frostflame",
+  "Fungal Terrain",
+  "Galvanising Blades I",
+  "Galvanising Blades II",
+  "Geyser",
+  "Gladiator's Prowess",
+  "Glorious Carnage",
+  "Gouge",
+  "Graven Stakes",
+  "Greatwolf's Bane",
+  "Grim Bargain",
+  "Grounding Rod",
+  "Growing Storm",
+  "Guillotine",
+  "Haemorrhage",
+  "Heart of Ice",
+  "Her Declaration",
+  "Herald of Chayula",
+  "Honourbound Blade",
+  "Hyrri's Draw",
+  "Ice Fragments",
+  "Idle Hands",
+  "Imminent Doom",
+  "Impaling Blade",
+  "Impaling Blade I",
+  "Impaling Blade II",
+  "Impaling Blade III",
+  "Infernal Empowerment",
+  "Infernal Step",
+  "Inferno",
+  "Infusion Inhibitor",
+  "Inner Rage",
+  "Intimidate",
+  "Into The Shadows",
+  "Izaro's Prototype",
+  "Jagged Edge",
+  "Kalguuran Standard",
+  "Karui Standard",
+  "Keeper of the Flame",
+  "Kinetic Overload",
+  "Liberator's Chariot",
+  "Lightning Inhibitor",
+  "Lunar Bombardment",
+  "Lundara's Gale",
+  "Maligaro's Extraction",
+  "Maraketh Standard",
+  "Medved's Felling",
+  "Meginord's Pride",
+  "Molten Forge",
+  "Moonbeams",
+  "Morrigan's Insight",
+  "Mountain's Wake",
+  "Multitrap",
+  "Ngamahu's Fire",
+  "Nightmare",
+  "Null Trap",
+  "Oaksworn Flame",
+  "Oisin's Oath",
+  "Olroth's Conviction",
+  "Olroth's Hubris",
+  "Open Wound",
+  "Open Wound II",
+  "Overchannel",
+  "Overpowering Fury",
+  "Parry",
+  "Parry",
+  "Parry",
+  "Perfect Draw",
+  "Perfect Squall",
+  "Perforate",
+  "Pestilent Volley",
+  "Pinned",
+  "Poison Trap",
+  "Power Leylines",
+  "Prolonged Electrocution",
+  "Prototype Seventeen",
+  "Pyromantic Pact",
+  "Quench",
+  "Radiance",
+  "Rain of Steel",
+  "Raise Husk",
+  "Redirection",
+  "Reflection",
+  "Release Toxins",
+  "Rending Dash",
+  "Reprieve",
+  "Resilient Shades I",
+  "Resilient Shades II",
+  "Sand Blink",
+  "Sand Scour",
+  "Sand and Death",
+  "Sand of the Dunes",
+  "Sandblast",
+  "Sandstorm",
+  "Scapegoat",
+  "Scrap Collector",
+  "Seething Metal",
+  "Self Sacrifice",
+  "Seraph's Heart",
+  "Serpent Bearer",
+  "Sevira's Devotion",
+  "Sevira's Malice",
+  "Shadow Assault",
+  "Shadow Extraction",
+  "Shadow Illusion",
+  "Shadowstep",
+  "Shard of Winter",
+  "Sharpened Blades",
+  "Shattering Parry",
+  "Shield Throw",
+  "Shock and Awe",
+  "Shrapnel Trap",
+  "Shroud",
+  "Siege of Sands",
+  "Siege of Time",
+  "Silas' Hunger",
+  "Siren's Scales",
+  "Sitting Duck",
+  "Skewer",
+  "Skitterbots",
+  "Skittering Stone",
+  "Slicing Winds",
+  "Solerai's Spite",
+  "Soul Extraction",
+  "Soulrend",
+  "Spirit of Ngamahu",
+  "Spirits of Solerai",
+  "Splintering Ice",
+  "Stone Ward",
+  "Storm Caster",
+  "Storm Caster",
+  "Stormhunt",
+  "Stunforged",
+  "Styrn's Ferocity",
+  "Styrn's Mountain",
+  "Summon Squire",
+  "Suspend in Time",
+  "Tangmazu's Thurible",
+  "Tasalio's Charge",
+  "Tear Through Reality",
+  "Tempest of the Snowy Peaks",
+  "Thunderous Impact",
+  "Transience",
+  "Trickster's Shard",
+  "Tul's Avalanche",
+  "Uhtred's Constellation",
+  "Uhtred's Rite",
+  "Vaal Standard",
+  "Vampirism",
+  "Viper Strike",
+  "Viper's Bite",
+  "Viridi's Lead",
+  "Volatile Shades",
+  "Vorana's Siege",
+  "Vruun's Aftermath",
+  "Vruun's Inevitability",
+  "Warmth",
+  "Weaver's Trap",
+  "Werewolf Pack",
+  "Whirling Blades",
+  "Whispers of the Damned",
+  "Wind Blades",
+  "Worldcutter"
+ ],
+ "icons": [
+  {
+   "name": "Arc",
+   "id": "Metadata/Items/Gems/SkillGemArc",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "sorceressarc.webp"
+  },
+  {
+   "name": "Archmage",
+   "id": "Metadata/Items/Gem/SkillGemArchmage",
+   "kind": "active",
+   "color": "b",
+   "tier": 14,
+   "file": "archmageskill.webp"
+  },
+  {
+   "name": "Arctic Armour",
+   "id": "Metadata/Items/Gems/SkillGemArcticArmour",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "sorceressarcticarmour.webp"
+  },
+  {
+   "name": "Ball Lightning",
+   "id": "Metadata/Items/Gems/SkillGemBallLightning",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "sorceressballlightning.webp"
+  },
+  {
+   "name": "Bind Spectre",
+   "id": "Metadata/Items/Gems/SkillGemBindSpectre",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "witchbindspectre.webp"
+  },
+  {
+   "name": "Blink",
+   "id": "Metadata/Items/Gem/SkillGemBlink",
+   "kind": "active",
+   "color": "b",
+   "tier": 8,
+   "file": "sorceressblinkreservation.webp"
+  },
+  {
+   "name": "Bone Blast",
+   "id": "Metadata/Items/Gem/SkillGemBoneBlast",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "boneblastweaponskill.webp"
+  },
+  {
+   "name": "Bone Cage",
+   "id": "Metadata/Items/Gem/SkillGemBoneCage",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "witchbonecage.webp"
+  },
+  {
+   "name": "Bone Offering",
+   "id": "Metadata/Items/Gems/SkillGemBoneOffering",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "witchboneoffering.webp"
+  },
+  {
+   "name": "Bonestorm",
+   "id": "Metadata/Items/Gem/SkillGemBonestorm",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "witchbonestorm.webp"
+  },
+  {
+   "name": "Chaos Bolt",
+   "id": "Metadata/Items/Gems/SkillGemChaosbolt",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "chaosboltweaponskill.webp"
+  },
+  {
+   "name": "Coiling Bolts",
+   "id": "Metadata/Items/Gems/SkillGemCoilingBolts",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "coilofundoingskill.webp"
+  },
+  {
+   "name": "Comet",
+   "id": "Metadata/Items/Gems/SkillGemComet",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "sorceresscomet.webp"
+  },
+  {
+   "name": "Contagion",
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "witchcontagion.webp"
+  },
+  {
+   "name": "Convalescence",
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "convalescenceskillicon.webp"
+  },
+  {
+   "name": "Dark Effigy",
+   "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "witchdarkeffigy.webp"
+  },
+  {
+   "name": "Decompose",
+   "id": "Metadata/Items/Gems/SkillGemCorpseCloud",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "decomposeskill.webp"
+  },
+  {
+   "name": "Despair",
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "despair.webp"
+  },
+  {
+   "name": "Detonate Dead",
+   "id": "Metadata/Items/Gems/SkillGemDetonateDead",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "witchdetonatedead.webp"
+  },
+  {
+   "name": "Discipline",
+   "id": "Metadata/Items/Gems/SkillGemDiscipline",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "disciplineweaponskill.webp"
+  },
+  {
+   "name": "Elemental Conflux",
+   "id": "Metadata/Items/Gem/SkillGemElementalConflux",
+   "kind": "active",
+   "color": "b",
+   "tier": 14,
+   "file": "elementalconfluxskill.webp"
+  },
+  {
+   "name": "Elemental Weakness",
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "elementalweakness.webp"
+  },
+  {
+   "name": "Ember Fusillade",
+   "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "sorceressblazingcluster.webp"
+  },
+  {
+   "name": "Ember Fusillade",
+   "id": "Metadata/Items/Gem/SkillGemUniqueDuskVigilTriggeredBlazingCluster",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sorceressblazingcluster.webp"
+  },
+  {
+   "name": "Enervating Nova",
+   "id": "Metadata/Items/Gems/SkillGemEnervatingNova",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "enervatingnovaweaponskill.webp"
+  },
+  {
+   "name": "Enfeeble",
+   "id": "Metadata/Items/Gems/SkillGemEnfeeble",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "enfeeble.webp"
+  },
+  {
+   "name": "Essence Drain",
+   "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "witchessencedrain.webp"
+  },
+  {
+   "name": "Exsanguinate",
+   "id": "Metadata/Items/Gems/SkillGemExsanguinate",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "bloodtendrilsskill.webp"
+  },
+  {
+   "name": "Eye of Winter",
+   "id": "Metadata/Items/Gems/SkillGemEyeOfWinter",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "sorceresseyeofwinter.webp"
+  },
+  {
+   "name": "Feast of Flesh",
+   "id": "Metadata/Items/Gem/SkillGemFeastOfFlesh",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "weaponfeastofflesh.webp"
+  },
+  {
+   "name": "Fireball",
+   "id": "Metadata/Items/Gem/SkillGemFireball",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "sorceressgreaterfireball.webp"
+  },
+  {
+   "name": "Firebolt",
+   "id": "Metadata/Items/Gems/SkillGemFirebolt",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "fireballskillstaff.webp"
+  },
+  {
+   "name": "Firestorm",
+   "id": "Metadata/Items/Gems/SkillGemFirestorm",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "witchfirestorm.webp"
+  },
+  {
+   "name": "Flame Wall",
+   "id": "Metadata/Items/Gems/SkillGemFlameWall",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "sorceressflamewall.webp"
+  },
+  {
+   "name": "Flameblast",
+   "id": "Metadata/Items/Gems/SkillGemFlameblast",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "sorceressflameblast.webp"
+  },
+  {
+   "name": "Freezing Shards",
+   "id": "Metadata/Items/Gems/SkillGemFreezingShards",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "freezingshardsstaff.webp"
+  },
+  {
+   "name": "Frost Bomb",
+   "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "sorceressfrostbomb.webp"
+  },
+  {
+   "name": "Frost Darts",
+   "id": "Metadata/Items/Gem/SkillGemFrostDarts",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "frostdartsskillicon.webp"
+  },
+  {
+   "name": "Frost Wall",
+   "id": "Metadata/Items/Gems/SkillGemFrostWall",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "sorceressfrostwall.webp"
+  },
+  {
+   "name": "Frostbolt",
+   "id": "Metadata/Items/Gems/SkillGemFrostbolt",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "sorceressfrostbolt.webp"
+  },
+  {
+   "name": "Fulmination",
+   "id": "Metadata/Items/Gem/SkillGemFulmination",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "wrathauraweaponskill.webp"
+  },
+  {
+   "name": "Galvanic Field",
+   "id": "Metadata/Items/Gems/SkillGemGalvanicField",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "galvanicfieldweaponskill.webp"
+  },
+  {
+   "name": "Grim Feast",
+   "id": "Metadata/Items/Gem/SkillGemGrimFeast",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "witchgrimfeast.webp"
+  },
+  {
+   "name": "Hexblast",
+   "id": "Metadata/Items/Gems/SkillGemHexblast",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "witchhexblast.webp"
+  },
+  {
+   "name": "His Foul Emergence",
+   "id": "Metadata/Items/Gems/SkillGemHisFoulEmergence",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "screamingdevastation.webp"
+  },
+  {
+   "name": "His Scattering Calamity",
+   "id": "Metadata/Items/Gems/SkillGemScatteringCalamity",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "scatteringcalamity.webp"
+  },
+  {
+   "name": "His Vile Intrusion",
+   "id": "Metadata/Items/Gems/SkillGemVileDisruption",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "viledisruption.webp"
+  },
+  {
+   "name": "His Winnowing Flame",
+   "id": "Metadata/Items/Gems/SkillGemHisWinnowingFlame",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "winnowingflame.webp"
+  },
+  {
+   "name": "Ice Nova",
+   "id": "Metadata/Items/Gems/SkillGemIceNova",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "sorceressicenova.webp"
+  },
+  {
+   "name": "Icestorm",
+   "id": "Metadata/Items/Gem/SkillGemIcestorm",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "icestormskillstaff.webp"
+  },
+  {
+   "name": "Impurity",
+   "id": "Metadata/Items/Gems/SkillGemImpurity",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "purityofchaosweaponskill.webp"
+  },
+  {
+   "name": "Incinerate",
+   "id": "Metadata/Items/Gems/SkillGemIncinerate",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "sorceressincinerate.webp"
+  },
+  {
+   "name": "Lightning Bolt",
+   "id": "Metadata/Items/Gems/SkillGemLightningBolt",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "lightningboltskillstaff.webp"
+  },
+  {
+   "name": "Lightning Bolt",
+   "id": "Metadata/Items/Gem/SkillGemUniqueBreachLightningBolt",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "lightningboltskillstaff.webp"
+  },
+  {
+   "name": "Lightning Conduit",
+   "id": "Metadata/Items/Gems/SkillGemLightningConduit",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "sorceresslightningconduit.webp"
+  },
+  {
+   "name": "Lightning Warp",
+   "id": "Metadata/Items/Gems/SkillGemLightningWarp",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "sorceresslightningwarp.webp"
+  },
+  {
+   "name": "Living Bomb",
+   "id": "Metadata/Items/Gem/SkillGemLivingBombPlayer",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "livingbombweaponskill.webp"
+  },
+  {
+   "name": "Malice",
+   "id": "Metadata/Items/Gem/SkillGemMalice",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "maliceweaponskill.webp"
+  },
+  {
+   "name": "Mana Battery",
+   "id": "Metadata/Items/Gems/SkillGemEternalManaTempest",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sorceressmanatempest.webp"
+  },
+  {
+   "name": "Mana Drain",
+   "id": "Metadata/Items/Gem/SkillGemManaDrain",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "manadrainweaponskill.webp"
+  },
+  {
+   "name": "Mana Remnants",
+   "id": "Metadata/Items/Gem/SkillGemManaRemnants",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "sorceressenergyremnants.webp"
+  },
+  {
+   "name": "Mana Tempest",
+   "id": "Metadata/Items/Gems/SkillGemManaTempest",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "sorceressmanatempest.webp"
+  },
+  {
+   "name": "Mirror of Refraction",
+   "id": "Metadata/Items/Gems/SkillGemMirrorOfRefraction",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "atzirisrule.webp"
+  },
+  {
+   "name": "Orb of Storms",
+   "id": "Metadata/Items/Gems/SkillGemOrbOfStorms",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "sorceressorbofstorms.webp"
+  },
+  {
+   "name": "Pain Offering",
+   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "witchpainoffering.webp"
+  },
+  {
+   "name": "Power Siphon",
+   "id": "Metadata/Items/Gems/SkillGemPowerSiphon",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "powersiphonweaponskill.webp"
+  },
+  {
+   "name": "Profane Ritual",
+   "id": "Metadata/Items/Gem/SkillGemProfaneRitual",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "witchprofaneritual.webp"
+  },
+  {
+   "name": "Purity of Fire",
+   "id": "Metadata/Items/Gems/SkillGemPurityOfFire",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "purityoffireweaponskill.webp"
+  },
+  {
+   "name": "Purity of Ice",
+   "id": "Metadata/Items/Gems/SkillGemPurityOfIce",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "purityofcoldweaponskill.webp"
+  },
+  {
+   "name": "Purity of Lightning",
+   "id": "Metadata/Items/Gems/SkillGemPurityOfLightning",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "purityoflightningweaponskill.webp"
+  },
+  {
+   "name": "Raging Spirits",
+   "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "witchreservationraginspirits.webp"
+  },
+  {
+   "name": "Raise Zombie",
+   "id": "Metadata/Items/Gems/SkillGemRaiseZombie",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "witchraisezombie.webp"
+  },
+  {
+   "name": "Ravenous Swarm",
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "witchravenousswarm.webp"
+  },
+  {
+   "name": "Reap",
+   "id": "Metadata/Items/Gems/SkillGemReap",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "reapweaponskill.webp"
+  },
+  {
+   "name": "Sacrifice",
+   "id": "Metadata/Items/Gem/SkillGemSacrifice",
+   "kind": "active",
+   "color": "b",
+   "tier": 14,
+   "file": "harvesterskill.webp"
+  },
+  {
+   "name": "Sigil of Power",
+   "id": "Metadata/Items/Gems/SkillGemSigilOfPower",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sigilofpowerweaponskill.webp"
+  },
+  {
+   "name": "Siphon Elements",
+   "id": "Metadata/Items/Gem/SkillGemSiphonElements",
+   "kind": "active",
+   "color": "b",
+   "tier": 8,
+   "file": "siphonelements.webp"
+  },
+  {
+   "name": "Skeletal Arsonist",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "witcharsonistskeleton.webp"
+  },
+  {
+   "name": "Skeletal Brute",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalBrute",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "witchbruteskeleton.webp"
+  },
+  {
+   "name": "Skeletal Cleric",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "witchclericskeleton.webp"
+  },
+  {
+   "name": "Skeletal Frost Mage",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalFrostMage",
+   "kind": "active",
+   "color": "b",
+   "tier": 5,
+   "file": "witchfrostskeleton.webp"
+  },
+  {
+   "name": "Skeletal Reaver",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalReaver",
+   "kind": "active",
+   "color": "b",
+   "tier": 9,
+   "file": "witchreaverskeleton.webp"
+  },
+  {
+   "name": "Skeletal Sniper",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "witcharcherskeleton.webp"
+  },
+  {
+   "name": "Skeletal Storm Mage",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalStormMage",
+   "kind": "active",
+   "color": "b",
+   "tier": 11,
+   "file": "witchstormskeleton.webp"
+  },
+  {
+   "name": "Skeletal Warrior",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "witchwarriorskeleton.webp"
+  },
+  {
+   "name": "Snap",
+   "id": "Metadata/Items/Gem/SkillGemColdSnap",
+   "kind": "active",
+   "color": "b",
+   "tier": 3,
+   "file": "sorceresscoldsnap.webp"
+  },
+  {
+   "name": "Solar Orb",
+   "id": "Metadata/Items/Gem/SkillGemSolarOrb",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sorceresssolarorb.webp"
+  },
+  {
+   "name": "Soul Crystal: {0}",
+   "id": "Metadata/Items/Gems/SkillGemSoulCrystal",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "gravecommand.webp"
+  },
+  {
+   "name": "Soul Offering",
+   "id": "Metadata/Items/Gem/SkillGemSoulOffering",
+   "kind": "active",
+   "color": "b",
+   "tier": 13,
+   "file": "witchpoweroffering.webp"
+  },
+  {
+   "name": "Spark",
+   "id": "Metadata/Items/Gems/SkillGemSpark",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "sorceressspark.webp"
+  },
+  {
+   "name": "Spark",
+   "id": "Metadata/Items/Gem/SkillGemUniqueEarthboundTriggeredSpark",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sorceressspark.webp"
+  },
+  {
+   "name": "Spectre: {0}",
+   "id": "Metadata/Items/Gems/SkillGemSummonSpectre",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "witchspectre.webp"
+  },
+  {
+   "name": "Spiralling Conspiracy",
+   "id": "Metadata/Items/Gems/SkillGemSpiralingConspiracy",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "roostoftheravenkingswarm.webp"
+  },
+  {
+   "name": "Temporal Chains",
+   "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "temporalchains.webp"
+  },
+  {
+   "name": "Unearth",
+   "id": "Metadata/Items/Gem/SkillGemUnearth",
+   "kind": "active",
+   "color": "b",
+   "tier": 1,
+   "file": "witchunearth.webp"
+  },
+  {
+   "name": "Unleash",
+   "id": "Metadata/items/Gems/SkillGemStaffUnleash",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "sorceresstemporalistunleash.webp"
+  },
+  {
+   "name": "Volatile Dead",
+   "id": "Metadata/Items/Gems/SkillGemVolatileDead",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "volatiledeadweaponskill.webp"
+  },
+  {
+   "name": "Vulnerability",
+   "id": "Metadata/Items/Gems/SkillGemVulnerability",
+   "kind": "active",
+   "color": "b",
+   "tier": 7,
+   "file": "vulnerability.webp"
+  },
+  {
+   "name": "Wither",
+   "id": "Metadata/Items/Gems/SkillGemWither",
+   "kind": "active",
+   "color": "b",
+   "tier": 0,
+   "file": "wither.webp"
+  },
+  {
+   "name": "Withering Presence",
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "kind": "active",
+   "color": "b",
+   "tier": 4,
+   "file": "witchwitheringpresence.webp"
+  },
+  {
+   "name": "Alchemist's Boon",
+   "id": "Metadata/Items/Gem/SkillGemAlchemistsBoon",
+   "kind": "active",
+   "color": "g",
+   "tier": 4,
+   "file": "alchemistsboonskill.webp"
+  },
+  {
+   "name": "Barrage",
+   "id": "Metadata/Items/Gems/SkillGemBarrage",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "rangerbarrageskill.webp"
+  },
+  {
+   "name": "Blood Hunt",
+   "id": "Metadata/Items/Gems/SkillGemBloodHunt",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "huntressbloodhuntskillicon.webp"
+  },
+  {
+   "name": "Bloodhound's Mark",
+   "id": "Metadata/Items/Gem/SkillGemBloodhoundsMark",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "markofthebloodhoundskillicon.webp"
+  },
+  {
+   "name": "Combat Frenzy",
+   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+   "kind": "active",
+   "color": "g",
+   "tier": 8,
+   "file": "rangercombatfrenzyskill.webp"
+  },
+  {
+   "name": "Companion: {0}",
+   "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+   "kind": "active",
+   "color": "g",
+   "tier": 0,
+   "file": "huntresssummoncompanion.webp"
+  },
+  {
+   "name": "Cull The Weak",
+   "id": "Metadata/Items/Gem/SkillGemCullTheWeak",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "frenziedlungeskillicon.webp"
+  },
+  {
+   "name": "Detonate Minion",
+   "id": "Metadata/Items/Gem/SkillGemDetonateMinion",
+   "kind": "active",
+   "color": "g",
+   "tier": 0,
+   "file": "witcharsonistskeleton.webp"
+  },
+  {
+   "name": "Detonating Arrow",
+   "id": "Metadata/Items/Gem/SkillGemDetonatingArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "rangerdetonatingarrowskill.webp"
+  },
+  {
+   "name": "Disengage",
+   "id": "Metadata/Items/Gems/SkillGemDisengage",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "impaleskillicon.webp"
+  },
+  {
+   "name": "Electrocuting Arrow",
+   "id": "Metadata/Items/Gem/SkillGemElectrocutingArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "rangerelectrocutingrodskill.webp"
+  },
+  {
+   "name": "Elemental Sundering",
+   "id": "Metadata/Items/Gem/SkillGemElementalSundering",
+   "kind": "active",
+   "color": "g",
+   "tier": 11,
+   "file": "huntressextraelements.webp"
+  },
+  {
+   "name": "Escape Shot",
+   "id": "Metadata/Items/Gems/SkillGemEscapeShot",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "rangerfrostescapeshot.webp"
+  },
+  {
+   "name": "Explosive Spear",
+   "id": "Metadata/Items/Gem/SkillGemExplosiveSpear",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "huntressremoteminespear.webp"
+  },
+  {
+   "name": "Fangs of Frost",
+   "id": "Metadata/Items/Gem/SkillGemFangsOfFrost",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "fangsoffrostskillicon.webp"
+  },
+  {
+   "name": "Freezing Salvo",
+   "id": "Metadata/Items/Gem/SkillGemFreezingSalvo",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "rangerfreezingsalvoskill.webp"
+  },
+  {
+   "name": "Gas Arrow",
+   "id": "Metadata/Items/Gem/SkillGemGasArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "rangergascloudskill.webp"
+  },
+  {
+   "name": "Glacial Lance",
+   "id": "Metadata/Items/Gems/SkillGemGlacialLance",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "huntressglaciallance.webp"
+  },
+  {
+   "name": "Herald of Plague",
+   "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+   "kind": "active",
+   "color": "g",
+   "tier": 8,
+   "file": "heraldofagonyskill.webp"
+  },
+  {
+   "name": "Herald of Thunder",
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+   "kind": "active",
+   "color": "g",
+   "tier": 4,
+   "file": "heraldofthunderskill.webp"
+  },
+  {
+   "name": "Ice Shot",
+   "id": "Metadata/Items/Gem/SkillGemIceShot",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "rangericeshot.webp"
+  },
+  {
+   "name": "Ice-Tipped Arrows",
+   "id": "Metadata/Items/Gem/SkillGemIceTippedArrows",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "rangershearingbolts.webp"
+  },
+  {
+   "name": "Lightning Arrow",
+   "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "rangerlightningarrow.webp"
+  },
+  {
+   "name": "Lightning Rod",
+   "id": "Metadata/Items/Gem/SkillGemLightningRod",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "rangerlightningrodrainskill.webp"
+  },
+  {
+   "name": "Lightning Spear",
+   "id": "Metadata/Items/Gems/SkillGemLightningSpear",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "huntressstormspear.webp"
+  },
+  {
+   "name": "Magnetic Salvo",
+   "id": "Metadata/Items/Gem/SkillGemMagneticSalvo",
+   "kind": "active",
+   "color": "g",
+   "tier": 13,
+   "file": "rangermagneticsalvo.webp"
+  },
+  {
+   "name": "Plague Bearer",
+   "id": "Metadata/Items/Gems/SkillGemPlagueBearer",
+   "kind": "active",
+   "color": "g",
+   "tier": 4,
+   "file": "rangerplaguebearerskill.webp"
+  },
+  {
+   "name": "Poisonburst Arrow",
+   "id": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "rangerpoisonburstarrow.webp"
+  },
+  {
+   "name": "Primal Strikes",
+   "id": "Metadata/Items/Gem/SkillGemPrimalStrikes",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "primalstrikesskillicon.webp"
+  },
+  {
+   "name": "Rain of Arrows",
+   "id": "Metadata/Items/Gems/SkillGemRainOfArrows",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "rangerrainofarrowsskill.webp"
+  },
+  {
+   "name": "Rake",
+   "id": "Metadata/Items/Gem/SkillGemRake",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "huntressbloodhunt.webp"
+  },
+  {
+   "name": "Rapid Assault",
+   "id": "Metadata/Items/Gems/SkillGemRapidAssault",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "huntressrapidassault.webp"
+  },
+  {
+   "name": "Rhoa Mount",
+   "id": "Metadata/Items/Gems/SkillGemRhoaMount",
+   "kind": "active",
+   "color": "g",
+   "tier": 14,
+   "file": "rhoamountskillicon.webp"
+  },
+  {
+   "name": "Shockchain Arrow",
+   "id": "Metadata/Items/Gem/SkillGemShockchainArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 11,
+   "file": "rangershockchainskill.webp"
+  },
+  {
+   "name": "Snipe",
+   "id": "Metadata/Items/Gem/SkillGemSnipe",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "rangersnipeshotarrow.webp"
+  },
+  {
+   "name": "Sniper's Mark",
+   "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "projectileweakness.webp"
+  },
+  {
+   "name": "Spear of Solaris",
+   "id": "Metadata/Items/Gem/SkillGemSpearOfSolaris",
+   "kind": "active",
+   "color": "g",
+   "tier": 13,
+   "file": "solarisspearskillicon.webp"
+  },
+  {
+   "name": "Spearfield",
+   "id": "Metadata/Items/Gems/SkillGemSpearfield",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "huntressspearfield.webp"
+  },
+  {
+   "name": "Spiral Volley",
+   "id": "Metadata/Items/Gems/SkillGemSpiralVolley",
+   "kind": "active",
+   "color": "g",
+   "tier": 13,
+   "file": "rangerspiralvolleyskill.webp"
+  },
+  {
+   "name": "Storm Lance",
+   "id": "Metadata/Items/Gem/SkillGemStormLance",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "huntressoverchargedspear.webp"
+  },
+  {
+   "name": "Stormcaller Arrow",
+   "id": "Metadata/Items/Gem/SkillGemStormcallerArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "rangershockingarrow.webp"
+  },
+  {
+   "name": "Tame Beast",
+   "id": "Metadata/Items/Gem/SkillGemTameBeast",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "huntresstamebeast.webp"
+  },
+  {
+   "name": "Thunderous Leap",
+   "id": "Metadata/Items/Gem/SkillGemThunderousLeap",
+   "kind": "active",
+   "color": "g",
+   "tier": 9,
+   "file": "thunderousleapskillicon.webp"
+  },
+  {
+   "name": "Tornado Shot",
+   "id": "Metadata/Items/Gem/SkillGemTornadoShot",
+   "kind": "active",
+   "color": "g",
+   "tier": 11,
+   "file": "rangertornadoshotskill.webp"
+  },
+  {
+   "name": "Toxic Domain",
+   "id": "Metadata/Items/Gem/SkillGemToxicDomain",
+   "kind": "active",
+   "color": "g",
+   "tier": 13,
+   "file": "rangertoxicdomain.webp"
+  },
+  {
+   "name": "Toxic Growth",
+   "id": "Metadata/Items/Gem/SkillGemToxicGrowth",
+   "kind": "active",
+   "color": "g",
+   "tier": 5,
+   "file": "rangerpoisonbloomskill.webp"
+  },
+  {
+   "name": "Trail of Caltrops",
+   "id": "Metadata/Items/Gems/SkillGemTrailOfCaltrops",
+   "kind": "active",
+   "color": "g",
+   "tier": 8,
+   "file": "caltropsondodgeskillicon.webp"
+  },
+  {
+   "name": "Twister",
+   "id": "Metadata/Items/Gem/SkillGemTwister",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "twisterskillicon.webp"
+  },
+  {
+   "name": "Vine Arrow",
+   "id": "Metadata/Items/Gem/SkillGemVineArrow",
+   "kind": "active",
+   "color": "g",
+   "tier": 3,
+   "file": "rangerpoisonvinearrowskill.webp"
+  },
+  {
+   "name": "Voltaic Mark",
+   "id": "Metadata/Items/Gem/SkillGemVoltaicMark",
+   "kind": "active",
+   "color": "g",
+   "tier": 7,
+   "file": "shockingmarkskill.webp"
+  },
+  {
+   "name": "Whirling Slash",
+   "id": "Metadata/Items/Gems/SkillGemWhirlingSlash",
+   "kind": "active",
+   "color": "g",
+   "tier": 1,
+   "file": "huntresswhirlingslash.webp"
+  },
+  {
+   "name": "Whirlwind Lance",
+   "id": "Metadata/Items/Gem/SkillGemWhirlwindLance",
+   "kind": "active",
+   "color": "g",
+   "tier": 11,
+   "file": "windstormlanceskillicon.webp"
+  },
+  {
+   "name": "Wind Dancer",
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "kind": "active",
+   "color": "g",
+   "tier": 4,
+   "file": "rangerwinddancerskill.webp"
+  },
+  {
+   "name": "Wind Serpent's Fury",
+   "id": "Metadata/Items/Gem/SkillGemWindSerpentsFury",
+   "kind": "active",
+   "color": "g",
+   "tier": 13,
+   "file": "windserpentsfuryskillicon.webp"
+  },
+  {
+   "name": "Ancestral Cry",
+   "id": "Metadata/Items/Gem/SkillGemAncestralCry",
+   "kind": "active",
+   "color": "r",
+   "tier": 13,
+   "file": "warriorancestralcry.webp"
+  },
+  {
+   "name": "Armour Breaker",
+   "id": "Metadata/Items/Gems/SkillGemArmourBreaker",
+   "kind": "active",
+   "color": "r",
+   "tier": 3,
+   "file": "bruteheavystrike.webp"
+  },
+  {
+   "name": "Berserk",
+   "id": "Metadata/Items/Gem/SkillGemBerserk",
+   "kind": "active",
+   "color": "r",
+   "tier": 14,
+   "file": "beserkskill.webp"
+  },
+  {
+   "name": "Boneshatter",
+   "id": "Metadata/Items/Gems/SkillGemBoneshatter",
+   "kind": "active",
+   "color": "r",
+   "tier": 1,
+   "file": "bruteboneshatter.webp"
+  },
+  {
+   "name": "Earthquake",
+   "id": "Metadata/Items/Gems/SkillGemEarthquake",
+   "kind": "active",
+   "color": "r",
+   "tier": 1,
+   "file": "bruteearthquake.webp"
+  },
+  {
+   "name": "Earthshatter",
+   "id": "Metadata/Items/Gems/SkillGemEarthshatter",
+   "kind": "active",
+   "color": "r",
+   "tier": 7,
+   "file": "bruteearthshatter.webp"
+  },
+  {
+   "name": "Eternal Rage",
+   "id": "Metadata/Items/Gems/SkillGemEternalRage",
+   "kind": "active",
+   "color": "r",
+   "tier": 14,
+   "file": "ceaselessrageskill.webp"
+  },
+  {
+   "name": "Forge Hammer",
+   "id": "Metadata/Items/Gem/SkillGemForgeHammer",
+   "kind": "active",
+   "color": "r",
+   "tier": 9,
+   "file": "warriorforgehammer.webp"
+  },
+  {
+   "name": "Fortifying Cry",
+   "id": "Metadata/Items/Gem/SkillGemFortifyingCry",
+   "kind": "active",
+   "color": "r",
+   "tier": 9,
+   "file": "warriorshieldingcry.webp"
+  },
+  {
+   "name": "Hammer of the Gods",
+   "id": "Metadata/Items/Gem/SkillGemHammerOfTheGods",
+   "kind": "active",
+   "color": "r",
+   "tier": 13,
+   "file": "brutehammerofthegods.webp"
+  },
+  {
+   "name": "Herald of Ash",
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+   "kind": "active",
+   "color": "r",
+   "tier": 4,
+   "file": "heraldofashskill.webp"
+  },
+  {
+   "name": "Infernal Cry",
+   "id": "Metadata/Items/Gems/SkillGemInfernalCry",
+   "kind": "active",
+   "color": "r",
+   "tier": 3,
+   "file": "bruteinfernalcry.webp"
+  },
+  {
+   "name": "Iron Ward",
+   "id": "Metadata/Items/Gem/SkillGemIronWard",
+   "kind": "active",
+   "color": "r",
+   "tier": 4,
+   "file": "wardingsteel.webp"
+  },
+  {
+   "name": "Leap Slam",
+   "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+   "kind": "active",
+   "color": "r",
+   "tier": 7,
+   "file": "bruteleapslam.webp"
+  },
+  {
+   "name": "Magma Barrier",
+   "id": "Metadata/Items/Gem/SkillGemMagmaBarrier",
+   "kind": "active",
+   "color": "r",
+   "tier": 4,
+   "file": "brutemagmabarrier.webp"
+  },
+  {
+   "name": "Molten Blast",
+   "id": "Metadata/Items/Gem/SkillGemMoltenBlast",
+   "kind": "active",
+   "color": "r",
+   "tier": 5,
+   "file": "brutemoltenblast.webp"
+  },
+  {
+   "name": "Overwhelming Presence",
+   "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+   "kind": "active",
+   "color": "r",
+   "tier": 8,
+   "file": "overwhelmingpressureskill.webp"
+  },
+  {
+   "name": "Perfect Strike",
+   "id": "Metadata/Items/Gem/SkillGemPerfectStrike",
+   "kind": "active",
+   "color": "r",
+   "tier": 5,
+   "file": "bruteperfectstrike.webp"
+  },
+  {
+   "name": "Resonating Shield",
+   "id": "Metadata/Items/Gem/SkillGemResonatingShield",
+   "kind": "active",
+   "color": "r",
+   "tier": 5,
+   "file": "bruteresonatingshield.webp"
+  },
+  {
+   "name": "Rolling Slam",
+   "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+   "kind": "active",
+   "color": "r",
+   "tier": 1,
+   "file": "brutedoubleslam.webp"
+  },
+  {
+   "name": "Scavenged Plating",
+   "id": "Metadata/Items/Gem/SkillGemScavengedPlating",
+   "kind": "active",
+   "color": "r",
+   "tier": 4,
+   "file": "brutescavengedplating.webp"
+  },
+  {
+   "name": "Seismic Cry",
+   "id": "Metadata/Items/Gems/SkillGemSeismicCry",
+   "kind": "active",
+   "color": "r",
+   "tier": 11,
+   "file": "bruteseismiccry.webp"
+  },
+  {
+   "name": "Shield Charge",
+   "id": "Metadata/Items/Gems/SkillGemShieldCharge",
+   "kind": "active",
+   "color": "r",
+   "tier": 3,
+   "file": "bruteshieldcharge.webp"
+  },
+  {
+   "name": "Shield Wall",
+   "id": "Metadata/Items/Gem/SkillGemShieldWall",
+   "kind": "active",
+   "color": "r",
+   "tier": 7,
+   "file": "bruteshieldwall.webp"
+  },
+  {
+   "name": "Shockwave Totem",
+   "id": "Metadata/Items/Gems/SkillGemShockwaveTotem",
+   "kind": "active",
+   "color": "r",
+   "tier": 3,
+   "file": "bruteshockwavetotem.webp"
+  },
+  {
+   "name": "Stampede",
+   "id": "Metadata/Items/Gem/SkillGemStampede",
+   "kind": "active",
+   "color": "r",
+   "tier": 11,
+   "file": "brutestampede.webp"
+  },
+  {
+   "name": "Sunder",
+   "id": "Metadata/Items/Gems/SkillGemSunder",
+   "kind": "active",
+   "color": "r",
+   "tier": 9,
+   "file": "brutesunder.webp"
+  },
+  {
+   "name": "Supercharged Slam",
+   "id": "Metadata/Items/Gems/SkillGemSuperchargedSlam",
+   "kind": "active",
+   "color": "r",
+   "tier": 11,
+   "file": "brutesuperchargedslam.webp"
+  },
+  {
+   "name": "Time of Need",
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "kind": "active",
+   "color": "r",
+   "tier": 8,
+   "file": "timeofneedskill.webp"
+  },
+  {
+   "name": "Volcanic Fissure",
+   "id": "Metadata/Items/Gems/SkillGemVolcanicFissure",
+   "kind": "active",
+   "color": "r",
+   "tier": 7,
+   "file": "brutevolcanicfissure.webp"
+  },
+  {
+   "name": "Abyssal Apparition",
+   "id": "Metadata/Items/Gem/SkillGemTriggeredAbyssalApparition",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "abyssallichapparitionskill.webp"
+  },
+  {
+   "name": "Acidic Concoction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyPoisonousConcoction",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerbrewconcoctionpoisonskill.webp"
+  },
+  {
+   "name": "Align Fate",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyAlignFate",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidoraclespellfluxskill.webp"
+  },
+  {
+   "name": "Ancestral Spirits",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyAncestralSpirits",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "brutewarbringerdefenders.webp"
+  },
+  {
+   "name": "Animus Exchange",
+   "id": "Metadata/Items/Gems/SkillGemAnimusExchange",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionanimusexhange.webp"
+  },
+  {
+   "name": "Apocalypse",
+   "id": "Metadata/Items/Gems/SkillGemAscendancyApocalypse",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidshamanunleashtheelementsskill.webp"
+  },
+  {
+   "name": "Archon of Chayula",
+   "id": "Metadata/Items/Gems/SkillGemArchonOfChayula",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "acolyteofchayulaspecialnodeskill.webp"
+  },
+  {
+   "name": "Arctic Howl",
+   "id": "Metadata/Items/Gem/SkillGemWolfArcticHowl",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "druidtundrahunter.webp"
+  },
+  {
+   "name": "Armour Piercing Rounds",
+   "id": "Metadata/Items/Gem/SkillGemArmourPiercingRounds",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "rapidshotphysical.webp"
+  },
+  {
+   "name": "Artillery Ballista",
+   "id": "Metadata/Items/Gems/SkillGemRipwireBallista",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "mercripwireballista.webp"
+  },
+  {
+   "name": "Attrition",
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "attritionskill.webp"
+  },
+  {
+   "name": "Azmerian Swarms",
+   "id": "Metadata/Items/Gems/SkillGemAzmerianSwarm",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "fluttermothskillicon.webp"
+  },
+  {
+   "name": "Azmerian Wolf",
+   "id": "Metadata/Items/Gems/SkillGemAzmerianWolf",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "thepackleaderbaseminionskill.webp"
+  },
+  {
+   "name": "Barkskin",
+   "id": "Metadata/Items/Gem/SkillGemBarkskin",
+   "kind": "active",
+   "color": "w",
+   "tier": 8,
+   "file": "druidbarkskin.webp"
+  },
+  {
+   "name": "Bastion of Light",
+   "id": "Metadata/Items/Gems/SkillGemBastionOfLight",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "timeofneedskill.webp"
+  },
+  {
+   "name": "Bitter Dead",
+   "id": "Metadata/Items/Gems/SkillGemBitterDead",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionbitterdead.webp"
+  },
+  {
+   "name": "Black Powder Blitz",
+   "id": "Metadata/Items/Gem/SkillGemBlackPowderBlitz",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "shankgonneskill.webp"
+  },
+  {
+   "name": "Bleeding Concoction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyBleedingConcoction",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerbrewconcoctionbleedskill.webp"
+  },
+  {
+   "name": "Blood Boil",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyBloodBoil",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "primalistbloodboilsskillicon.webp"
+  },
+  {
+   "name": "Bolstered Bulwark",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireShieldWall",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rolldodge.webp"
+  },
+  {
+   "name": "Bow Shot",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultBow",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "bowdefaultskill.webp"
+  },
+  {
+   "name": "Briarpatch",
+   "id": "Metadata/Items/Gems/SkillGemBriarpatch",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "druidbriarpatch.webp"
+  },
+  {
+   "name": "Bursting Fen Toad",
+   "id": "Metadata/Items/Gem/SkillGemExplodingPoisonToad",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "murkshafttoads.webp"
+  },
+  {
+   "name": "Cackling Companions",
+   "id": "Metadata/Items/Gems/SkillGemHyenaCackle",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "handoftheclanskill.webp"
+  },
+  {
+   "name": "Chaotic Surge",
+   "id": "Metadata/Items/Gem/SkillGemChaoticInfusion",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "spireofireskillicon.webp"
+  },
+  {
+   "name": "Charge Regulation",
+   "id": "Metadata/Items/Gem/SkillGemChargeInfusion",
+   "kind": "active",
+   "color": "w",
+   "tier": 14,
+   "file": "chargemasterydeath.webp"
+  },
+  {
+   "name": "Charged Staff",
+   "id": "Metadata/Items/Gems/SkillGemChargedStaff",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "monkchargedstaff.webp"
+  },
+  {
+   "name": "Cluster Grenade",
+   "id": "Metadata/Items/Gem/SkillGemClusterGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "mercclustergrenade.webp"
+  },
+  {
+   "name": "Conductive Runes",
+   "id": "Metadata/Items/Gems/SkillGemConductiveRunes",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrunewordhazard.webp"
+  },
+  {
+   "name": "Crackling Palm",
+   "id": "Metadata/Items/Gems/SkillGemCracklingPalm",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "thunderfistuniqueskill.webp"
+  },
+  {
+   "name": "Cross Slash",
+   "id": "Metadata/Items/Gem/SkillGemWolfCrossSlash",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "druidcrossslash.webp"
+  },
+  {
+   "name": "Crossbow Shot",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultCrossbow",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "powershot.webp"
+  },
+  {
+   "name": "Crushing Fear",
+   "id": "Metadata/Items/Gems/SkillGemCrushingFear",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "chokingmistsskillicon.webp"
+  },
+  {
+   "name": "Dagger Stab",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDagger",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "onehanddaggerdefaultskill.webp"
+  },
+  {
+   "name": "Dagger Stab",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDaggerDagger",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "twohanddaggerdefaultskill.webp"
+  },
+  {
+   "name": "Decompose",
+   "id": "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "decomposeskill.webp"
+  },
+  {
+   "name": "Defiance Banner",
+   "id": "Metadata/Items/Gem/SkillGemDefianceBanner",
+   "kind": "active",
+   "color": "w",
+   "tier": 8,
+   "file": "defiancebannerskill.webp"
+  },
+  {
+   "name": "Demon Form",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyDemonForm",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "witchtransformdemon.webp"
+  },
+  {
+   "name": "Detonate Living",
+   "id": "Metadata/Items/Gems/SkillGemDetonateLiving",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditiondetonateliving.webp"
+  },
+  {
+   "name": "Devour",
+   "id": "Metadata/Items/Gem/SkillGemWyvernDevour",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "druiddevourshock.webp"
+  },
+  {
+   "name": "Dread Banner",
+   "id": "Metadata/Items/Gem/SkillGemDreadBanner",
+   "kind": "active",
+   "color": "w",
+   "tier": 14,
+   "file": "dreadbannerskill.webp"
+  },
+  {
+   "name": "Elemental Expression",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyElementalExpression",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "monkinvokerwildstrike.webp"
+  },
+  {
+   "name": "Elemental Storm",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyElementalStorm",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresselementalstorm.webp"
+  },
+  {
+   "name": "Elemental Surge",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyInfuseWeapon",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "amazonelementalinfusionskillicon.webp"
+  },
+  {
+   "name": "Emergency Reload",
+   "id": "Metadata/Items/Gem/SkillGemEmergencyReload",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "mercemergencyreload.webp"
+  },
+  {
+   "name": "Encase in Jade",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyEncasedInJade",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "brutewarbringerencasedjade.webp"
+  },
+  {
+   "name": "Entangle",
+   "id": "Metadata/Items/Gem/SkillGemEntangle",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "druidentangle.webp"
+  },
+  {
+   "name": "Eternal March",
+   "id": "Metadata/Items/Gems/SkillGemEternalMarch",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionwardforgedminions.webp"
+  },
+  {
+   "name": "Explosive Concoction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyExplosiveConcoction",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerbrewconcoctionfireskill.webp"
+  },
+  {
+   "name": "Explosive Grenade",
+   "id": "Metadata/Items/Gem/SkillGemExplosiveGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "explosivegrenade.webp"
+  },
+  {
+   "name": "Explosive Shot",
+   "id": "Metadata/Items/Gem/SkillGemExplosiveShot",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "powershotincendiary.webp"
+  },
+  {
+   "name": "Explosive Transmutation",
+   "id": "Metadata/Items/Gems/SkillGemExplosiveTransmutation",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionexplosivetransmutation.webp"
+  },
+  {
+   "name": "Falling Thunder",
+   "id": "Metadata/Items/Gems/SkillGemFallingThunder",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "monklightningstrike.webp"
+  },
+  {
+   "name": "Fervent Cry",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireWarcry",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rolldodge.webp"
+  },
+  {
+   "name": "Flame Breath",
+   "id": "Metadata/Items/Gem/SkillGemWyvernFlameBreath",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "druidflamebreath.webp"
+  },
+  {
+   "name": "Flash Grenade",
+   "id": "Metadata/Items/Gem/SkillGemFlashGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "flashbanggrenade.webp"
+  },
+  {
+   "name": "Flicker Strike",
+   "id": "Metadata/Items/Gems/SkillGemFlickerStrike",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "monkflickerstriketeleport.webp"
+  },
+  {
+   "name": "Fragmentation Rounds",
+   "id": "Metadata/Items/Gem/SkillGemFragmentationRounds",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "burstshotphysical.webp"
+  },
+  {
+   "name": "Fragments Of The Past",
+   "id": "Metadata/Items/Gems/SkillGemFragmentsOfThePast",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionfragmentsofthepast.webp"
+  },
+  {
+   "name": "Freezing Mark",
+   "id": "Metadata/Items/Gem/SkillGemFreezingMark",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "freezingmarkskill.webp"
+  },
+  {
+   "name": "Frostflame Nova",
+   "id": "Metadata/Items/Gems/SkillGemFrostflameNova",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionfrostfirenova.webp"
+  },
+  {
+   "name": "Frozen Locus",
+   "id": "Metadata/Items/Gem/SkillGemFrozenLocus",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "monkiceambush.webp"
+  },
+  {
+   "name": "Fulminating Concoction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyFulminatingConcoction",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerbrewconcoctionlightningskill.webp"
+  },
+  {
+   "name": "Furious Slam",
+   "id": "Metadata/Items/Gems/SkillGemFuriousSlam",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "druidbearslam.webp"
+  },
+  {
+   "name": "Fury of the Mountain",
+   "id": "Metadata/Items/Gem/SkillGemBearFuryOfTheMountain",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "druidfuryofthemountain.webp"
+  },
+  {
+   "name": "Future-Past",
+   "id": "Metadata/Items/Gems/SkillGemFuturePast",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "hinekorassightunique.webp"
+  },
+  {
+   "name": "Galvanic Rounds",
+   "id": "Metadata/Items/Gem/SkillGemShockburstRounds",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "rapidshotstormblast.webp"
+  },
+  {
+   "name": "Gas Grenade",
+   "id": "Metadata/Items/Gem/SkillGemGasGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "toxicgrenade.webp"
+  },
+  {
+   "name": "Gathering Storm",
+   "id": "Metadata/Items/Gem/SkillGemGatheringStorm",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "monkgatheringstorm.webp"
+  },
+  {
+   "name": "Gelid Palm",
+   "id": "Metadata/Items/Gems/SkillGemGelidPalm",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "frostfury.webp"
+  },
+  {
+   "name": "Gemini Surge",
+   "id": "Metadata/Items/Gem/SkillGemGeminiSurge",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "amazonelementalinfusionskillicon.webp"
+  },
+  {
+   "name": "Ghost Dance",
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "monkghostdance.webp"
+  },
+  {
+   "name": "Glacial Bolt",
+   "id": "Metadata/Items/Gem/SkillGemGlacialBolt",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "powershotpermafrost.webp"
+  },
+  {
+   "name": "Glacial Cascade",
+   "id": "Metadata/Items/Gems/SkillGemGlacialCascade",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "monkglacialcascade.webp"
+  },
+  {
+   "name": "Grenade",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultGrenadeLauncher",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "theredemption.webp"
+  },
+  {
+   "name": "Grim Pillars",
+   "id": "Metadata/Items/Gems/SkillGemGrimPillars",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditiongrimpillars.webp"
+  },
+  {
+   "name": "Hailstorm Rounds",
+   "id": "Metadata/Items/Gem/SkillGemHailstormRounds",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "siegecascadepermafrost.webp"
+  },
+  {
+   "name": "Harbinger of Madness",
+   "id": "Metadata/Items/Gems/SkillGemHarbingerOfMadness",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "murkmaw.webp"
+  },
+  {
+   "name": "Herald of Blood",
+   "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "heraldofbloodskill.webp"
+  },
+  {
+   "name": "Herald of Ice",
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "heraldoficeskill.webp"
+  },
+  {
+   "name": "Herald of the Royal Queen",
+   "id": "Metadata/Items/Gems/SkillGemUniqueAtziriHerald",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "atziriheraldofblood.webp"
+  },
+  {
+   "name": "High Velocity Rounds",
+   "id": "Metadata/Items/Gem/SkillGemHighVelocityRounds",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "powershotphysical.webp"
+  },
+  {
+   "name": "Hollow Focus",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyHollowFocus",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "martialartistspectralbellskill.webp"
+  },
+  {
+   "name": "Hollow Resonance",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyHollowResonance",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "martialartistcarryspectralbellskill.webp"
+  },
+  {
+   "name": "Hollow Shell",
+   "id": "Metadata/Items/Gems/SkillGemHollowShell",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionhollowshell.webp"
+  },
+  {
+   "name": "Holyflame Link",
+   "id": "Metadata/Items/Gem/SkillGemHolyflameLink",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "flamelink.webp"
+  },
+  {
+   "name": "Ice Shards",
+   "id": "Metadata/Items/Gem/SkillGemIceShards",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "rapidshotpermafrost.webp"
+  },
+  {
+   "name": "Ice Strike",
+   "id": "Metadata/Items/Gems/SkillGemIceStrike",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "monkcomboattack.webp"
+  },
+  {
+   "name": "Incendiary Shot",
+   "id": "Metadata/Items/Gem/SkillGemIncendiaryShot",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "burstshotincendiary.webp"
+  },
+  {
+   "name": "Inevitable Agony",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyInevitableAgony",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "temporalistsynchronisationofpainskill.webp"
+  },
+  {
+   "name": "Into the Breach",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyIntoTheBreach",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "monkbreachwalk.webp"
+  },
+  {
+   "name": "Kelari's Malediction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyCorpseBeetles",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresssanddjinncorpsebeetles.webp"
+  },
+  {
+   "name": "Kelari, the Tainted Sands",
+   "id": "Metadata/Items/Gem/SkillGemAscendancySummonSandDjinn",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresssummonsanddjinn.webp"
+  },
+  {
+   "name": "Killing Palm",
+   "id": "Metadata/Items/Gems/SkillGemKillingPalm",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "monkkillingpalm.webp"
+  },
+  {
+   "name": "Leylines",
+   "id": "Metadata/Items/Gems/SkillGemLeylines",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionleylines.webp"
+  },
+  {
+   "name": "Life Remnants",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyLifeRemnants",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "bloodchannel.webp"
+  },
+  {
+   "name": "Lightless Stalker",
+   "id": "Metadata/Items/Gem/SkillGemLightlessStalker",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "watcherinthedark1.webp"
+  },
+  {
+   "name": "Lingering Illusion",
+   "id": "Metadata/Items/Gems/SkillGemLingeringIllusion",
+   "kind": "active",
+   "color": "w",
+   "tier": 8,
+   "file": "monklingeringillusion.webp"
+  },
+  {
+   "name": "Lunar Assault",
+   "id": "Metadata/Items/Gem/SkillGemLunarAssault",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "druidlunarassault.webp"
+  },
+  {
+   "name": "Lunar Blessing",
+   "id": "Metadata/Items/Gem/SkillGemWolfLunarBlessing",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "druidlunarblessing.webp"
+  },
+  {
+   "name": "Mace Strike",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefault1HMace",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "onehandmacedefaultskill.webp"
+  },
+  {
+   "name": "Mace Strike",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultMaceMace",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "dualwieldmacedefaultskill.webp"
+  },
+  {
+   "name": "Mace Strike",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HMace",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "twohandmacedefaultskill.webp"
+  },
+  {
+   "name": "Manifest Weapon",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyManifestWeapon",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "smithofkitavacreateweaponskillicon.webp"
+  },
+  {
+   "name": "Mantra of Destruction",
+   "id": "Metadata/Items/Gem/SkillGemMantraOfDestruction",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "monkmantraofdestruction.webp"
+  },
+  {
+   "name": "Maul",
+   "id": "Metadata/Items/Gems/SkillGemBearMaul",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidbearmaul.webp"
+  },
+  {
+   "name": "Meditate",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyMeditate",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "monkinvokermeditate.webp"
+  },
+  {
+   "name": "Midnight Zenith",
+   "id": "Metadata/Items/Gems/SkillGemMidnightStar",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "nattblomskillicon.webp"
+  },
+  {
+   "name": "Mist Raven",
+   "id": "Metadata/Items/Gems/SkillGemMistRaven",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "mistravensummon.webp"
+  },
+  {
+   "name": "Molten Crash",
+   "id": "Metadata/Items/Gems/SkillGemMoltenCrash",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "vesselofwrath.webp"
+  },
+  {
+   "name": "Molten Shower",
+   "id": "Metadata/Items/Gems/SkillGemMoltenShower",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "volcaniceruptionskillicon.webp"
+  },
+  {
+   "name": "Moment of Vulnerability",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyMomentOfVulnerability",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidoracleripfromtimeskill.webp"
+  },
+  {
+   "name": "Navira, the Last Mirage",
+   "id": "Metadata/Items/Gem/SkillGemAscendancySummonWaterDjinn",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresssummonwaterdjinn.webp"
+  },
+  {
+   "name": "Oil Barrage",
+   "id": "Metadata/Items/Gem/SkillGemOilBarrage",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "druidelectricspittle.webp"
+  },
+  {
+   "name": "Oil Grenade",
+   "id": "Metadata/Items/Gem/SkillGemOilGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "oilgrenade.webp"
+  },
+  {
+   "name": "Parry",
+   "id": "Metadata/Items/Gem/SkillGemParry",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "huntressbucklerparry.webp"
+  },
+  {
+   "name": "Permafrost Bolts",
+   "id": "Metadata/Items/Gem/SkillGemPermafrostBolts",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "burstshotpermafrost.webp"
+  },
+  {
+   "name": "Phantasmal Arrow",
+   "id": "Metadata/Items/Gem/SkillGemPhantasmalArrow",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "ghostfusearrow.webp"
+  },
+  {
+   "name": "Pinnacle of Power",
+   "id": "Metadata/Items/Gem/SkillGemPinnacleOfPower",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "elementalpowerskillwand.webp"
+  },
+  {
+   "name": "Plasma Blast",
+   "id": "Metadata/Items/Gem/SkillGemPlasmaBlast",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "powershotstormblast.webp"
+  },
+  {
+   "name": "Powered by Verisium",
+   "id": "Metadata/Items/Gems/SkillGemPoweredByVerisium",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionverisiuminfusion.webp"
+  },
+  {
+   "name": "Primal Bounty",
+   "id": "Metadata/Items/Gem/SkillGemPrimalBounty",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "wildspeakerowlfeathersskill.webp"
+  },
+  {
+   "name": "Quarterstaff Strike",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultQuarterstaff",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "quarterstaffdefaultskill.webp"
+  },
+  {
+   "name": "Rain of Blades",
+   "id": "Metadata/Items/Gems/SkillGemRainOfBlades",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrainofblades.webp"
+  },
+  {
+   "name": "Raise Shield",
+   "id": "Metadata/Items/Gem/SkillGemShieldBlock",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "bruteshieldblock.webp"
+  },
+  {
+   "name": "Rampage",
+   "id": "Metadata/Items/Gems/SkillGemBearRampage",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "druidbearrampage.webp"
+  },
+  {
+   "name": "Rapid Reposition",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyCommandSquireLeapSlam",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rolldodge.webp"
+  },
+  {
+   "name": "Rapid Shot",
+   "id": "Metadata/Items/Gem/SkillGemRapidShot",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "rapidshotincendiary.webp"
+  },
+  {
+   "name": "Refutation",
+   "id": "Metadata/Items/Gems/SkillGemRefutation",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrunicfortress.webp"
+  },
+  {
+   "name": "Remnants of Kalguur",
+   "id": "Metadata/Items/Gems/SkillGemRemnantsOfKalguur",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionremnantsofkalguur.webp"
+  },
+  {
+   "name": "Rend",
+   "id": "Metadata/Items/Gems/SkillGemRend",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidwyvernswipe.webp"
+  },
+  {
+   "name": "Repulsion",
+   "id": "Metadata/Items/Gems/SkillGemRepulsion",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionmarkofrepulsion.webp"
+  },
+  {
+   "name": "Requiem",
+   "id": "Metadata/Items/Gem/SkillGemCrossbowRequiem",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "requiemchargeskillcrossbow.webp"
+  },
+  {
+   "name": "Righteous Descent",
+   "id": "Metadata/Items/Gems/SkillGemRighteousDescent",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "challengersascentskill.webp"
+  },
+  {
+   "name": "Rite of Restoration",
+   "id": "Metadata/Items/Gems/SkillGemSigilOfLife",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "huskofdreamsskill.webp"
+  },
+  {
+   "name": "Ritual Sacrifice",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyRitualSacrifice",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "primaliststabcorpseskillicon.webp"
+  },
+  {
+   "name": "Rolling Magma",
+   "id": "Metadata/Items/Gems/SkillGemRollingMagma",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "druidrollingmagma.webp"
+  },
+  {
+   "name": "Runic Reprieve",
+   "id": "Metadata/Items/Gems/SkillGemRunicReprieve",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionkalguuranward.webp"
+  },
+  {
+   "name": "Runic Tempering",
+   "id": "Metadata/Items/Gems/SkillGemRunicTempering",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "serlesmasterwork.webp"
+  },
+  {
+   "name": "Ruzhan, the Blazing Sword",
+   "id": "Metadata/Items/Gem/SkillGemAscendancySummonFireDjinn",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresssummonfiredjinn.webp"
+  },
+  {
+   "name": "Sanguine Revelry",
+   "id": "Metadata/Items/Gem/SkillGemSanguineRevelry",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "crimsonchrysalis.webp"
+  },
+  {
+   "name": "Savage Fury",
+   "id": "Metadata/Items/Gems/SkillGemSavageFury",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "druidwildbeast.webp"
+  },
+  {
+   "name": "Shard Scavenger",
+   "id": "Metadata/Items/Gem/SkillGemShardScavenger",
+   "kind": "active",
+   "color": "w",
+   "tier": 8,
+   "file": "mercsharddespoiler.webp"
+  },
+  {
+   "name": "Shattering Concoction",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyShatteringConcoction",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerbrewconcoctioncoldskill.webp"
+  },
+  {
+   "name": "Shattering Palm",
+   "id": "Metadata/Items/Gems/SkillGemShatteringPalm",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "monkshatteringpalm.webp"
+  },
+  {
+   "name": "Shattering Spite",
+   "id": "Metadata/Items/Gems/SkillGemShatteringSpite",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "atziriscontempt.webp"
+  },
+  {
+   "name": "Shockburst Shards",
+   "id": "Metadata/Items/Gem/SkillGemGalvanicShards",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "burstshotstormblast.webp"
+  },
+  {
+   "name": "Shred",
+   "id": "Metadata/Items/Gem/SkillGemWolfShred",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "druidfrozenclaws.webp"
+  },
+  {
+   "name": "Siege Ballista",
+   "id": "Metadata/Items/Gems/SkillGemArtilleryBallista",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "mercartilleryballista.webp"
+  },
+  {
+   "name": "Siege Cascade",
+   "id": "Metadata/Items/Gem/SkillGemSiegeCascade",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "siegecascadephysical.webp"
+  },
+  {
+   "name": "Siphoning Strike",
+   "id": "Metadata/Items/Gem/SkillGemSiphoningStrike",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "monksiphoningstrike.webp"
+  },
+  {
+   "name": "Skyfall",
+   "id": "Metadata/Items/Gems/SkillGemSkyfall",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionverisiumcomet.webp"
+  },
+  {
+   "name": "Smash to Smithereens",
+   "id": "Metadata/Items/Gems/SkillGemSmashToSmithereens",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "icongroundslam.webp"
+  },
+  {
+   "name": "Soaring Midnight",
+   "id": "Metadata/Items/Gems/SkillGemGlacialClash",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "shieldnightfall1.webp"
+  },
+  {
+   "name": "Sorcery Ward",
+   "id": "Metadata/Items/Gem/SkillGemAscendancySorceryWard",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "witchunterspellaegis.webp"
+  },
+  {
+   "name": "Spear Stab",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSpear",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "twohandspeardefaultskill.webp"
+  },
+  {
+   "name": "Spear Stab",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSpearOffHand",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "speardefaultskill.webp"
+  },
+  {
+   "name": "Spear Throw",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSpearThrow",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "huntressicespear.webp"
+  },
+  {
+   "name": "Staggering Palm",
+   "id": "Metadata/Items/Gems/SkillGemStaggeringPalm",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "monkwindpalm.webp"
+  },
+  {
+   "name": "Starborn Onslaught",
+   "id": "Metadata/Items/Gems/SkillGemStarbornOnslaught",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "himindrygrskillicon.webp"
+  },
+  {
+   "name": "Storm Wave",
+   "id": "Metadata/Items/Gem/SkillGemStormWave",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "monkstormwave.webp"
+  },
+  {
+   "name": "Stormblast Bolts",
+   "id": "Metadata/Items/Gem/SkillGemStormblastBolts",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "siegecascadestormblast.webp"
+  },
+  {
+   "name": "Sulphite Grenade",
+   "id": "Metadata/Items/Gem/SkillGemSulphiteGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "shockgrenade.webp"
+  },
+  {
+   "name": "Summon Infernal Hound",
+   "id": "Metadata/Items/Gem/SkillGemAscendancySummonInfernalHound",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "witchsummoninfernalfamiliar.webp"
+  },
+  {
+   "name": "Supporting Fire",
+   "id": "Metadata/Items/Gems/SkillGemAscendancySupportingFire",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "tacticiandeathfromaboveskillicon.webp"
+  },
+  {
+   "name": "Sword Slash",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefault1HSword",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "onehandsworddefaultskill.webp"
+  },
+  {
+   "name": "Sword Slash",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSwordShield",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "onehandsworddefaultskill.webp"
+  },
+  {
+   "name": "Sword Slash",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSwordSword",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "dualwieldsworddefaultskill.webp"
+  },
+  {
+   "name": "Sword Slash",
+   "id": "Metadata/Items/Gem/SkillGemPlayerDefault2HSword",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "twohandsworddefaultskill.webp"
+  },
+  {
+   "name": "Temper Weapon",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyTemperWeapon",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "smithofkitavaimbueweaponskillicon.webp"
+  },
+  {
+   "name": "Tempest Bell",
+   "id": "Metadata/Items/Gem/SkillGemTempestBell",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "monktempestbell.webp"
+  },
+  {
+   "name": "Tempest Flurry",
+   "id": "Metadata/Items/Gems/SkillGemTempestFlurry",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "monktempestflurry.webp"
+  },
+  {
+   "name": "Temporal Rift",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyTemporalRift",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresstemporalisttemporalrift.webp"
+  },
+  {
+   "name": "The Stars Answer",
+   "id": "Metadata/Items/Gems/SkillGemTheStarsAnswer",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "runeseeker.webp"
+  },
+  {
+   "name": "Thrashing Vines",
+   "id": "Metadata/Items/Gem/SkillGemThrashingVines",
+   "kind": "active",
+   "color": "w",
+   "tier": 9,
+   "file": "druidawakenedforest.webp"
+  },
+  {
+   "name": "Thunderstorm",
+   "id": "Metadata/Items/Gems/SkillGemThunderstorm",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "lightningstormskill.webp"
+  },
+  {
+   "name": "Time Freeze",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyTimeFreeze",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresstemporalisttimestop.webp"
+  },
+  {
+   "name": "Time Snap",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyTimeSnap",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "sorceresstemporalistreloadcooldown.webp"
+  },
+  {
+   "name": "Tornado",
+   "id": "Metadata/Items/Gems/SkillGemTornado",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "druidtornado.webp"
+  },
+  {
+   "name": "Toxic Pustules",
+   "id": "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "rangertoxicdomain.webp"
+  },
+  {
+   "name": "Trinity",
+   "id": "Metadata/Items/Gem/SkillGemTrinity",
+   "kind": "active",
+   "color": "w",
+   "tier": 14,
+   "file": "huntresstrinityskillicon.webp"
+  },
+  {
+   "name": "Triskelion Cascade",
+   "id": "Metadata/Items/Gems/SkillGemTriskelionCascade",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditiontriskelioncascade.webp"
+  },
+  {
+   "name": "Unbound Avatar",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyUnboundAvatar",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "monkinvokerunboundavatar.webp"
+  },
+  {
+   "name": "Valako's Charge",
+   "id": "Metadata/Items/Gems/SkillGemValakosCharge",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "valakoslucklightningcoilskill.webp"
+  },
+  {
+   "name": "Vaulting Impact",
+   "id": "Metadata/Items/Gem/SkillGemVaultingImpact",
+   "kind": "active",
+   "color": "w",
+   "tier": 5,
+   "file": "monkvaultingimpact.webp"
+  },
+  {
+   "name": "Verisium Manifestations",
+   "id": "Metadata/Items/Gems/SkillGemVerisiumManifestation",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrunewordmanifest.webp"
+  },
+  {
+   "name": "Virtuous Barrier",
+   "id": "Metadata/Items/Gems/SkillGemAscendancyVirtuousBarrier",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "gembarrier.webp"
+  },
+  {
+   "name": "Vivid Stampede",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyVividStampede",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "wildspeakervividstagsskill.webp"
+  },
+  {
+   "name": "Void Illusion",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyVoidIllusion",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "monkvoidillusion.webp"
+  },
+  {
+   "name": "Volcano",
+   "id": "Metadata/Items/Gems/SkillGemVolcano",
+   "kind": "active",
+   "color": "w",
+   "tier": 1,
+   "file": "druidvolcano.webp"
+  },
+  {
+   "name": "Voltaic Barrier",
+   "id": "Metadata/Items/Gems/SkillGemVoltaicBarrier",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditioncracklingbarrier.webp"
+  },
+  {
+   "name": "Voltaic Grenade",
+   "id": "Metadata/Items/Gems/SkillGemVoltaicGrenade",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "shockgrenade.webp"
+  },
+  {
+   "name": "Walking Calamity",
+   "id": "Metadata/Items/Gems/SkillGemWalkingCalamity",
+   "kind": "active",
+   "color": "w",
+   "tier": 13,
+   "file": "druidwalkingcalamity.webp"
+  },
+  {
+   "name": "War Banner",
+   "id": "Metadata/Items/Gem/SkillGemWarBanner",
+   "kind": "active",
+   "color": "w",
+   "tier": 4,
+   "file": "warbannerskill.webp"
+  },
+  {
+   "name": "Wardbound Minions",
+   "id": "Metadata/Items/Gems/SkillGemWardboundMinions",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionwardboundminions.webp"
+  },
+  {
+   "name": "Wave of Frost",
+   "id": "Metadata/Items/Gems/SkillGemWaveOfFrost",
+   "kind": "active",
+   "color": "w",
+   "tier": 7,
+   "file": "monkfreezingbackflip.webp"
+  },
+  {
+   "name": "Whirling Assault",
+   "id": "Metadata/Items/Gems/SkillGemWhirlingAssault",
+   "kind": "active",
+   "color": "w",
+   "tier": 11,
+   "file": "monkwhirlingassault.webp"
+  },
+  {
+   "name": "Wild Protector",
+   "id": "Metadata/Items/Gem/SkillGemWildProtector",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "wildspeakerbearskill.webp"
+  },
+  {
+   "name": "Wildwood's Gifts",
+   "id": "Metadata/Items/Gems/SkillGemAncientGifts",
+   "kind": "active",
+   "color": "w",
+   "tier": 0,
+   "file": "thehollowmaskskill.webp"
+  },
+  {
+   "name": "Wind Blast",
+   "id": "Metadata/Items/Gems/SkillGemWindBlast",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "monkgalestrikeswing.webp"
+  },
+  {
+   "name": "Wing Blast",
+   "id": "Metadata/Items/Gem/SkillGemWingBlast",
+   "kind": "active",
+   "color": "w",
+   "tier": 3,
+   "file": "druidwingblast.webp"
+  },
+  {
+   "name": "Wolf Pack",
+   "id": "Metadata/Items/Gems/SkillGemWolfPack",
+   "kind": "active",
+   "color": "w",
+   "tier": 8,
+   "file": "druidsummonwolf.webp"
+  },
+  {
+   "name": "Blasphemy",
+   "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+   "kind": "spirit",
+   "color": "b",
+   "tier": 8,
+   "file": "witchblasphemy.webp"
+  },
+  {
+   "name": "Cast on Critical",
+   "id": "Metadata/Items/Gems/SkillGemCastOnCritical",
+   "kind": "spirit",
+   "color": "b",
+   "tier": 14,
+   "file": "castoncritskill.webp"
+  },
+  {
+   "name": "Cast on Elemental Ailment",
+   "id": "Metadata/Items/Gems/SkillGemCastOnElementalAilment",
+   "kind": "spirit",
+   "color": "b",
+   "tier": 14,
+   "file": "castonfreezeshockignite.webp"
+  },
+  {
+   "name": "Cast on Minion Death",
+   "id": "Metadata/Items/Gems/SkillGemCastOnMinionDeath",
+   "kind": "spirit",
+   "color": "b",
+   "tier": 8,
+   "file": "castonminiondeath.webp"
+  },
+  {
+   "name": "Spellslinger",
+   "id": "Metadata/Items/Gem/SkillGemSpellslinger",
+   "kind": "spirit",
+   "color": "b",
+   "tier": 0,
+   "file": "spellslingerweaponskill.webp"
+  },
+  {
+   "name": "Projected Mirage",
+   "id": "Metadata/Items/Gem/SkillGemMirageArcher",
+   "kind": "spirit",
+   "color": "g",
+   "tier": 8,
+   "file": "lingeringmirageskill.webp"
+  },
+  {
+   "name": "Ancestral Warrior Totem",
+   "id": "Metadata/Items/Gems/SkillGemAncestralWarriorTotem",
+   "kind": "spirit",
+   "color": "r",
+   "tier": 13,
+   "file": "bruteancestralwarriortotem.webp"
+  },
+  {
+   "name": "Cast on Melee Stun",
+   "id": "Metadata/Items/Gems/SkillGemCastOnMeleeStun",
+   "kind": "spirit",
+   "color": "r",
+   "tier": 0,
+   "file": "castonmeleestunskill.webp"
+  },
+  {
+   "name": "Animus Splinters",
+   "id": "Metadata/Items/Gems/SkillGemAnimusSplinters",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionfalselife.webp"
+  },
+  {
+   "name": "Barrier Invocation",
+   "id": "Metadata/Items/Gems/SkillGemBarrierInvocation",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 8,
+   "file": "sorceressbarrierinvocation.webp"
+  },
+  {
+   "name": "Called Shots",
+   "id": "Metadata/Items/Gem/SkillGemAscendanyMetaDeadeyeMarks",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "deadeyemarkmetagemskill.webp"
+  },
+  {
+   "name": "Cast on Block",
+   "id": "Metadata/Items/Gems/SkillGemCastOnBlock",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "castonmeleeblockskill.webp"
+  },
+  {
+   "name": "Cast on Charm Use",
+   "id": "Metadata/Items/Gems/SkillGemCastOnCharmUse",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "castoncharm.webp"
+  },
+  {
+   "name": "Cast on Dodge",
+   "id": "Metadata/Items/Gems/SkillGemCastOnDodge",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 14,
+   "file": "castondodgerollskill.webp"
+  },
+  {
+   "name": "Cast on Melee Kill",
+   "id": "Metadata/Items/Gems/SkillGemCastOnMeleeKill",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "castonmeleekillskill.webp"
+  },
+  {
+   "name": "Curse on Block",
+   "id": "Metadata/Items/Gems/SkillGemCastCurseOnBlock",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "castonmeleeblockskill.webp"
+  },
+  {
+   "name": "Demon Magus",
+   "id": "Metadata/Items/Gems/SkillGemDemonMagus",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "spellcastingminionsupport.webp"
+  },
+  {
+   "name": "Elemental Invocation",
+   "id": "Metadata/Items/Gem/SkillGemElementalInvocation",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 8,
+   "file": "elementalinvocationskill.webp"
+  },
+  {
+   "name": "Feral Invocation",
+   "id": "Metadata/Items/Gem/SkillGemFeralInvocation",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 14,
+   "file": "druidferalinvocation.webp"
+  },
+  {
+   "name": "Ferocious Roar",
+   "id": "Metadata/Items/Gems/SkillGemFerociousRoar",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 7,
+   "file": "druidbearwarcry.webp"
+  },
+  {
+   "name": "Fire Spell on Hit",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyFireSpellOnHit",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "smithofkitavatriggerfireballsskillicon.webp"
+  },
+  {
+   "name": "Hand of Chayula",
+   "id": "Metadata/Items/Gem/SkillGemHandOfChayula",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 9,
+   "file": "monkhandofchayula.webp"
+  },
+  {
+   "name": "Hollow Form",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyHollowForm",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "martialartistmantraofillusionsskill.webp"
+  },
+  {
+   "name": "Mirage Deadeye",
+   "id": "Metadata/Items/Gem/SkillGemAscendancyMirageDeadeye",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "rangerdeadeyemirageskill.webp"
+  },
+  {
+   "name": "Mortar Cannon",
+   "id": "Metadata/Items/Gem/SkillGemMortarCannon",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 11,
+   "file": "grenadeballistaskillicon.webp"
+  },
+  {
+   "name": "Pounce",
+   "id": "Metadata/Items/Gems/SkillGemWolfPounce",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 3,
+   "file": "druidwolfleapattack.webp"
+  },
+  {
+   "name": "Reaper's Invocation",
+   "id": "Metadata/Items/Gem/SkillGemReapersInvocation",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 14,
+   "file": "meleeinvocationskill.webp"
+  },
+  {
+   "name": "Spell Totem",
+   "id": "Metadata/Items/Gems/SkillGemSpellTotem",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 7,
+   "file": "druidspelltotem.webp"
+  },
+  {
+   "name": "Spirit Vessel",
+   "id": "Metadata/Items/Gems/SkillGemSpiritVessel",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "theancientorder.webp"
+  },
+  {
+   "name": "Thundergod's Wrath",
+   "id": "Metadata/Items/Gems/SkillGemLightningSpellOnHit",
+   "kind": "spirit",
+   "color": "w",
+   "tier": 0,
+   "file": "castlightningspellonhitskill.webp"
+  },
+  {
+   "name": "Abiding Hex",
+   "id": "Metadata/Items/Gem/SupportGemAbidingHex",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "powerchargetogivecursedurationsupport.webp"
+  },
+  {
+   "name": "Accelerated Growth",
+   "id": "Metadata/Items/Gems/SupportGemExplosiveGrowth",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "explosivegrowth.webp"
+  },
+  {
+   "name": "Acrimony",
+   "id": "Metadata/Items/Gem/SupportGemAcrimony",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "acrimonysupport.webp"
+  },
+  {
+   "name": "Advancing Storm",
+   "id": "Metadata/Items/Gem/SupportGemAdvancingStorm",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "movingstorms.webp"
+  },
+  {
+   "name": "Ahn's Citadel",
+   "id": "Metadata/Items/Gems/SupportGemAhnsCitadel",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "wallfortresssupport.webp"
+  },
+  {
+   "name": "Ambrosia I",
+   "id": "Metadata/Items/Gem/SupportGemAmbrosia",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "ambrosiasupport.webp"
+  },
+  {
+   "name": "Ambrosia II",
+   "id": "Metadata/Items/Gem/SupportGemAmbrosiaTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "ambrosiasupport.webp"
+  },
+  {
+   "name": "Ancestral Crescendo",
+   "id": "Metadata/Items/Gems/SupportGemCrescendoThree",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "extendedcombo.webp"
+  },
+  {
+   "name": "Arbiter's Ignition",
+   "id": "Metadata/Items/Gem/SupportGemArbitersIgnition",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Arcane Surge",
+   "id": "Metadata/Items/Gems/SupportGemArcaneSurge",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "arcanesurgesupport.webp"
+  },
+  {
+   "name": "Astral Projection",
+   "id": "Metadata/Items/Gem/SupportGemAstralProjection",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "astralprojectionsupport.webp"
+  },
+  {
+   "name": "Atziri's Allure",
+   "id": "Metadata/Items/Gem/SupportGemAtzirisAllure",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Atziri's Communion",
+   "id": "Metadata/Items/Gem/SupportGemAtzirisCommunion",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Avowed Inexorable Critical",
+   "id": "Metadata/Items/Gems/SupportGemInevitableCriticalTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "inevitablecriticalssupport.webp"
+  },
+  {
+   "name": "Bhatair's Vengeance",
+   "id": "Metadata/Items/Gems/SupportGemBhatairsVengeance",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "icebitesupport.webp"
+  },
+  {
+   "name": "Bidding I",
+   "id": "Metadata/Items/Gem/SupportGemBidding",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "biddingsupport.webp"
+  },
+  {
+   "name": "Bidding II",
+   "id": "Metadata/Items/Gem/SupportGemBiddingTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "biddingsupport.webp"
+  },
+  {
+   "name": "Biting Frost I",
+   "id": "Metadata/Items/Gems/SupportGemBitingFrost",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "bitingfrostsupport.webp"
+  },
+  {
+   "name": "Biting Frost II",
+   "id": "Metadata/Items/Gems/SupportGemBitingFrostTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "bitingfrostsupport.webp"
+  },
+  {
+   "name": "Blazing Critical",
+   "id": "Metadata/Items/Gems/SupportGemBlazingCritical",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "blazingcritssupport.webp"
+  },
+  {
+   "name": "Bone Shrapnel",
+   "id": "Metadata/Items/Gem/SupportGemBoneShrapnel",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "boneshrapnelsupport.webp"
+  },
+  {
+   "name": "Boundless Energy I",
+   "id": "Metadata/Items/Gem/SupportGemImpetus",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "impetussupport.webp"
+  },
+  {
+   "name": "Boundless Energy II",
+   "id": "Metadata/Items/Gem/SupportGemImpetusTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "impetussupport.webp"
+  },
+  {
+   "name": "Brittle Armour",
+   "id": "Metadata/Items/Gems/SupportGemBrittleArmour",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "brittlearmour.webp"
+  },
+  {
+   "name": "Burgeon I",
+   "id": "Metadata/Items/Gem/SupportGemBurgeon",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "channellingdamagesupport.webp"
+  },
+  {
+   "name": "Burgeon II",
+   "id": "Metadata/Items/Gem/SupportGemBurgeonTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "channellingdamagesupport.webp"
+  },
+  {
+   "name": "Burning Inscription",
+   "id": "Metadata/Items/Gems/SupportGemBurningInscription",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "burningrunessupport.webp"
+  },
+  {
+   "name": "Catalysing Elements",
+   "id": "Metadata/Items/Gems/SupportGemCatalysingElements",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "catalysingelementssupport.webp"
+  },
+  {
+   "name": "Catharsis",
+   "id": "Metadata/Items/Gem/SupportGemCatharsis",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "cleansesupport.webp"
+  },
+  {
+   "name": "Chaos Attunement",
+   "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "addedchaosdamagesupport.webp"
+  },
+  {
+   "name": "Chaos Mastery",
+   "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "chaosmasterysupport.webp"
+  },
+  {
+   "name": "Chaotic Freeze",
+   "id": "Metadata/Items/Gem/SupportGemChaoticFreeze",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "chaoticfreezesupport.webp"
+  },
+  {
+   "name": "Charged Sparks",
+   "id": "Metadata/Items/Gems/SupportGemEmpoweredSparks",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "empoweredsparks.webp"
+  },
+  {
+   "name": "Clarity I",
+   "id": "Metadata/Items/Gems/SupportGemClarity",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "claritysupport.webp"
+  },
+  {
+   "name": "Clarity II",
+   "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "claritysupport.webp"
+  },
+  {
+   "name": "Cold Attunement",
+   "id": "Metadata/Items/Gems/SupportGemColdInfusion",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "addedcolddamagesupport.webp"
+  },
+  {
+   "name": "Cold Exposure",
+   "id": "Metadata/Items/Gems/SupportGemColdExposure",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "coldexposuresupport.webp"
+  },
+  {
+   "name": "Cold Mastery",
+   "id": "Metadata/Items/Gems/SupportGemColdMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "coldmasterysupport.webp"
+  },
+  {
+   "name": "Commandment",
+   "id": "Metadata/Items/Gem/SupportGemCommandment",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "purecommandsupport.webp"
+  },
+  {
+   "name": "Concentrated Area",
+   "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "concentratedeffectsupport.webp"
+  },
+  {
+   "name": "Concussive Spells",
+   "id": "Metadata/Items/Gems/SupportGemConcussiveSpells",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "dazeoncrit.webp"
+  },
+  {
+   "name": "Considered Casting",
+   "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "consideredcastingsupport.webp"
+  },
+  {
+   "name": "Controlled Destruction",
+   "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "controlleddestructionsupport.webp"
+  },
+  {
+   "name": "Corpse Conservation",
+   "id": "Metadata/Items/Gem/SupportGemCorpseConservation",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "corpseconservationsupport.webp"
+  },
+  {
+   "name": "Coursing Current",
+   "id": "Metadata/Items/Gems/SupportGemDeadlyCurrent",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "deadlycurrent.webp"
+  },
+  {
+   "name": "Crackling Barrier",
+   "id": "Metadata/Items/Gem/SupportGemCracklingBarrier",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "lightningthornssupport.webp"
+  },
+  {
+   "name": "Crazed Minions",
+   "id": "Metadata/Items/Gem/SupportGemCrazedMinions",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "crazedminionssupport.webp"
+  },
+  {
+   "name": "Creeping Chill",
+   "id": "Metadata/Items/Gems/SupportGemCreepingChill",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "creepingchillsupport.webp"
+  },
+  {
+   "name": "Crescendo I",
+   "id": "Metadata/Items/Gems/SupportGemCrescendo",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "extendedcombo.webp"
+  },
+  {
+   "name": "Crescendo II",
+   "id": "Metadata/Items/Gems/SupportGemCrescendoTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "extendedcombo.webp"
+  },
+  {
+   "name": "Crystalline Shards",
+   "id": "Metadata/Items/Gem/SupportGemCrystallineShards",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "crystallineshardssupport.webp"
+  },
+  {
+   "name": "Cursed Ground",
+   "id": "Metadata/Items/Gem/SupportGemCursedGround",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "cursedgroundsupport.webp"
+  },
+  {
+   "name": "Danse Macabre",
+   "id": "Metadata/Items/Gem/SupportGemDanseMacabre",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "dansemacabresupport.webp"
+  },
+  {
+   "name": "Deathmarch",
+   "id": "Metadata/Items/Gem/SupportGemDeathmarch",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "cleansingsupport.webp"
+  },
+  {
+   "name": "Decaying Hex",
+   "id": "Metadata/Items/Gem/SupportGemDecayingHex",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "decayinghexsupport.webp"
+  },
+  {
+   "name": "Deep Freeze",
+   "id": "Metadata/Items/Gems/SupportGemDeepFreeze",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "deepfreezesupport.webp"
+  },
+  {
+   "name": "Derange",
+   "id": "Metadata/Items/Gem/SupportGemDerange",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "derangesupport.webp"
+  },
+  {
+   "name": "Dialla's Desire",
+   "id": "Metadata/Items/Gem/SupportGemDiallasDesire",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Doedre's Undoing",
+   "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "cursedgroundsupport.webp"
+  },
+  {
+   "name": "Drain Ailments",
+   "id": "Metadata/Items/Gems/SupportGemDrainAilments",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "drainedailmentsupport.webp"
+  },
+  {
+   "name": "Electromagnetism",
+   "id": "Metadata/Items/Gem/SupportGemShockingRift",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "shockingriftsupport.webp"
+  },
+  {
+   "name": "Elemental Army",
+   "id": "Metadata/Items/Gems/SupportGemElementalArmy",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "elementalarmysupport.webp"
+  },
+  {
+   "name": "Elemental Discharge",
+   "id": "Metadata/Items/Gems/SupportGemElementalDischarge",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "elementaldischargesupport.webp"
+  },
+  {
+   "name": "Elemental Focus",
+   "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "elementalfocussupport.webp"
+  },
+  {
+   "name": "Elemental Penetration",
+   "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "coldpenetrationsupport.webp"
+  },
+  {
+   "name": "Embitter",
+   "id": "Metadata/Items/Gem/SupportGemEmbitter",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "embittersupport.webp"
+  },
+  {
+   "name": "Encroaching Ground",
+   "id": "Metadata/Items/Gem/SupportGemSuffuse",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "expandinggroundsupport.webp"
+  },
+  {
+   "name": "Energy Capacitor",
+   "id": "Metadata/Items/Gem/SupportGemCapacitor",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "capacitorsupport.webp"
+  },
+  {
+   "name": "Energy Retention",
+   "id": "Metadata/Items/Gem/SupportGemEnergyRetention",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "energyretentionsupport.webp"
+  },
+  {
+   "name": "Esh's Radiance",
+   "id": "Metadata/Items/Gem/SupportGemEshsRadiance",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Essence Harvest",
+   "id": "Metadata/Items/Gems/SupportGemEssenceHarvest",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "essenceharvestsupport.webp"
+  },
+  {
+   "name": "Eternal Mark",
+   "id": "Metadata/Items/Gems/SupportGemEternalMark",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "undeterred.webp"
+  },
+  {
+   "name": "Excise",
+   "id": "Metadata/Items/Gem/SupportGemExcise",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "excisesupport.webp"
+  },
+  {
+   "name": "Execrate",
+   "id": "Metadata/Items/Gem/SupportGemExecrate",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "expansesupport.webp"
+  },
+  {
+   "name": "Expand",
+   "id": "Metadata/Items/Gems/SupportGemExpand",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "expandsupport.webp"
+  },
+  {
+   "name": "Expanse",
+   "id": "Metadata/Items/Gem/SupportGemExpanse",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "execratesupport.webp"
+  },
+  {
+   "name": "Extraction",
+   "id": "Metadata/Items/Gem/SupportGemExtraction",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "extractionsupport.webp"
+  },
+  {
+   "name": "Feeding Frenzy I",
+   "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "feedingfrenzysupport.webp"
+  },
+  {
+   "name": "Feeding Frenzy II",
+   "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "feedingfrenzysupport.webp"
+  },
+  {
+   "name": "Fiery Death",
+   "id": "Metadata/Items/Gems/SupportGemFieryDeath",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "fierydeathsupport.webp"
+  },
+  {
+   "name": "Find Weakness",
+   "id": "Metadata/Items/Gems/SupportGemAmbush",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "ambushsupport.webp"
+  },
+  {
+   "name": "Fire Mastery",
+   "id": "Metadata/Items/Gems/SupportGemFireMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "firemasterysupport.webp"
+  },
+  {
+   "name": "Fluke",
+   "id": "Metadata/Items/Gem/SupportGemFluke",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "randomisedtriggersupport.webp"
+  },
+  {
+   "name": "Focused Curse",
+   "id": "Metadata/Items/Gem/SupportGemFocusedCurse",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "focusedhexsupport.webp"
+  },
+  {
+   "name": "Font of Mana",
+   "id": "Metadata/Items/Gems/SupportGemFontofMana",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "manafountainsupport.webp"
+  },
+  {
+   "name": "Fortress I",
+   "id": "Metadata/Items/Gems/SupportGemFortress",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "wallfortresssupport.webp"
+  },
+  {
+   "name": "Fortress II",
+   "id": "Metadata/Items/Gems/SupportGemFortressTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "wallfortresssupport.webp"
+  },
+  {
+   "name": "Freeze",
+   "id": "Metadata/Items/Gems/SupportGemGlaciation",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "hypothermiasupport.webp"
+  },
+  {
+   "name": "From the Icy Brink",
+   "id": "Metadata/Items/Gem/SupportGemCrazedMinionsTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "crazedminionssupport.webp"
+  },
+  {
+   "name": "Frost Nexus",
+   "id": "Metadata/Items/Gems/SupportGemFrostNexus",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "frozennexussupport.webp"
+  },
+  {
+   "name": "Frostfire",
+   "id": "Metadata/Items/Gems/SupportGemFrostfire",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "frostfiresupport.webp"
+  },
+  {
+   "name": "Gambleshot",
+   "id": "Metadata/Items/Gem/SupportGemGambleshot",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "gambleshotsupport.webp"
+  },
+  {
+   "name": "Glacier",
+   "id": "Metadata/Items/Gem/SupportGemGlacier",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "icecrystalmorelifesupport.webp"
+  },
+  {
+   "name": "Gorge",
+   "id": "Metadata/Items/Gems/SupportGemGorge",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "mortuary.webp"
+  },
+  {
+   "name": "Guatelitzi's Ablation",
+   "id": "Metadata/Items/Gem/SupportGemGuatelitzi",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Harmonic Remnants I",
+   "id": "Metadata/Items/Gem/SupportGemDissipate",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "rushedremnantssupport.webp"
+  },
+  {
+   "name": "Harmonic Remnants II",
+   "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "rushedremnantssupport.webp"
+  },
+  {
+   "name": "Hayoxi's Fulmination",
+   "id": "Metadata/Items/Gem/SupportGemHayoxisFulmination",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Heightened Curse",
+   "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "curseeffectsupport.webp"
+  },
+  {
+   "name": "Hex Bloom",
+   "id": "Metadata/Items/Gems/SupportGemHexBloom",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "hexbloomsupport.webp"
+  },
+  {
+   "name": "Hourglass",
+   "id": "Metadata/Items/Gems/SupportGemHourglass",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "hourglasssupport.webp"
+  },
+  {
+   "name": "Hulking Minions",
+   "id": "Metadata/Items/Gem/SupportGemEnormity",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "enormitysupport.webp"
+  },
+  {
+   "name": "Ice Bite I",
+   "id": "Metadata/Items/Gems/SupportGemIceBite",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "icebitesupport.webp"
+  },
+  {
+   "name": "Ice Bite II",
+   "id": "Metadata/Items/Gems/SupportGemIceBiteTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "icebitesupport.webp"
+  },
+  {
+   "name": "Icicle",
+   "id": "Metadata/Items/Gem/SupportGemIcicle",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "icecrystallesslifesupport.webp"
+  },
+  {
+   "name": "Impending Doom",
+   "id": "Metadata/Items/Gems/SupportGemImpendingDoom",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "impendingdoomsupport.webp"
+  },
+  {
+   "name": "Inexorable Critical",
+   "id": "Metadata/Items/Gems/SupportGemInevitableCritical",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "inevitablecriticalssupport.webp"
+  },
+  {
+   "name": "Intense Agony",
+   "id": "Metadata/Items/Gem/SupportGemIntenseAgony",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "intenseagonysupport.webp"
+  },
+  {
+   "name": "Ixchel's Torment",
+   "id": "Metadata/Items/Gem/SupportGemFlukeTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "randomisedtriggersupport.webp"
+  },
+  {
+   "name": "Kalisa's Crescendo",
+   "id": "Metadata/Items/Gem/SupportGemKalisasCrescendo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Khatal's Rejuvenation",
+   "id": "Metadata/Items/Gem/SupportGemKhatalsRejuvenation",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Kulemak's Dominion",
+   "id": "Metadata/Items/Gem/SupportGemKulemaksDominion",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Kurgal's Leash",
+   "id": "Metadata/Items/Gem/SupportGemKurgalsLeash",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Last Gasp",
+   "id": "Metadata/Items/Gem/SupportGemLastGasp",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "lastgaspsupport.webp"
+  },
+  {
+   "name": "Lightning Mastery",
+   "id": "Metadata/Items/Gems/SupportGemLightningMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "lightningmasterysupport.webp"
+  },
+  {
+   "name": "Living Lightning I",
+   "id": "Metadata/Items/Gem/SupportGemLivingLightning",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "livinglightningsupport.webp"
+  },
+  {
+   "name": "Living Lightning II",
+   "id": "Metadata/Items/Gem/SupportGemLivingLightningTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "livinglightningsupport.webp"
+  },
+  {
+   "name": "Loyalty",
+   "id": "Metadata/Items/Gem/SupportGemLoyalty",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "trustycompanionsupport.webp"
+  },
+  {
+   "name": "Magnetic Remnants",
+   "id": "Metadata/Items/Gem/SupportGemMagnetism",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "remnantreachsupport.webp"
+  },
+  {
+   "name": "Magnified Area I",
+   "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "increasedareaofeffectsupport.webp"
+  },
+  {
+   "name": "Magnified Area II",
+   "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "increasedareaofeffectsupport.webp"
+  },
+  {
+   "name": "Malignant Growth",
+   "id": "Metadata/Items/Gems/SupportGemExplosiveGrowthTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "explosivegrowth.webp"
+  },
+  {
+   "name": "Mana Burst",
+   "id": "Metadata/Items/Gems/SupportGemManaFlareTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "manaflaresupport.webp"
+  },
+  {
+   "name": "Mana Flare",
+   "id": "Metadata/Items/Gems/SupportGemManaFlare",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "manaflaresupport.webp"
+  },
+  {
+   "name": "Mana Leech",
+   "id": "Metadata/Items/Gems/SupportGemSoulThief",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "manaleechsupport.webp"
+  },
+  {
+   "name": "Mark of Siphoning I",
+   "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoning",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "markedfordrain.webp"
+  },
+  {
+   "name": "Mark of Siphoning II",
+   "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "markedfordrain.webp"
+  },
+  {
+   "name": "Master's Will",
+   "id": "Metadata/Items/Gem/SupportGemBiddingThree",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "biddingsupport.webp"
+  },
+  {
+   "name": "Minion Instability",
+   "id": "Metadata/Items/Gem/SupportGemMinionInstability",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "minioninstabilitysupport.webp"
+  },
+  {
+   "name": "Minion Mastery",
+   "id": "Metadata/Items/Gems/SupportGemMinionMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "physicalmasterysupport.webp"
+  },
+  {
+   "name": "Minion Pact I",
+   "id": "Metadata/Items/Gem/SupportGemMinionPact",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "minionpactsupport.webp"
+  },
+  {
+   "name": "Minion Pact II",
+   "id": "Metadata/Items/Gem/SupportGemMinionPactTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "minionpactsupport.webp"
+  },
+  {
+   "name": "Morgana's Tempest",
+   "id": "Metadata/Items/Gem/SupportGemMorganasTempest",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Muster",
+   "id": "Metadata/Items/Gem/SupportGemMuster",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "variedtroopssupport.webp"
+  },
+  {
+   "name": "Mysticism I",
+   "id": "Metadata/Items/Gem/SupportGemMysticism",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "mysticismsupport.webp"
+  },
+  {
+   "name": "Mysticism II",
+   "id": "Metadata/Items/Gem/SupportGemMysticismTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "mysticismsupport.webp"
+  },
+  {
+   "name": "Perpetual Charge",
+   "id": "Metadata/Items/Gems/SupportGemPerpetualCharge",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "perpetualchargesupport.webp"
+  },
+  {
+   "name": "Pervasive Profanity",
+   "id": "Metadata/Items/Gem/SupportGemProfanityTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "profanitysupport.webp"
+  },
+  {
+   "name": "Physical Mastery",
+   "id": "Metadata/Items/Gems/SupportGemPhysicalMastery",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "physicalmasterysupport.webp"
+  },
+  {
+   "name": "Pinpoint Critical",
+   "id": "Metadata/Items/Gems/SupportGemPinpointCritical",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "pinpointcriticalsupport.webp"
+  },
+  {
+   "name": "Polar Sparks",
+   "id": "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "empoweredsparks.webp"
+  },
+  {
+   "name": "Potent Exposure",
+   "id": "Metadata/Items/Gem/SupportGemStripAway",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "stripawaysupport.webp"
+  },
+  {
+   "name": "Practical Magic",
+   "id": "Metadata/Items/Gems/SupportGemPracticalMagic",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "stunningmagic.webp"
+  },
+  {
+   "name": "Practical Magic II",
+   "id": "Metadata/Items/Gems/SupportGemPracticalMagicTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "stunningmagic.webp"
+  },
+  {
+   "name": "Profanity",
+   "id": "Metadata/Items/Gem/SupportGemProfanity",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "profanitysupport.webp"
+  },
+  {
+   "name": "Puppet Master I",
+   "id": "Metadata/Items/Gems/SupportGemPuppetMaster",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "upwellingsupport.webp"
+  },
+  {
+   "name": "Puppet Master II",
+   "id": "Metadata/Items/Gems/SupportGemPuppetMasterTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "upwellingsupport.webp"
+  },
+  {
+   "name": "Rapid Casting I",
+   "id": "Metadata/Items/Gems/SupportGemArcaneTempo",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "fastercastsupport.webp"
+  },
+  {
+   "name": "Rapid Casting II",
+   "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 4,
+   "file": "fastercastsupport.webp"
+  },
+  {
+   "name": "Rising Tempest",
+   "id": "Metadata/Items/Gems/SupportGemRisingTempest",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "tempesttemposupport.webp"
+  },
+  {
+   "name": "Ritualistic Curse",
+   "id": "Metadata/Items/Gem/SupportGemRitualisticCurse",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "ritualisticcursesupport.webp"
+  },
+  {
+   "name": "Romira's Requital",
+   "id": "Metadata/Items/Gem/SupportGemRomirasRequital",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "trustycompanionsupport.webp"
+  },
+  {
+   "name": "Sacrificial Lamb I",
+   "id": "Metadata/Items/Gem/SupportGemSacrificialLamb",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "sacrificallambsupport.webp"
+  },
+  {
+   "name": "Sacrificial Lamb II",
+   "id": "Metadata/Items/Gem/SupportGemSacrificialLambTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "sacrificallambsupport.webp"
+  },
+  {
+   "name": "Sacrificial Offering",
+   "id": "Metadata/Items/Gem/SupportGemAblation",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "ablationsupport.webp"
+  },
+  {
+   "name": "Shifting Rapid Casting",
+   "id": "Metadata/Items/Gems/SupportGemArcaneTempoThree",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "fastercastsupport.webp"
+  },
+  {
+   "name": "Shock Conduction I",
+   "id": "Metadata/Items/Gems/SupportGemCoursingCurrent",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "shockingproliferationsupport.webp"
+  },
+  {
+   "name": "Shock Conduction II",
+   "id": "Metadata/Items/Gems/SupportGemCoursingCurrentTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "shockingproliferationsupport.webp"
+  },
+  {
+   "name": "Shock Siphon",
+   "id": "Metadata/Items/Gems/SupportGemShockSiphon",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "shocksiphonsupport.webp"
+  },
+  {
+   "name": "Sin's Lament",
+   "id": "Metadata/Items/Gem/SupportGemFreezefork",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "freezeforksupport.webp"
+  },
+  {
+   "name": "Sione's Temper",
+   "id": "Metadata/Items/Gem/SupportGemWildshardsThree",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "wildshardssupport.webp"
+  },
+  {
+   "name": "Spell Cascade",
+   "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "spellcascadesupport.webp"
+  },
+  {
+   "name": "Spell Echo",
+   "id": "Metadata/Items/Gems/SupportGemSpellEcho",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "spellechosupport.webp"
+  },
+  {
+   "name": "Static Shocks",
+   "id": "Metadata/Items/Gem/SupportGemStaticShocks",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "groundingshockssupport.webp"
+  },
+  {
+   "name": "Stormfire",
+   "id": "Metadata/Items/Gems/SupportGemStormfire",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "stormfiresupport.webp"
+  },
+  {
+   "name": "Strong Hearted",
+   "id": "Metadata/Items/Gem/SupportGemStrongHearted",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "strongheartedsupport.webp"
+  },
+  {
+   "name": "Supercritical",
+   "id": "Metadata/Items/Gems/SupportGemSupercritical",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "increasedcritdamagesupport.webp"
+  },
+  {
+   "name": "Tecrod's Revenge",
+   "id": "Metadata/Items/Gem/SupportGemTecrodsRevenge",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "lastgaspsupport.webp"
+  },
+  {
+   "name": "Thrill of the Kill I",
+   "id": "Metadata/Items/Gems/SupportGemThrillOfTheKill",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "thrillofthekillsupport.webp"
+  },
+  {
+   "name": "Thrill of the Kill II",
+   "id": "Metadata/Items/Gems/SupportGemThrillOfTheKillTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "thrillofthekillsupport.webp"
+  },
+  {
+   "name": "Unleash",
+   "id": "Metadata/Items/Gems/SupportGemUnleash",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "unleashsupport.webp"
+  },
+  {
+   "name": "Upwelling I",
+   "id": "Metadata/Items/Gem/SupportGemUpwelling",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "upwellingsupport.webp"
+  },
+  {
+   "name": "Upwelling II",
+   "id": "Metadata/Items/Gem/SupportGemUpwellingTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "upwellingsupport.webp"
+  },
+  {
+   "name": "Varashta's Blessing",
+   "id": "Metadata/Items/Gem/SupportGemVarashtasBlessing",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Verglas",
+   "id": "Metadata/Items/Gem/SupportGemVerglas",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "verglassupport.webp"
+  },
+  {
+   "name": "Vilenta's Propulsion",
+   "id": "Metadata/Items/Gems/SupportGemVilentasPropulsion",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "slowerprojectilessupport.webp"
+  },
+  {
+   "name": "Volatility",
+   "id": "Metadata/Items/Gem/SupportGemVolatility",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "instabilitysupport.webp"
+  },
+  {
+   "name": "Wasting Hex",
+   "id": "Metadata/Items/Gem/SupportGemWastingHex",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "decayinghexsupport.webp"
+  },
+  {
+   "name": "Wildfire",
+   "id": "Metadata/Items/Gems/SupportGemWildfire",
+   "kind": "support",
+   "color": "b",
+   "tier": 2,
+   "file": "igniteproliferationsupport.webp"
+  },
+  {
+   "name": "Wildshards I",
+   "id": "Metadata/Items/Gem/SupportGemWildshards",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "wildshardssupport.webp"
+  },
+  {
+   "name": "Wildshards II",
+   "id": "Metadata/Items/Gem/SupportGemWildshardsTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 5,
+   "file": "wildshardssupport.webp"
+  },
+  {
+   "name": "Withering Touch",
+   "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "witheringtouchsupport.webp"
+  },
+  {
+   "name": "Xibaqua's Rending",
+   "id": "Metadata/Items/Gem/SupportGemXibaquasRending",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Zarokh's Refrain",
+   "id": "Metadata/Items/Gem/SupportGemZarokhsRefrain",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Zarokh's Revolt",
+   "id": "Metadata/Items/Gems/SupportGemZarokhsRevolt",
+   "kind": "support",
+   "color": "b",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Zenith I",
+   "id": "Metadata/Items/Gem/SupportGemZenith",
+   "kind": "support",
+   "color": "b",
+   "tier": 1,
+   "file": "manatenancesupport.webp"
+  },
+  {
+   "name": "Zenith II",
+   "id": "Metadata/Items/Gem/SupportGemZenithTwo",
+   "kind": "support",
+   "color": "b",
+   "tier": 3,
+   "file": "manatenancesupport.webp"
+  },
+  {
+   "name": "Acute Affliction",
+   "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "swiftafflictionsupport.webp"
+  },
+  {
+   "name": "Adhesive Grenades I",
+   "id": "Metadata/Items/Gem/SupportGemAdhere",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "stickybombsupport.webp"
+  },
+  {
+   "name": "Adhesive Grenades II",
+   "id": "Metadata/Items/Gem/SupportGemAdhereTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "stickybombsupport.webp"
+  },
+  {
+   "name": "Admixture",
+   "id": "Metadata/Items/Gem/SupportGemAdmixture",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "mixedmaladiessupport.webp"
+  },
+  {
+   "name": "Ailith's Chimes",
+   "id": "Metadata/Items/Gems/SupportGemAilithLineage",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "combofinishersupport.webp"
+  },
+  {
+   "name": "Alignment I",
+   "id": "Metadata/Items/Gem/SupportGemAlignment",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "alignmentsupport.webp"
+  },
+  {
+   "name": "Alignment II",
+   "id": "Metadata/Items/Gem/SupportGemAlignmentTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "alignmentsupport.webp"
+  },
+  {
+   "name": "Alignment III",
+   "id": "Metadata/Items/Gem/SupportGemAlignmentThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "alignmentsupport.webp"
+  },
+  {
+   "name": "Ammo Conservation I",
+   "id": "Metadata/Items/Gem/SupportGemAmmoConservation",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "chancetonotconsumeammosupport.webp"
+  },
+  {
+   "name": "Ammo Conservation II",
+   "id": "Metadata/Items/Gem/SupportGemAmmoConservationTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "chancetonotconsumeammosupport.webp"
+  },
+  {
+   "name": "Amplification",
+   "id": "Metadata/Items/Gems/SupportGemAmplification",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "overchargesupport.webp"
+  },
+  {
+   "name": "Arakaali's Lust",
+   "id": "Metadata/Items/Gem/SupportGemArakaalisLust",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Arjun's Medal",
+   "id": "Metadata/Items/Gem/SupportGemAmmoConservationFour",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "chancetonotconsumeammosupport.webp"
+  },
+  {
+   "name": "Atziri's Impatience",
+   "id": "Metadata/Items/Gem/SupportGemAtzirisImpatience",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Ballistics",
+   "id": "Metadata/Items/Gems/SupportGemAccelerationThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "fasterprojectilessupport.webp"
+  },
+  {
+   "name": "Blinding Potency",
+   "id": "Metadata/Items/Gems/SupportGemBlindTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "blindsupport.webp"
+  },
+  {
+   "name": "Blindside",
+   "id": "Metadata/Items/Gem/SupportGemBlindside",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blindsidesupport.webp"
+  },
+  {
+   "name": "Bounty",
+   "id": "Metadata/Items/Gems/SupportGemBounty",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "lifeflasksupport.webp"
+  },
+  {
+   "name": "Bounty II",
+   "id": "Metadata/Items/Gems/SupportGemBountyTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "lifeflasksupport.webp"
+  },
+  {
+   "name": "Break Posture",
+   "id": "Metadata/Items/Gems/SupportGemBreakPosture",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "dazedbreaksupport.webp"
+  },
+  {
+   "name": "Burst Nova",
+   "id": "Metadata/Items/Gems/SupportGemNovaProjectilesTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "novaprojectilessupport.webp"
+  },
+  {
+   "name": "Bursting Plague",
+   "id": "Metadata/Items/Gems/SupportGemBurstingPlague",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "burstingplaguesupport.webp"
+  },
+  {
+   "name": "Cadence",
+   "id": "Metadata/Items/Gem/SupportGemCadence",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "measuredspeedsupport.webp"
+  },
+  {
+   "name": "Caltrops",
+   "id": "Metadata/Items/Gem/SupportGemCaltrops",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "caltropssupport.webp"
+  },
+  {
+   "name": "Chain I",
+   "id": "Metadata/Items/Gems/SupportGemChain",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "chainsupport.webp"
+  },
+  {
+   "name": "Chain II",
+   "id": "Metadata/Items/Gems/SupportGemChainTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "chainsupport.webp"
+  },
+  {
+   "name": "Chain III",
+   "id": "Metadata/Items/Gems/SupportGemChainThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "chainsupport.webp"
+  },
+  {
+   "name": "Charge Inhibitor",
+   "id": "Metadata/Items/Gem/SupportGemInhibitor",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "inhibitorsupport.webp"
+  },
+  {
+   "name": "Charge Profusion I",
+   "id": "Metadata/Items/Gems/SupportGemProfusion",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "multiplechargessupport.webp"
+  },
+  {
+   "name": "Charge Profusion II",
+   "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "multiplechargessupport.webp"
+  },
+  {
+   "name": "Charged Mark",
+   "id": "Metadata/Items/Gems/SupportGemChargedMark",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "chargedmark.webp"
+  },
+  {
+   "name": "Charged Shots I",
+   "id": "Metadata/Items/Gem/SupportGemChargedShots",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "chargedshotssupport.webp"
+  },
+  {
+   "name": "Charged Shots II",
+   "id": "Metadata/Items/Gem/SupportGemChargedShotsTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "chargedshotssupport.webp"
+  },
+  {
+   "name": "Charm Bounty",
+   "id": "Metadata/Items/Gem/SupportGemCharmBounty",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "charmbountysupport.webp"
+  },
+  {
+   "name": "Close Combat I",
+   "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "closecombatsupport.webp"
+  },
+  {
+   "name": "Close Combat II",
+   "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "closecombatsupport.webp"
+  },
+  {
+   "name": "Combo Finisher I",
+   "id": "Metadata/Items/Gems/SupportGemComboFinisher",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "combofinishersupport.webp"
+  },
+  {
+   "name": "Combo Finisher II",
+   "id": "Metadata/Items/Gems/SupportGemComboFinisherTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "combofinishersupport.webp"
+  },
+  {
+   "name": "Commiserate",
+   "id": "Metadata/Items/Gem/SupportGemCommiserate",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "commiseratesupport.webp"
+  },
+  {
+   "name": "Controlled Hazard",
+   "id": "Metadata/Items/Gems/SupportGemControlledHazard",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "controlledhazard.webp"
+  },
+  {
+   "name": "Cooldown Recovery I",
+   "id": "Metadata/Items/Gems/SupportGemIngenuity",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "cooldownreductionsupport.webp"
+  },
+  {
+   "name": "Cooldown Recovery II",
+   "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "cooldownreductionsupport.webp"
+  },
+  {
+   "name": "Corrosion",
+   "id": "Metadata/Items/Gems/SupportGemCorrosion",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "corrosionsupport.webp"
+  },
+  {
+   "name": "Culling Strike I",
+   "id": "Metadata/Items/Gem/SupportGemCullingStrike",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "cullingstrikesupport.webp"
+  },
+  {
+   "name": "Culling Strike II",
+   "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "cullingstrikesupport.webp"
+  },
+  {
+   "name": "Culmination I",
+   "id": "Metadata/Items/Gem/SupportGemCulmination",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "culminationsupport.webp"
+  },
+  {
+   "name": "Culmination II",
+   "id": "Metadata/Items/Gem/SupportGemCulminationTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "culminationsupport.webp"
+  },
+  {
+   "name": "Daze",
+   "id": "Metadata/Items/Gems/SupportGemDiscombobulate",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "dazingsupport.webp"
+  },
+  {
+   "name": "Deadly Herald",
+   "id": "Metadata/Items/Gems/SupportGemDeadlyHeralds",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "deadlyheraldssupport.webp"
+  },
+  {
+   "name": "Deadly Poison I",
+   "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "deadlypoisonsupport.webp"
+  },
+  {
+   "name": "Deadly Poison II",
+   "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "deadlypoisonsupport.webp"
+  },
+  {
+   "name": "Delayed Gratification",
+   "id": "Metadata/Items/Gem/SupportGemDelayedGratification",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "adversitysupport.webp"
+  },
+  {
+   "name": "Delayed Reaction",
+   "id": "Metadata/Items/Gem/SupportGemDelayedReaction",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "delayedreactionsupport.webp"
+  },
+  {
+   "name": "Deliberation",
+   "id": "Metadata/Items/Gem/SupportGemDeliberation",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "cessationsupport.webp"
+  },
+  {
+   "name": "Dominus' Grasp",
+   "id": "Metadata/Items/Gem/SupportGemPietysMercy",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Durability I",
+   "id": "Metadata/Items/Gem/SupportGemDurability",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "durabilitysupport.webp"
+  },
+  {
+   "name": "Durability II",
+   "id": "Metadata/Items/Gems/SupportGemDurabilityTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "durabilitysupport.webp"
+  },
+  {
+   "name": "Electrocute",
+   "id": "Metadata/Items/Gems/SupportGemElectrocute",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "electrocutesupport.webp"
+  },
+  {
+   "name": "Eonyr's Thunder",
+   "id": "Metadata/Items/Gems/SupportGemEonyrsThunder",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Escalating Poison",
+   "id": "Metadata/Items/Gems/SupportGemComorbidity",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "multiplepoisonsupport.webp"
+  },
+  {
+   "name": "Ferocity",
+   "id": "Metadata/Items/Gem/SupportGemFerocity",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "ferocitysupport.webp"
+  },
+  {
+   "name": "Fork",
+   "id": "Metadata/Items/Gems/SupportGemFork",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "forksupport.webp"
+  },
+  {
+   "name": "Frantic Rapid Attacks",
+   "id": "Metadata/Items/Gems/SupportGemMartialTempoThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "fasterattack.webp"
+  },
+  {
+   "name": "Frenzied Riposte",
+   "id": "Metadata/Items/Gem/SupportGemRetort",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "retortsupport.webp"
+  },
+  {
+   "name": "Frozen Spite",
+   "id": "Metadata/Items/Gem/SupportGemFrozenSpite",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "frozenspitesupport.webp"
+  },
+  {
+   "name": "Garukhan's Resolve",
+   "id": "Metadata/Items/Gem/SupportGemGarukhansResolve",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Heavy Projectiles I",
+   "id": "Metadata/Items/Gems/SupportGemDeceleration",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "slowerprojectilessupport.webp"
+  },
+  {
+   "name": "Heavy Projectiles II",
+   "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "slowerprojectilessupport.webp"
+  },
+  {
+   "name": "Heightened Accuracy I",
+   "id": "Metadata/Items/Gems/SupportGemBullseye",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "additionalaccuracy.webp"
+  },
+  {
+   "name": "Heightened Accuracy II",
+   "id": "Metadata/Items/Gems/SupportGemBullseyeTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "additionalaccuracy.webp"
+  },
+  {
+   "name": "Heightened Charges",
+   "id": "Metadata/Items/Gem/SupportGemTwofold",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "potencysupport.webp"
+  },
+  {
+   "name": "Hit and Run",
+   "id": "Metadata/Items/Gem/SupportGemHitAndRun",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "mobileassaultsupport.webp"
+  },
+  {
+   "name": "Impale",
+   "id": "Metadata/Items/Gem/SupportGemImpale",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "impalesupport.webp"
+  },
+  {
+   "name": "Innervate",
+   "id": "Metadata/Items/Gem/SupportGemInnervate",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "innervate.webp"
+  },
+  {
+   "name": "Lasting Shock",
+   "id": "Metadata/Items/Gems/SupportGemLastingShock",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "lastingshocksupport.webp"
+  },
+  {
+   "name": "Life Bounty",
+   "id": "Metadata/Items/Gems/SupportGemLifeBounty",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "lifeflasksupport.webp"
+  },
+  {
+   "name": "Life Drain",
+   "id": "Metadata/Items/Gems/SupportGemLifeDrain",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "lifeoncull.webp"
+  },
+  {
+   "name": "Lightning Attunement",
+   "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "addedlightningdamagesupport.webp"
+  },
+  {
+   "name": "Lightning Exposure",
+   "id": "Metadata/Items/Gems/SupportGemLightningExposure",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "lightningexposuresupport.webp"
+  },
+  {
+   "name": "Lockdown",
+   "id": "Metadata/Items/Gems/SupportGemLockdown",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "lockdownsupport.webp"
+  },
+  {
+   "name": "Longshot I",
+   "id": "Metadata/Items/Gems/SupportGemLongshot",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "farcombatsupport.webp"
+  },
+  {
+   "name": "Longshot II",
+   "id": "Metadata/Items/Gems/SupportGemLongshotTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "farcombatsupport.webp"
+  },
+  {
+   "name": "Maim",
+   "id": "Metadata/Items/Gems/SupportGemMaim",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "maimsupport.webp"
+  },
+  {
+   "name": "Malady",
+   "id": "Metadata/Items/Gem/SupportGemMalady",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "maladysupport.webp"
+  },
+  {
+   "name": "Mana Bounty",
+   "id": "Metadata/Items/Gems/SupportGemManaBounty",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "manaflasksupport.webp"
+  },
+  {
+   "name": "Measured Ammo Conservation",
+   "id": "Metadata/Items/Gem/SupportGemAmmoConservationThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "chancetonotconsumeammosupport.webp"
+  },
+  {
+   "name": "Mobility",
+   "id": "Metadata/Items/Gems/SupportGemMobility",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "mobilitysupport.webp"
+  },
+  {
+   "name": "Momentum",
+   "id": "Metadata/Items/Gems/SupportGemMomentum",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "momentumsupport.webp"
+  },
+  {
+   "name": "Multishot I",
+   "id": "Metadata/Items/Gems/SupportGemScattershot",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "multipleprojectilessupport.webp"
+  },
+  {
+   "name": "Multishot II",
+   "id": "Metadata/Items/Gems/SupportGemScattershotTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "multipleprojectilessupport.webp"
+  },
+  {
+   "name": "Murderous Intent",
+   "id": "Metadata/Items/Gems/SupportGemMurderousIntent",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "empoweredcullsupport.webp"
+  },
+  {
+   "name": "Neural Overload",
+   "id": "Metadata/Items/Gems/SupportGemNeuralOverload",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "neuraloverloadsupport.webp"
+  },
+  {
+   "name": "Nimble Reload",
+   "id": "Metadata/Items/Gem/SupportGemNimbleReload",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "reloadspeedsupport.webp"
+  },
+  {
+   "name": "Nova Projectiles",
+   "id": "Metadata/Items/Gems/SupportGemNovaProjectiles",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "novaprojectilessupport.webp"
+  },
+  {
+   "name": "Overabundance I",
+   "id": "Metadata/Items/Gems/SupportGemOverabundance",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "increaselimitsupport.webp"
+  },
+  {
+   "name": "Overabundance II",
+   "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "increaselimitsupport.webp"
+  },
+  {
+   "name": "Overamplification",
+   "id": "Metadata/Items/Gems/SupportGemOvercharge",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "overchargesupport.webp"
+  },
+  {
+   "name": "Overextend",
+   "id": "Metadata/Items/Gem/SupportGemOverextend",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "overextendsupport.webp"
+  },
+  {
+   "name": "Overreach",
+   "id": "Metadata/Items/Gem/SupportGemReach",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "reachsupport.webp"
+  },
+  {
+   "name": "Payload",
+   "id": "Metadata/Items/Gem/SupportGemPayload",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "payloadsupport.webp"
+  },
+  {
+   "name": "Perfected Endurance",
+   "id": "Metadata/Items/Gem/SupportGemPerfectedEndurance",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "endurancechargeonperfecttimingsupport.webp"
+  },
+  {
+   "name": "Perfection",
+   "id": "Metadata/Items/Gem/SupportGemPerfection",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "perfectionsupport.webp"
+  },
+  {
+   "name": "Phasing",
+   "id": "Metadata/Items/Gems/SupportGemAccelerationTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "fasterprojectilessupport.webp"
+  },
+  {
+   "name": "Pierce I",
+   "id": "Metadata/Items/Gems/SupportGemPierce",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "piercesupport.webp"
+  },
+  {
+   "name": "Pierce II",
+   "id": "Metadata/Items/Gems/SupportGemPierceTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "piercesupport.webp"
+  },
+  {
+   "name": "Pierce III",
+   "id": "Metadata/Items/Gems/SupportGemPierceThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "piercesupport.webp"
+  },
+  {
+   "name": "Pin",
+   "id": "Metadata/Items/Gems/SupportGemPin",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "pinsupport.webp"
+  },
+  {
+   "name": "Pin II",
+   "id": "Metadata/Items/Gems/SupportGemPinTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "pinsupport.webp"
+  },
+  {
+   "name": "Pin III",
+   "id": "Metadata/Items/Gems/SupportGemPinThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "pinsupport.webp"
+  },
+  {
+   "name": "Poison I",
+   "id": "Metadata/Items/Gems/SupportGemEnvenom",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "chancetopoisonsupport.webp"
+  },
+  {
+   "name": "Poison II",
+   "id": "Metadata/Items/Gems/SupportGemEnvenomTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "chancetopoisonsupport.webp"
+  },
+  {
+   "name": "Poison III",
+   "id": "Metadata/Items/Gems/SupportGemEnvenomThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "chancetopoisonsupport.webp"
+  },
+  {
+   "name": "Poison Spores",
+   "id": "Metadata/Items/Gem/SupportGemPoisonSpores",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "poisonsporessupport.webp"
+  },
+  {
+   "name": "Practiced Combo",
+   "id": "Metadata/Items/Gem/SupportGemPracticedCombo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "practicedcombosupport.webp"
+  },
+  {
+   "name": "Precision I",
+   "id": "Metadata/Items/Gems/SupportGemPrecision",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "precisionsupport.webp"
+  },
+  {
+   "name": "Precision II",
+   "id": "Metadata/Items/Gems/SupportGemPrecisionTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "precisionsupport.webp"
+  },
+  {
+   "name": "Projectile Acceleration",
+   "id": "Metadata/Items/Gems/SupportGemAcceleration",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "fasterprojectilessupport.webp"
+  },
+  {
+   "name": "Punch Through",
+   "id": "Metadata/Items/Gem/SupportGemPunchThrough",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "punchthroughsupport.webp"
+  },
+  {
+   "name": "Pursuit I",
+   "id": "Metadata/Items/Gem/SupportGemPursuit",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "pursuitsupport.webp"
+  },
+  {
+   "name": "Pursuit II",
+   "id": "Metadata/Items/Gem/SupportGemPursuitTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "pursuitsupport.webp"
+  },
+  {
+   "name": "Pursuit III",
+   "id": "Metadata/Items/Gem/SupportGemPursuitThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "pursuitsupport.webp"
+  },
+  {
+   "name": "Rakiata's Flow",
+   "id": "Metadata/Items/Gem/SupportGemRakiatasFlow",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Rapid Attacks I",
+   "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "fasterattack.webp"
+  },
+  {
+   "name": "Rapid Attacks II",
+   "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "fasterattack.webp"
+  },
+  {
+   "name": "Ratha's Assault",
+   "id": "Metadata/Items/Gem/SupportGemCombatReload",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "combatreloadsupport.webp"
+  },
+  {
+   "name": "Rearm I",
+   "id": "Metadata/Items/Gem/SupportGemRearm",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "rearmsupport.webp"
+  },
+  {
+   "name": "Rearm II",
+   "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "rearmsupport.webp"
+  },
+  {
+   "name": "Retreat I",
+   "id": "Metadata/Items/Gem/SupportGemRetreat",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "retreatingassaultsupport.webp"
+  },
+  {
+   "name": "Retreat II",
+   "id": "Metadata/Items/Gem/SupportGemRetreatTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "retreatingassaultsupport.webp"
+  },
+  {
+   "name": "Retreat III",
+   "id": "Metadata/Items/Gem/SupportGemRetreatThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "retreatingassaultsupport.webp"
+  },
+  {
+   "name": "Ricochet I",
+   "id": "Metadata/Items/Gem/SupportGemRicochet",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "terrainchainsupport.webp"
+  },
+  {
+   "name": "Ricochet II",
+   "id": "Metadata/Items/Gem/SupportGemRicochetTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "terrainchainsupport.webp"
+  },
+  {
+   "name": "Rigwald's Ferocity",
+   "id": "Metadata/Items/Gem/SupportGemRigwaldsFerocity",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Salvo",
+   "id": "Metadata/Items/Gem/SupportGemSalvo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "salvosupport.webp"
+  },
+  {
+   "name": "Second Wind I",
+   "id": "Metadata/Items/Gems/SupportGemSecondWind",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "secondwindsupport.webp"
+  },
+  {
+   "name": "Second Wind II",
+   "id": "Metadata/Items/Gems/SupportGemSecondWindTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "secondwindsupport.webp"
+  },
+  {
+   "name": "Second Wind III",
+   "id": "Metadata/Items/Gems/SupportGemSecondWindThree",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "secondwindsupport.webp"
+  },
+  {
+   "name": "Shock",
+   "id": "Metadata/Items/Gems/SupportGemConduction",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "conductionsupport.webp"
+  },
+  {
+   "name": "Shocking Leap",
+   "id": "Metadata/Items/Gem/SupportGemShockingLeap",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "shockingleapsupport.webp"
+  },
+  {
+   "name": "Slow Potency",
+   "id": "Metadata/Items/Gems/SupportGemEncumbrance",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "encumberancesupport.webp"
+  },
+  {
+   "name": "Soul Drain",
+   "id": "Metadata/Items/Gems/SupportGemSoulDrain",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "manaoncull.webp"
+  },
+  {
+   "name": "Spectral Staggershot",
+   "id": "Metadata/Items/Gems/SupportGemSpectralStaggershot",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "spectralarrowssupport.webp"
+  },
+  {
+   "name": "Spectral Twinshot",
+   "id": "Metadata/Items/Gems/SupportGemSpectralTwinshot",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "spectralarrowssupport.webp"
+  },
+  {
+   "name": "Spectral Volley",
+   "id": "Metadata/Items/Gem/SupportGemSpectralVolley",
+   "kind": "support",
+   "color": "g",
+   "tier": 4,
+   "file": "spectralarrowssupport.webp"
+  },
+  {
+   "name": "Stormchain",
+   "id": "Metadata/Items/Gem/SupportGemStormchain",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "stormchainsupport.webp"
+  },
+  {
+   "name": "Streamlined Rounds",
+   "id": "Metadata/Items/Gem/SupportGemStreamlinedRounds",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "autoshotgunsupport.webp"
+  },
+  {
+   "name": "Surprise Attack",
+   "id": "Metadata/Items/Gems/SupportGemBlind",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "blindsupport.webp"
+  },
+  {
+   "name": "Swift Affliction I",
+   "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "swiftafflictionsupport.webp"
+  },
+  {
+   "name": "Swift Affliction II",
+   "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "swiftafflictionsupport.webp"
+  },
+  {
+   "name": "Tacati's Ire",
+   "id": "Metadata/Items/Gem/SupportGemTacatisIre",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Tasalio's Rhythm",
+   "id": "Metadata/Items/Gem/SupportGemTasaliosRhythm",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankgreensupport.webp"
+  },
+  {
+   "name": "Tul's Stillness",
+   "id": "Metadata/Items/Gem/SupportGemTulsStillness",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Unerring Power",
+   "id": "Metadata/Items/Gem/SupportGemUnerringPower",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "discountsupport.webp"
+  },
+  {
+   "name": "Untouchable",
+   "id": "Metadata/Items/Gem/SupportGemUntouchable",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "untouchablesupport.webp"
+  },
+  {
+   "name": "Volt",
+   "id": "Metadata/Items/Gem/SupportGemVolt",
+   "kind": "support",
+   "color": "g",
+   "tier": 2,
+   "file": "voltsupport.webp"
+  },
+  {
+   "name": "Warm Blooded",
+   "id": "Metadata/Items/Gem/SupportGemWarmBlooded",
+   "kind": "support",
+   "color": "g",
+   "tier": 3,
+   "file": "warmbloodedsupport.webp"
+  },
+  {
+   "name": "Wind Wave",
+   "id": "Metadata/Items/Gems/SupportGemWindWave",
+   "kind": "support",
+   "color": "g",
+   "tier": 0,
+   "file": "knockbackwavesupport.webp"
+  },
+  {
+   "name": "Window of Opportunity I",
+   "id": "Metadata/Items/Gems/SupportGemWindowOfOpportunity",
+   "kind": "support",
+   "color": "g",
+   "tier": 1,
+   "file": "windowofopportunitysupport.webp"
+  },
+  {
+   "name": "Window of Opportunity II",
+   "id": "Metadata/Items/Gems/SupportGemWindowOfOpportunityTwo",
+   "kind": "support",
+   "color": "g",
+   "tier": 5,
+   "file": "windowofopportunitysupport.webp"
+  },
+  {
+   "name": "Aftershock I",
+   "id": "Metadata/Items/Gems/SupportGemAftershock",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "aftershocksupport.webp"
+  },
+  {
+   "name": "Aftershock II",
+   "id": "Metadata/Items/Gems/SupportGemAftershockTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "aftershocksupport.webp"
+  },
+  {
+   "name": "Ahuana's Aid",
+   "id": "Metadata/Items/Gem/SupportGemAhuanasAid",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "ancestralcallsupport.webp"
+  },
+  {
+   "name": "Amanamu's Tithe",
+   "id": "Metadata/Items/Gem/SupportGemAmanamusTithe",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Ancestral Aid",
+   "id": "Metadata/Items/Gem/SupportGemAncestralAid",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "ancestralaidsupport.webp"
+  },
+  {
+   "name": "Ancestral Call I",
+   "id": "Metadata/Items/Gem/SupportGemAncestralCall",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "ancestralcallsupport.webp"
+  },
+  {
+   "name": "Ancestral Call II",
+   "id": "Metadata/Items/Gem/SupportGemAncestralCallTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "ancestralcallsupport.webp"
+  },
+  {
+   "name": "Armour Break",
+   "id": "Metadata/Items/Gems/SupportGemSplinter",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "armourbreaksupport.webp"
+  },
+  {
+   "name": "Armour Break II",
+   "id": "Metadata/Items/Gems/SupportGemSplinterTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "armourbreaksupport.webp"
+  },
+  {
+   "name": "Armour Break III",
+   "id": "Metadata/Items/Gems/SupportGemSplinterThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "armourbreaksupport.webp"
+  },
+  {
+   "name": "Armour Demolisher I",
+   "id": "Metadata/Items/Gems/SupportGemDemolisher",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "increasedarmourbreaksupport.webp"
+  },
+  {
+   "name": "Armour Demolisher II",
+   "id": "Metadata/Items/Gems/SupportGemDemolisherTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "increasedarmourbreaksupport.webp"
+  },
+  {
+   "name": "Armour Explosion",
+   "id": "Metadata/Items/Gem/SupportGemArmourExplosion",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "armourexplosionsupport.webp"
+  },
+  {
+   "name": "Arms Length",
+   "id": "Metadata/Items/Gem/SupportGemArmsLength",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "armslengthsupport.webp"
+  },
+  {
+   "name": "Atalui's Bloodletting",
+   "id": "Metadata/Items/Gems/SupportGemAtaluiBloodletting",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "bloodmagicsupport.webp"
+  },
+  {
+   "name": "Auto Reload",
+   "id": "Metadata/Items/Gem/SupportGemAutoReload",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "autoreloadsupport.webp"
+  },
+  {
+   "name": "Barbs I",
+   "id": "Metadata/Items/Gem/SupportGemBarbs",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "barbssupport.webp"
+  },
+  {
+   "name": "Barbs II",
+   "id": "Metadata/Items/Gem/SupportGemBarbsTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "barbssupport.webp"
+  },
+  {
+   "name": "Barbs III",
+   "id": "Metadata/Items/Gem/SupportGemBarbsThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "barbssupport.webp"
+  },
+  {
+   "name": "Battershout",
+   "id": "Metadata/Items/Gem/SupportGemBattershout",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "battershoutsupport.webp"
+  },
+  {
+   "name": "Behead I",
+   "id": "Metadata/Items/Gems/SupportGemBehead",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "beheadsupport.webp"
+  },
+  {
+   "name": "Behead II",
+   "id": "Metadata/Items/Gems/SupportGemBeheadTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "beheadsupport.webp"
+  },
+  {
+   "name": "Bleed I",
+   "id": "Metadata/Items/Gems/SupportGemLacerate",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "chancetobleedsupport.webp"
+  },
+  {
+   "name": "Bleed II",
+   "id": "Metadata/Items/Gems/SupportGemLacerateTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "chancetobleedsupport.webp"
+  },
+  {
+   "name": "Bleed III",
+   "id": "Metadata/Items/Gems/SupportGemLacerateThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "chancetobleedsupport.webp"
+  },
+  {
+   "name": "Bleed IV",
+   "id": "Metadata/Items/Gems/SupportGemLacerateFour",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "chancetobleedsupport.webp"
+  },
+  {
+   "name": "Bloodlust",
+   "id": "Metadata/Items/Gems/SupportGemBloodlust",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "bloodlustsupport.webp"
+  },
+  {
+   "name": "Brambleslam",
+   "id": "Metadata/Items/Gem/SupportGemBrambleslam",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "briarpatchsupport.webp"
+  },
+  {
+   "name": "Branching Fissures I",
+   "id": "Metadata/Items/Gem/SupportGemBranchingFissures",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "branchingfissuressupport.webp"
+  },
+  {
+   "name": "Branching Fissures II",
+   "id": "Metadata/Items/Gem/SupportGemBranchingFissuresTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "branchingfissuressupport.webp"
+  },
+  {
+   "name": "Break Endurance",
+   "id": "Metadata/Items/Gem/SupportGemBreakEndurance",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "breakendurance.webp"
+  },
+  {
+   "name": "Brink I",
+   "id": "Metadata/Items/Gem/SupportGemBrink",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "brinksupport.webp"
+  },
+  {
+   "name": "Brink II",
+   "id": "Metadata/Items/Gem/SupportGemBrinkTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "brinksupport.webp"
+  },
+  {
+   "name": "Brutality I",
+   "id": "Metadata/Items/Gems/SupportGemBrutality",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "brutalitysupport.webp"
+  },
+  {
+   "name": "Brutality II",
+   "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "brutalitysupport.webp"
+  },
+  {
+   "name": "Brutus' Brain",
+   "id": "Metadata/Items/Gems/SupportGemBrutusBrain",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "meatshield.webp"
+  },
+  {
+   "name": "Cannibalism I",
+   "id": "Metadata/Items/Gems/SupportGemCannibalism",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "cannibalismsupport.webp"
+  },
+  {
+   "name": "Cannibalism II",
+   "id": "Metadata/Items/Gems/SupportGemCannibalismTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "cannibalismsupport.webp"
+  },
+  {
+   "name": "Cirel's Cultivation",
+   "id": "Metadata/Items/Gem/SupportGemGreatwood",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "greatwoodsupport.webp"
+  },
+  {
+   "name": "Clash",
+   "id": "Metadata/Items/Gem/SupportGemClash",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "clashsupport.webp"
+  },
+  {
+   "name": "Combustion",
+   "id": "Metadata/Items/Gems/SupportGemCombustion",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "immolationsupport.webp"
+  },
+  {
+   "name": "Compound Fracture",
+   "id": "Metadata/Items/Gem/SupportGemRupture",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "rupturesupport.webp"
+  },
+  {
+   "name": "Compressed Duration I",
+   "id": "Metadata/Items/Gems/SupportGemFastForward",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "lessdurationsupport.webp"
+  },
+  {
+   "name": "Compressed Duration II",
+   "id": "Metadata/Items/Gems/SupportGemFastForwardTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "lessdurationsupport.webp"
+  },
+  {
+   "name": "Concoct I",
+   "id": "Metadata/Items/Gem/SupportGemConcoct",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "concoctsupport.webp"
+  },
+  {
+   "name": "Concoct II",
+   "id": "Metadata/Items/Gem/SupportGemConcoctTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "concoctsupport.webp"
+  },
+  {
+   "name": "Cool Headed",
+   "id": "Metadata/Items/Gem/SupportGemCoolHeaded",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "coolheadedsupport.webp"
+  },
+  {
+   "name": "Corrupting Cry I",
+   "id": "Metadata/Items/Gems/SupportGemCorruptingCry",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "corruptingcrysupport.webp"
+  },
+  {
+   "name": "Corrupting Cry II",
+   "id": "Metadata/Items/Gems/SupportGemCorruptingCryTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "corruptingcrysupport.webp"
+  },
+  {
+   "name": "Crater",
+   "id": "Metadata/Items/Gem/SupportGemCrater",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "fissureonlandingsupport.webp"
+  },
+  {
+   "name": "Daresso's Passion",
+   "id": "Metadata/Items/Gem/SupportGemDaressosPassion",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Dauntless",
+   "id": "Metadata/Items/Gem/SupportGemDauntless",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "unmovingsupport.webp"
+  },
+  {
+   "name": "Deadly Resolve",
+   "id": "Metadata/Items/Gem/SupportGemDeadlyResolve",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "dangerousresolvesupport.webp"
+  },
+  {
+   "name": "Deep Cuts I",
+   "id": "Metadata/Items/Gems/SupportGemDeepCuts",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "deepcutssupport.webp"
+  },
+  {
+   "name": "Deep Cuts II",
+   "id": "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "deepcutssupport.webp"
+  },
+  {
+   "name": "Defy I",
+   "id": "Metadata/Items/Gem/SupportGemDefy",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "defysupport.webp"
+  },
+  {
+   "name": "Defy II",
+   "id": "Metadata/Items/Gem/SupportGemDefyTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "defysupport.webp"
+  },
+  {
+   "name": "Direstrike I",
+   "id": "Metadata/Items/Gem/SupportGemDireStrike",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "direstrikesupport.webp"
+  },
+  {
+   "name": "Direstrike II",
+   "id": "Metadata/Items/Gem/SupportGemDireStrikeTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "direstrikesupport.webp"
+  },
+  {
+   "name": "Double Barrel I",
+   "id": "Metadata/Items/Gem/SupportGemDoubleBarrel",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "doublebarrelsupport.webp"
+  },
+  {
+   "name": "Double Barrel II",
+   "id": "Metadata/Items/Gem/SupportGemDoubleBarrelTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "doublebarrelsupport.webp"
+  },
+  {
+   "name": "Double Barrel III",
+   "id": "Metadata/Items/Gem/SupportGemDoubleBarrelThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "doublebarrelsupport.webp"
+  },
+  {
+   "name": "Echoing Cry",
+   "id": "Metadata/Items/Gems/SupportGemEchoingCry",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "echoingcrysupport.webp"
+  },
+  {
+   "name": "Efficiency I",
+   "id": "Metadata/Items/Gems/SupportGemInspiration",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "inspiration.webp"
+  },
+  {
+   "name": "Efficiency II",
+   "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "inspiration.webp"
+  },
+  {
+   "name": "Einhar's Beastrite",
+   "id": "Metadata/Items/Gems/SupportGemEinharsBeastrite",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "beheadsupport.webp"
+  },
+  {
+   "name": "Elemental Armament I",
+   "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "weaponelementaldamagesupport.webp"
+  },
+  {
+   "name": "Elemental Armament II",
+   "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "weaponelementaldamagesupport.webp"
+  },
+  {
+   "name": "Elemental Confluence",
+   "id": "Metadata/Items/Gems/SupportGemPrimalArmamentThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "weaponelementaldamagesupport.webp"
+  },
+  {
+   "name": "Enduring Impact I",
+   "id": "Metadata/Items/Gem/SupportGemEnduringImpact",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "enduranceonheavystunsupport.webp"
+  },
+  {
+   "name": "Enduring Impact II",
+   "id": "Metadata/Items/Gem/SupportGemEnduringImpactTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "enduranceonheavystunsupport.webp"
+  },
+  {
+   "name": "Enraged Warcry I",
+   "id": "Metadata/Items/Gems/SupportGemEnragedWarcry",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "enragedwarcrysupport.webp"
+  },
+  {
+   "name": "Enraged Warcry II",
+   "id": "Metadata/Items/Gems/SupportGemEnragedWarcryTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "enragedwarcrysupport.webp"
+  },
+  {
+   "name": "Escalating Totems",
+   "id": "Metadata/Items/Gems/SupportGemEscalatingTotems",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "totemplacementspeedsupport.webp"
+  },
+  {
+   "name": "Eternal Flame I",
+   "id": "Metadata/Items/Gems/SupportGemEternalFlame",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "eternalflamesupport.webp"
+  },
+  {
+   "name": "Eternal Flame II",
+   "id": "Metadata/Items/Gems/SupportGemEternalFlameTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "eternalflamesupport.webp"
+  },
+  {
+   "name": "Execute I",
+   "id": "Metadata/Items/Gems/SupportGemExecute",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "executesupport.webp"
+  },
+  {
+   "name": "Execute II",
+   "id": "Metadata/Items/Gems/SupportGemExecuteTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "executesupport.webp"
+  },
+  {
+   "name": "Execute III",
+   "id": "Metadata/Items/Gems/SupportGemExecuteThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "executesupport.webp"
+  },
+  {
+   "name": "Exploit Weakness",
+   "id": "Metadata/Items/Gems/SupportGemExploitWeakness",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "exploitweaknesssupport.webp"
+  },
+  {
+   "name": "Exposing Cry",
+   "id": "Metadata/Items/Gems/SupportGemExposingCry",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "expositionsupport.webp"
+  },
+  {
+   "name": "Fan The Flames I",
+   "id": "Metadata/Items/Gems/SupportGemFanTheFlames",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "fantheflames.webp"
+  },
+  {
+   "name": "Fan The Flames II",
+   "id": "Metadata/Items/Gems/SupportGemFanTheFlamesTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "fantheflames.webp"
+  },
+  {
+   "name": "Fire Attunement",
+   "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "addedfiredamagesupport.webp"
+  },
+  {
+   "name": "Fire Exposure",
+   "id": "Metadata/Items/Gems/SupportGemFireExposure",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "fireexposuresupport.webp"
+  },
+  {
+   "name": "Fire Penetration II",
+   "id": "Metadata/Items/Gems/SupportGemFirePenetrationTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "firepenetrationsupport.webp"
+  },
+  {
+   "name": "Fist of War I",
+   "id": "Metadata/Items/Gems/SupportGemFistOfWar",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "fistofwarsupport.webp"
+  },
+  {
+   "name": "Fist of War II",
+   "id": "Metadata/Items/Gems/SupportGemFistOfWarTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "fistofwarsupport.webp"
+  },
+  {
+   "name": "Fist of War III",
+   "id": "Metadata/Items/Gems/SupportGemFistOfWarThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "fistofwarsupport.webp"
+  },
+  {
+   "name": "Flame Pillar",
+   "id": "Metadata/Items/Gem/SupportGemFlamePillar",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "pillaroffiresupport.webp"
+  },
+  {
+   "name": "Font of Anger",
+   "id": "Metadata/Items/Gems/SupportGemFontofAnger",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "fontofragesupport.webp"
+  },
+  {
+   "name": "Font of Blood",
+   "id": "Metadata/Items/Gems/SupportGemFontofBlood",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "fontofbloodsupport.webp"
+  },
+  {
+   "name": "Fresh Clip",
+   "id": "Metadata/Items/Gem/SupportGemFreshClip",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "damageperboltreloadedrecentlysupport.webp"
+  },
+  {
+   "name": "Haemocrystals",
+   "id": "Metadata/Items/Gem/SupportGemHaemocrystals",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "haemocrystalssupport.webp"
+  },
+  {
+   "name": "Hardy Totems I",
+   "id": "Metadata/Items/Gem/SupportGemHardyTotems",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "moretotemlifesupport.webp"
+  },
+  {
+   "name": "Hardy Totems II",
+   "id": "Metadata/Items/Gem/SupportGemHardyTotemsTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "moretotemlifesupport.webp"
+  },
+  {
+   "name": "Heavy Swing",
+   "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "meleephysicaldamagesupport.webp"
+  },
+  {
+   "name": "Heft",
+   "id": "Metadata/Items/Gem/SupportGemHeft",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "heftsupport.webp"
+  },
+  {
+   "name": "Helbrym's Hide",
+   "id": "Metadata/Items/Gem/SupportGemHelbrymsHide",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Herbalism I",
+   "id": "Metadata/Items/Gems/SupportGemHerbalism",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "herbalismsupport.webp"
+  },
+  {
+   "name": "Herbalism II",
+   "id": "Metadata/Items/Gems/SupportGemHerbalismTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "herbalismsupport.webp"
+  },
+  {
+   "name": "Holy Descent",
+   "id": "Metadata/Items/Gem/SupportGemHolyDescent",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "holydescentsupport.webp"
+  },
+  {
+   "name": "Ignite I",
+   "id": "Metadata/Items/Gems/SupportGemIgnition",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "ignitionsupport.webp"
+  },
+  {
+   "name": "Ignite II",
+   "id": "Metadata/Items/Gems/SupportGemIgnitionTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "ignitionsupport.webp"
+  },
+  {
+   "name": "Ignite III",
+   "id": "Metadata/Items/Gems/SupportGemIgnitionThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "ignitionsupport.webp"
+  },
+  {
+   "name": "Immolate",
+   "id": "Metadata/Items/Gems/SupportGemImmolate",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "immolationsupport.webp"
+  },
+  {
+   "name": "Impact Shockwave",
+   "id": "Metadata/Items/Gems/SupportGemImpactShockwave",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "impactshockwavesupport.webp"
+  },
+  {
+   "name": "Incision",
+   "id": "Metadata/Items/Gem/SupportGemIncision",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "incisionsupport.webp"
+  },
+  {
+   "name": "Infernal Legion I",
+   "id": "Metadata/Items/Gems/SupportGemInfernalLegion",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "infernallegionsupport.webp"
+  },
+  {
+   "name": "Infernal Legion II",
+   "id": "Metadata/Items/Gems/SupportGemInfernalLegionTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "infernallegionsupport.webp"
+  },
+  {
+   "name": "Infernal Legion III",
+   "id": "Metadata/Items/Gems/SupportGemInfernalLegionThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "infernallegionsupport.webp"
+  },
+  {
+   "name": "Innocence's Ambition",
+   "id": "Metadata/Items/Gem/SupportGemFlamepierce",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "flamepiercesupport.webp"
+  },
+  {
+   "name": "Jagged Ground",
+   "id": "Metadata/Items/Gems/SupportGemJaggedGround",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "jaggedgroundsupport.webp"
+  },
+  {
+   "name": "Kaom's Madness",
+   "id": "Metadata/Items/Gem/SupportGemKaomsMadness",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "upheavalsupport.webp"
+  },
+  {
+   "name": "Knockback",
+   "id": "Metadata/Items/Gems/SupportGemBludgeon",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "knockbacksupport.webp"
+  },
+  {
+   "name": "Lasting Ground",
+   "id": "Metadata/Items/Gems/SupportGemDespoiler",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "groundeffectdurationsupport.webp"
+  },
+  {
+   "name": "Life Leech I",
+   "id": "Metadata/Items/Gems/SupportGemLifeThief",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "lifeleechsupport.webp"
+  },
+  {
+   "name": "Life Leech II",
+   "id": "Metadata/Items/Gems/SupportGemLifeThiefTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "lifeleechsupport.webp"
+  },
+  {
+   "name": "Life Leech III",
+   "id": "Metadata/Items/Gems/SupportGemLifeThiefThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "lifeleechsupport.webp"
+  },
+  {
+   "name": "Lifetap",
+   "id": "Metadata/Items/Gems/SupportGemLifetap",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "bloodmagicsupport.webp"
+  },
+  {
+   "name": "Long Fuse I",
+   "id": "Metadata/Items/Gem/SupportGemLongFuse",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "longfusesupport.webp"
+  },
+  {
+   "name": "Long Fuse II",
+   "id": "Metadata/Items/Gem/SupportGemLongFuseTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "longfusesupport.webp"
+  },
+  {
+   "name": "Mark for Death I",
+   "id": "Metadata/Items/Gem/SupportGemSingleOut",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "singleoutsupport.webp"
+  },
+  {
+   "name": "Mark for Death II",
+   "id": "Metadata/Items/Gem/SupportGemSingleOutTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "singleoutsupport.webp"
+  },
+  {
+   "name": "Meat Shield I",
+   "id": "Metadata/Items/Gems/SupportGemMeatShield",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "meatshield.webp"
+  },
+  {
+   "name": "Meat Shield II",
+   "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "meatshield.webp"
+  },
+  {
+   "name": "Minion Splash I",
+   "id": "Metadata/Items/Gems/SupportGemMinionMeleeSplash",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "minionmeleesplashsupport.webp"
+  },
+  {
+   "name": "Minion Splash II",
+   "id": "Metadata/Items/Gems/SupportGemMinionMeleeSplashTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "minionmeleesplashsupport.webp"
+  },
+  {
+   "name": "Opening Move",
+   "id": "Metadata/Items/Gems/SupportGemOpeningMove",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "openingmovesupport.webp"
+  },
+  {
+   "name": "Paquate's Pact",
+   "id": "Metadata/Items/Gems/SupportGemCorruptingCryThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "corruptingcrysupport.webp"
+  },
+  {
+   "name": "Persistent Ground I",
+   "id": "Metadata/Items/Gem/SupportGemDomain",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "domainsupport.webp"
+  },
+  {
+   "name": "Persistent Ground II",
+   "id": "Metadata/Items/Gem/SupportGemDomainTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "domainsupport.webp"
+  },
+  {
+   "name": "Persistent Ground III",
+   "id": "Metadata/Items/Gem/SupportGemDomainThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "domainsupport.webp"
+  },
+  {
+   "name": "Planned Fuse",
+   "id": "Metadata/Items/Gems/SupportGemPlannedFuse",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "longfusesupport.webp"
+  },
+  {
+   "name": "Prolonged Duration I",
+   "id": "Metadata/Items/Gems/SupportGemPersistence",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "moredurationsupport.webp"
+  },
+  {
+   "name": "Prolonged Duration II",
+   "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "moredurationsupport.webp"
+  },
+  {
+   "name": "Pure Brutality",
+   "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "brutalitysupport.webp"
+  },
+  {
+   "name": "Quill Burst",
+   "id": "Metadata/Items/Gem/SupportGemQuillBurst",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "spikedgauntletssupport.webp"
+  },
+  {
+   "name": "Rage I",
+   "id": "Metadata/Items/Gems/SupportGemRage",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "ragesupport.webp"
+  },
+  {
+   "name": "Rage II",
+   "id": "Metadata/Items/Gems/SupportGemRageTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "ragesupport.webp"
+  },
+  {
+   "name": "Rage III",
+   "id": "Metadata/Items/Gems/SupportGemRageThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "ragesupport.webp"
+  },
+  {
+   "name": "Rageforged I",
+   "id": "Metadata/Items/Gem/SupportGemRageforged",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "rageforgedsupport.webp"
+  },
+  {
+   "name": "Rageforged II",
+   "id": "Metadata/Items/Gem/SupportGemRageforgedTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "rageforgedsupport.webp"
+  },
+  {
+   "name": "Raging Cry",
+   "id": "Metadata/Items/Gem/SupportGemRagingCry",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "ragingcrysupport.webp"
+  },
+  {
+   "name": "Rapid Clip",
+   "id": "Metadata/Items/Gem/SupportGemFreshClipTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "damageperboltreloadedrecentlysupport.webp"
+  },
+  {
+   "name": "Refraction I",
+   "id": "Metadata/Items/Gem/SupportGemRefraction",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "temperedvaloursupport.webp"
+  },
+  {
+   "name": "Refraction II",
+   "id": "Metadata/Items/Gem/SupportGemRefractionTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "temperedvaloursupport.webp"
+  },
+  {
+   "name": "Reinforced Totems I",
+   "id": "Metadata/Items/Gem/SupportGemIronwood",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "ironwoodsupport.webp"
+  },
+  {
+   "name": "Reinforced Totems II",
+   "id": "Metadata/Items/Gem/SupportGemIronwoodTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "ironwoodsupport.webp"
+  },
+  {
+   "name": "Relentless Rage",
+   "id": "Metadata/Items/Gem/SupportGemGrudge",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "grudgesupport.webp"
+  },
+  {
+   "name": "Relentless Stun",
+   "id": "Metadata/Items/Gems/SupportGemOverpowerThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "overpowersupport.webp"
+  },
+  {
+   "name": "Remnant Potency",
+   "id": "Metadata/Items/Gem/SupportGemInterlude",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "interludesupport.webp"
+  },
+  {
+   "name": "Remnant Potency III",
+   "id": "Metadata/Items/Gem/SupportGemInterludeThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "interludesupport.webp"
+  },
+  {
+   "name": "Remnant Resonance",
+   "id": "Metadata/Items/Gem/SupportGemInterludeTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "interludesupport.webp"
+  },
+  {
+   "name": "Rending Apex",
+   "id": "Metadata/Items/Gems/SupportGemRendingApex",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "apexboostsupport.webp"
+  },
+  {
+   "name": "Retaliate I",
+   "id": "Metadata/Items/Gem/SupportGemRetaliate",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "steelynervesupport.webp"
+  },
+  {
+   "name": "Retaliate II",
+   "id": "Metadata/Items/Gem/SupportGemRetaliateTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "steelynervesupport.webp"
+  },
+  {
+   "name": "Reverberate",
+   "id": "Metadata/Items/Gem/SupportGemReverberate",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "reverberatesupport.webp"
+  },
+  {
+   "name": "Rip",
+   "id": "Metadata/Items/Gem/SupportGemRip",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "ripsupport.webp"
+  },
+  {
+   "name": "Rusted Spikes",
+   "id": "Metadata/Items/Gem/SupportGemRustedSpikes",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "rustedspikessupport.webp"
+  },
+  {
+   "name": "Ruthless",
+   "id": "Metadata/Items/Gems/SupportGemRuthless",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "ruthlesssupport.webp"
+  },
+  {
+   "name": "Searing Flame I",
+   "id": "Metadata/Items/Gems/SupportGemSearingFlame",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "searingflamesupport.webp"
+  },
+  {
+   "name": "Searing Flame II",
+   "id": "Metadata/Items/Gems/SupportGemSearingFlameTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "searingflamesupport.webp"
+  },
+  {
+   "name": "Searing Flame III",
+   "id": "Metadata/Items/Gems/SupportGemSearingFlameThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "searingflamesupport.webp"
+  },
+  {
+   "name": "Seismic Upheaval",
+   "id": "Metadata/Items/Gem/SupportGemUpheavalTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "upheavalsupport.webp"
+  },
+  {
+   "name": "Selfless Remnants",
+   "id": "Metadata/Items/Gem/SupportGemFigurehead",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "figureheadsupport.webp"
+  },
+  {
+   "name": "Short Fuse I",
+   "id": "Metadata/Items/Gem/SupportGemExpedite",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "expeditesupport.webp"
+  },
+  {
+   "name": "Short Fuse II",
+   "id": "Metadata/Items/Gem/SupportGemExpediteTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "expeditesupport.webp"
+  },
+  {
+   "name": "Skittering Stone I",
+   "id": "Metadata/Items/Gem/SupportGemSkitteringStone",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "skitteringstone.webp"
+  },
+  {
+   "name": "Skittering Stone II",
+   "id": "Metadata/Items/Gem/SupportGemSkitteringStoneTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "skitteringstone.webp"
+  },
+  {
+   "name": "Spar",
+   "id": "Metadata/Items/Gem/SupportGemSpar",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "sparsupport.webp"
+  },
+  {
+   "name": "Splinter Totem I",
+   "id": "Metadata/Items/Gem/SupportGemSplinteringTotem",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "splintertotemsupport.webp"
+  },
+  {
+   "name": "Splinter Totem II",
+   "id": "Metadata/Items/Gem/SupportGemSplinteringTotemTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "splintertotemsupport.webp"
+  },
+  {
+   "name": "Steadfast I",
+   "id": "Metadata/Items/Gem/SupportGemSteadfast",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "channellingailmentthresholdsupport.webp"
+  },
+  {
+   "name": "Steadfast II",
+   "id": "Metadata/Items/Gem/SupportGemSteadfastTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "channellingailmentthresholdsupport.webp"
+  },
+  {
+   "name": "Stoicism I",
+   "id": "Metadata/Items/Gem/SupportGemStoicism",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "nofearsupport.webp"
+  },
+  {
+   "name": "Stoicism II",
+   "id": "Metadata/Items/Gem/SupportGemStoicismTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "nofearsupport.webp"
+  },
+  {
+   "name": "Stomping Ground",
+   "id": "Metadata/Items/Gem/SupportGemStompingGround",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "stompinggroundsupport.webp"
+  },
+  {
+   "name": "Stun I",
+   "id": "Metadata/Items/Gems/SupportGemOverpower",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "overpowersupport.webp"
+  },
+  {
+   "name": "Stun II",
+   "id": "Metadata/Items/Gems/SupportGemOverpowerTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "overpowersupport.webp"
+  },
+  {
+   "name": "Subjugation",
+   "id": "Metadata/Items/Gem/SupportGemRefractionThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "temperedvaloursupport.webp"
+  },
+  {
+   "name": "Syzygy",
+   "id": "Metadata/Items/Gem/SupportGemSyzygy",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "syzygysupport.webp"
+  },
+  {
+   "name": "Tawhoa's Tending",
+   "id": "Metadata/Items/Gem/SupportGemHardyTotemsThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "moretotemlifesupport.webp"
+  },
+  {
+   "name": "Tear",
+   "id": "Metadata/Items/Gem/SupportGemTear",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "tearsupport.webp"
+  },
+  {
+   "name": "Tectonic Ground",
+   "id": "Metadata/Items/Gems/SupportGemJaggedGroundTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 5,
+   "file": "jaggedgroundsupport.webp"
+  },
+  {
+   "name": "Tectonic Slams",
+   "id": "Metadata/Items/Gems/SupportGemSlamAftershocks",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "cascadingslams.webp"
+  },
+  {
+   "name": "Thornskin I",
+   "id": "Metadata/Items/Gem/SupportGemThornskin",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "thornskinsupport.webp"
+  },
+  {
+   "name": "Thornskin II",
+   "id": "Metadata/Items/Gem/SupportGemThornskinTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "thornskinsupport.webp"
+  },
+  {
+   "name": "Tireless",
+   "id": "Metadata/Items/Gem/SupportGemTireless",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "tirelesssupport.webp"
+  },
+  {
+   "name": "Uhtred's Augury",
+   "id": "Metadata/Items/Gem/SupportGemUhtredsAugury",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Uhtred's Exodus",
+   "id": "Metadata/Items/Gem/SupportGemUhtredsExodus",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Uhtred's Omen",
+   "id": "Metadata/Items/Gem/SupportGemUhtredsOmen",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Undermine",
+   "id": "Metadata/Items/Gem/SupportGemUndermine",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "underminesupport.webp"
+  },
+  {
+   "name": "Unstable Ground",
+   "id": "Metadata/Items/Gems/SupportGemUnstableGround",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "jaggedgroundsupport.webp"
+  },
+  {
+   "name": "Upheaval",
+   "id": "Metadata/Items/Gem/SupportGemUpheaval",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "upheavalsupport.webp"
+  },
+  {
+   "name": "Urgent Totems I",
+   "id": "Metadata/Items/Gem/SupportGemAncestralUrgency",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "totemplacementspeedsupport.webp"
+  },
+  {
+   "name": "Urgent Totems II",
+   "id": "Metadata/Items/Gem/SupportGemAncestralUrgencyTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "totemplacementspeedsupport.webp"
+  },
+  {
+   "name": "Urgent Totems III",
+   "id": "Metadata/Items/Gem/SupportGemAncestralUrgencyThree",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "totemplacementspeedsupport.webp"
+  },
+  {
+   "name": "Uruk's Smelting",
+   "id": "Metadata/Items/Gems/SupportGemUruksSmelting",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "increasedarmourbreaksupport.webp"
+  },
+  {
+   "name": "Uul-Netol's Embrace",
+   "id": "Metadata/Items/Gem/SupportGemUulNetolsEmbrace",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Vanguard I",
+   "id": "Metadata/Items/Gem/SupportGemVanguard",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "guardonstunsupport.webp"
+  },
+  {
+   "name": "Vanguard II",
+   "id": "Metadata/Items/Gem/SupportGemVanguardTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 3,
+   "file": "guardonstunsupport.webp"
+  },
+  {
+   "name": "Vitality I",
+   "id": "Metadata/Items/Gems/SupportGemVitality",
+   "kind": "support",
+   "color": "r",
+   "tier": 1,
+   "file": "vitalitysupport.webp"
+  },
+  {
+   "name": "Vitality II",
+   "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+   "kind": "support",
+   "color": "r",
+   "tier": 4,
+   "file": "vitalitysupport.webp"
+  },
+  {
+   "name": "Volcanic Eruption",
+   "id": "Metadata/Items/Gem/SupportGemVolcanicEruption",
+   "kind": "support",
+   "color": "r",
+   "tier": 2,
+   "file": "volcaniceruptionsupport.webp"
+  },
+  {
+   "name": "Xoph's Pyre",
+   "id": "Metadata/Items/Gem/SupportGemXophsPyre",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankbluesupport.webp"
+  },
+  {
+   "name": "Zerphi's Infamy",
+   "id": "Metadata/Items/Gem/SupportGemZerphisLegacy",
+   "kind": "support",
+   "color": "r",
+   "tier": 0,
+   "file": "blankredsupport.webp"
+  },
+  {
+   "name": "Concussive Runes",
+   "id": "Metadata/Items/Gems/SupportGemConcussiveRunes",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionpummel.webp"
+  },
+  {
+   "name": "Fist Of Kalguur",
+   "id": "Metadata/Items/Gems/SupportGemFistOfKalguur",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionfistofkalguur.webp"
+  },
+  {
+   "name": "Healing Runes",
+   "id": "Metadata/Items/Gems/SupportGemHealingRunes",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionhealingrunes.webp"
+  },
+  {
+   "name": "Runeforged Blades",
+   "id": "Metadata/Items/Gems/SupportGemRuneforgedBlades",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "blankwhitesupport.webp"
+  },
+  {
+   "name": "Runic Extraction",
+   "id": "Metadata/Items/Gems/SupportGemRunicExtraction",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrunicextraction.webp"
+  },
+  {
+   "name": "Runic Infusion",
+   "id": "Metadata/Items/Gems/SupportGemRunicInfusion",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionrunicinfusion.webp"
+  },
+  {
+   "name": "Scouring Flame",
+   "id": "Metadata/Items/Gems/SupportGemScouringFlame",
+   "kind": "support",
+   "color": "w",
+   "tier": 0,
+   "file": "expeditionscouringflame.webp"
+  }
+ ]
+}
