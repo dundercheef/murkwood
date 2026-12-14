@@ -181,9 +181,9 @@
             "Multishot I",
             "Last Gasp"
           ],
-          "role": "Fire-throwing skeleton: your first uncut skill gem",
+          "role": "Ranged fire skeleton: replaces Skeletal Sniper",
           "source": "maxroll-army",
-          "note": "The guide has Arsonist from Act 1 with Multishot I and Last Gasp. It reserves Spirit: if it won't summon, the guide says to remove the extra Skeletal Warrior to make room"
+          "note": "Socket it in Skeletal Sniper's slot: Sniper isn't in this guide's campaign plan (an older plan of ours had it). Removing Sniper also frees its Spirit. The guide: \"You need to remove the extra Skeletal Warrior to free up Spirit to summon two Skeletal Arsonists.\" Its supports: Multishot I and Last Gasp."
         },
         {
           "gem": "Flame Wall",
