@@ -7,7 +7,7 @@ export interface SyncSettings { owner: string; repo: string; branch: string; tok
 const KEY = 'poe2.sync';
 const DEFAULTS: SyncSettings = {
   owner: import.meta.env.VITE_REPO_OWNER ?? 'dundercheef',
-  repo: import.meta.env.VITE_REPO_NAME ?? 'poe2-build-app',
+  repo: import.meta.env.VITE_REPO_NAME ?? 'murkwood',
   branch: 'main',
   token: '',
 };

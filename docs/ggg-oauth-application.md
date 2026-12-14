@@ -17,12 +17,12 @@ I'd like to register an OAuth client for a small personal tool for Path of Exile
   gear next to the plan I'm following, so I can see what to take next. It reads my character; it
   doesn't change anything in the game.
 - **Account / platform:** [your account name], playing on PlayStation
-- **URL:** https://dundercheef.github.io/poe2-build-app/
+- **URL:** https://dundercheef.github.io/murkwood/
 - **Client type:** Public client (static site, no server), using authorization code with PKCE
-- **Redirect URI:** https://dundercheef.github.io/poe2-build-app/
+- **Redirect URI:** https://dundercheef.github.io/murkwood/
 - **Scopes requested:** `account:profile`, `account:characters`
 - **Expected use:** One user (me), a few requests per play session, only when I open the app.
-- **Source code:** https://github.com/dundercheef/poe2-build-app
+- **Source code:** https://github.com/dundercheef/murkwood
 
 It is non-commercial and is not affiliated with or endorsed by Grinding Gear Games. It follows your
 API terms and rate limits, and it states your trademarks belong to you.

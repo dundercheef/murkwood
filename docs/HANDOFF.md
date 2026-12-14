@@ -10,7 +10,7 @@
 - CI. `.github/workflows/pages.yml` runs the build check and tests, then the Pages deploy.
 
 ## Next
-1. Create the GitHub repo `dundercheef/poe2-build-app` (public, because free Pages needs it), push, then Settings → Pages → Source: GitHub Actions.
+1. Create the GitHub repo `dundercheef/murkwood` (public, because free Pages needs it), push, then Settings → Pages → Source: GitHub Actions.
 2. On each device, open the Sync sheet and add a fine-grained token (this repo only, Contents read and write).
 3. Mark the nodes you've actually taken on the tree. The character's passives start empty because the snapshot didn't include the tree.
 4. Choose the ascendancy (Infernalist or Lich) in the Guide.
