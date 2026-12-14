@@ -164,21 +164,29 @@ export class TreeRenderer {
         ctx.arc(cx, cy, r, a1, a1 + d, d < 0);
       } else ctx.lineTo(b.x, b.y);
     };
-    const on: (string | number)[][] = [];
+    // taken (in game) = full gold; planned but not taken yet = a faint gold path to follow
+    const taken: (string | number)[][] = [], planned: (string | number)[][] = [];
+    const isStart = (n: TreeNode) => n.kind === 'classStart' && !!n.classes?.includes(p.className);
     ctx.beginPath();
     for (const e of this.tree.data.edges) {
       const a = nodes[e[0]], b = nodes[e[1]];
       if (!this.visible(a, p) || !this.visible(b, p)) continue;
       if (!inView(a.x, a.y, 1500) && !inView(b.x, b.y, 1500)) continue;
-      const aOn = p.allocated.has(e[0]) || a.kind === 'classStart' && a.classes?.includes(p.className);
-      const bOn = p.allocated.has(e[1]) || b.kind === 'classStart' && b.classes?.includes(p.className);
-      if (aOn && bOn) { on.push(e); continue; }
+      const aOn = p.allocated.has(e[0]) || isStart(a), bOn = p.allocated.has(e[1]) || isStart(b);
+      if (aOn && bOn) {
+        ((p.owned.has(e[0]) || isStart(a)) && (p.owned.has(e[1]) || isStart(b)) ? taken : planned).push(e);
+        continue;
+      }
       edge(e);
     }
     ctx.strokeStyle = LINE; ctx.lineWidth = lw; ctx.lineCap = 'round';
     ctx.stroke();
-    if (on.length) {
-      ctx.beginPath(); on.forEach(edge);
+    if (planned.length) {
+      ctx.beginPath(); planned.forEach(edge);
+      ctx.strokeStyle = GOLD_DEEP; ctx.lineWidth = lw * 1.5; ctx.stroke();
+    }
+    if (taken.length) {
+      ctx.beginPath(); taken.forEach(edge);
       ctx.strokeStyle = GOLD_DEEP; ctx.lineWidth = lw * 2.2; ctx.stroke();
       ctx.strokeStyle = GOLD; ctx.lineWidth = lw * 0.9; ctx.stroke();
     }
@@ -190,11 +198,11 @@ export class TreeRenderer {
       const on = p.allocated.has(id);
       if (lowDetail) {
         const r = this.nodeRadius(n) * (on ? 1.3 : 1);
-        ctx.fillStyle = on ? GOLD : n.kind === 'keystone' || n.kind === 'notable' ? LINE_HI : LINE;
+        ctx.fillStyle = p.owned.has(id) ? GOLD : on ? GOLD_DEEP : n.kind === 'keystone' || n.kind === 'notable' ? LINE_HI : LINE;
         ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, Math.PI * 2); ctx.fill();
         continue;
       }
-      this.drawNode(ctx, n, on);
+      this.drawNode(ctx, n, on, p.owned.has(id));
     }
 
     // search hits and selection: a thin ring, nothing blobby
@@ -222,19 +230,21 @@ export class TreeRenderer {
         const bx = sx + off, by = sy - off;
         const label = String(k);
         const wv = Math.max(17, ctx.measureText(label).width + 9);
+        const done = p.owned.has(id); // steps already taken step back; the ones ahead stay bright
         ctx.fillStyle = '#120f0b';
-        ctx.strokeStyle = '#8f7442';
+        ctx.strokeStyle = done ? '#4a3d28' : '#8f7442';
         ctx.lineWidth = 1;
         ctx.beginPath(); ctx.roundRect(bx - wv / 2, by - 8.5, wv, 17, 3); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = '#ecd9a8';
+        ctx.fillStyle = done ? '#7d6c4c' : '#ecd9a8';
         ctx.fillText(label, bx, by + 0.5);
       }
     }
   }
 
-  private drawNode(ctx: CanvasRenderingContext2D, n: TreeNode, on: boolean) {
+  /** on: in the plan or taken (icon lit). took: taken in game (allocated frame). */
+  private drawNode(ctx: CanvasRenderingContext2D, n: TreeNode, on: boolean, took: boolean) {
     const k = n.kind;
-    const state = on ? 'Allocated' : 'Unallocated';
+    const state = took ? 'Allocated' : 'Unallocated';
     // icon (the export pairs every Active icon with an Inactive twin)
     if (n.sprite !== undefined && k !== 'jewel') {
       this.drawSprite(ctx, on ? this.byIndex[n.sprite] : this.dim[n.sprite] ?? this.byIndex[n.sprite], n.x, n.y);
@@ -247,7 +257,7 @@ export class TreeRenderer {
     } else if (k === 'keystone') frame = `frame:KeystoneFrame${state}`;
     else if (k === 'notable') frame = n.blighted ? `frame:BlightedNotableFrame${state}` : `frame:NotableFrame${state}`;
     else if (k === 'jewel') frame = `frame:JewelFrame${state}`;
-    else frame = on ? 'frame:PSSkillFrameActive' : 'frame:PSSkillFrame';
+    else frame = took ? 'frame:PSSkillFrameActive' : 'frame:PSSkillFrame';
     this.drawSprite(ctx, this.byKey.get(frame), n.x, n.y);
   }
 

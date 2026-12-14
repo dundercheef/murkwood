@@ -9,9 +9,9 @@ const KIND: Record<string, string> = {
   jewel: 'Jewel Socket', ascStart: 'Ascendancy', classStart: 'Class Start', mastery: '',
 };
 
-export function TreeScreen({ data, build, stage, setStage, onToggleOwned }: {
+export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake }: {
   data: GameData; build: Build; stage: number; setStage: (i: number) => void;
-  onToggleOwned: (id: string) => void;
+  onToggleOwned: (id: string) => void; onTake: (ids: string[]) => void;
 }) {
   const { tree } = data;
   const wrap = useRef<HTMLDivElement>(null);
@@ -178,6 +178,12 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned }: {
     ? tree.disconnected(start, [...owned].filter((o) => o !== selected)).length === 0
     : (tree.adj.get(selected) ?? []).some((nb) => nb === start || owned.has(nb)));
 
+  // Everything the plan takes up to and including the tapped step, minus what's already taken:
+  // one tap after a few levels instead of one per passive.
+  const upTo = selStage >= 0
+    ? [...passivesThrough(build, selStage - 1), ...build.stages[selStage].passives.slice(0, selStep)].filter((id) => !owned.has(id))
+    : [];
+
   return (
     <div className="tree-wrap" ref={wrap}>
       <canvas ref={canvas} aria-label="Passive skill tree" />
@@ -214,9 +220,11 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned }: {
             </div>
             {tree.isMainTree(selected) && (
               <div className="tip-foot">
-                <button className="act" disabled={!canOwn} onClick={() => onToggleOwned(selected)}>
-                  {owned.has(selected) ? 'I removed this' : canOwn ? 'I took this' : 'Not connected yet'}
-                </button>
+                {upTo.length > 1 && !owned.has(selected)
+                  ? <button className="act" onClick={() => onTake(upTo)}>I took the plan up to here <span className="n">{upTo.length}</span></button>
+                  : <button className="act" disabled={!canOwn} onClick={() => onToggleOwned(selected)}>
+                      {owned.has(selected) ? 'I removed this' : canOwn ? 'I took this' : 'Not connected yet'}
+                    </button>}
               </div>
             )}
           </div>

@@ -70,6 +70,12 @@ export default function App() {
     return b;
   });
 
+  const take = (ids: string[]) => update(`${ids.length} passives`, (b) => {
+    const c = b.character!;
+    c.passives = [...c.passives, ...ids.filter((id) => !c.passives.includes(id))];
+    return b;
+  });
+
   return (
     <div className="app">
       <Ambience />
@@ -90,7 +96,7 @@ export default function App() {
           : !data ? <div className="loading">Reading the tree</div>
           : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} inbox={inbox} />
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
-          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onToggleOwned={toggleOwned} />
+          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onToggleOwned={toggleOwned} onTake={take} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>

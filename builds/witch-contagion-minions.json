@@ -205,7 +205,7 @@
       "gear": [
         {
           "slot": "Armour",
-          "text": "Resistances before damage. Check the Gear tab for where you stand."
+          "text": "Resistances before damage."
         }
       ],
       "notes": [
@@ -306,6 +306,6 @@
       "patch": "1.0.0"
     }
   ],
-  "updatedAt": "2026-12-13T21:41:38.689Z",
+  "updatedAt": "2026-12-14T02:34:31.000Z",
   "updatedBy": "agent"
 }
