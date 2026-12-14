@@ -16,6 +16,8 @@ How a build gets into the game:
   or subscribe to a guide on a site that publishes to GGG. Recent guides say subscriptions and uploads show
   up in the planner on **PS5 and Xbox** too. **Unverified for PlayStation**; one older source says PC only.
   Subscriptions follow the author's later edits; an uploaded file has to be uploaded again after changes.
+  2026-12-14: the player uploaded our exported Rotting Host file at pathofexile2.com and the site accepted
+  it. Whether it then shows in the PS5 planner: not yet checked.
 
 The format (from GGG's docs as quoted by PraedythXIV/poe2-build-converter, MIT, read 2026-12-14):
 ```
