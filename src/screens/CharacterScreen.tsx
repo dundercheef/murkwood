@@ -1,5 +1,5 @@
 import type { GameData } from '../lib/data';
-import type { Build } from '../lib/build';
+import { whereNext, type Build } from '../lib/build';
 import type { InboxBatch } from '../lib/sync';
 import { Gem, GEM_COLOR, spriteStyle } from '../ui/Sprite';
 
@@ -20,13 +20,8 @@ export function CharacterScreen({ data, build, go, onEdit, onShots, inbox }: {
   const waiting = pending.reduce((n, b) => n + b.files.filter((f) => f.name.endsWith('.jpg')).length, 0);
   const last = build.updates?.filter((u) => u.source === 'screenshots').at(-1);
   const c = build.character!;
-  const owned = new Set(c.passives);
-  const plan = build.stages.flatMap((s, i) => s.passives.map((id) => ({ id, stage: i })));
-  // the next notable and the small nodes on the way to it
-  const todo = plan.filter((p) => !owned.has(p.id));
-  const k = todo.findIndex((p) => ['notable', 'keystone'].includes(data.tree.node(p.id)!.kind));
-  const next = todo.slice(0, k >= 0 ? k + 1 : 3);
-  const target = next[next.length - 1];
+  // the next plan notable, counted from the passives actually taken (in any order)
+  const nx = whereNext(build, data.tree);
   const has = new Set(c.skills.map((s) => s.gem.toLowerCase()));
   const missing = build.stages.flatMap((s, i) => s.skills.map((k) => ({ gem: k.gem, stage: i }))).filter((k) => !has.has(k.gem.toLowerCase()));
   const r = c.stats.res;
@@ -69,12 +64,12 @@ export function CharacterScreen({ data, build, go, onEdit, onShots, inbox }: {
         <section>
           <h3>Next</h3>
           <ol className="next">
-            {next.length > 0 && (
+            {nx && (
               <li>
-                {next.length > 1 && <>{next.length - 1} {next.length === 2 ? 'point' : 'points'}, then </>}
-                <b>{data.tree.view(target.id, build.class)!.name}</b>
-                <span className="muted"> · {data.tree.view(target.id, build.class)!.stats.join(', ')}</span>{' '}
-                <button className="act" onClick={() => go('tree', target.stage)}>Open tree</button>
+                {nx.path.length > 1 && <>{nx.path.length - 1} {nx.path.length === 2 ? 'point' : 'points'}, then </>}
+                <b>{data.tree.view(nx.target, build.class)!.name}</b>
+                <span className="muted"> · {data.tree.view(nx.target, build.class)!.stats.join(', ')}</span>{' '}
+                <button className="act" onClick={() => go('tree')}>Open tree</button>
               </li>
             )}
             {[r.fire, r.cold, r.lightning].some((v) => v < 30) && (

@@ -3,7 +3,7 @@ import { loadGameData, type GameData } from './lib/data';
 import { BUNDLED, useBuild, type SyncState } from './lib/useBuild';
 import { listInbox, loadSettings, saveSettings, tokenProblem, type InboxBatch, type SyncSettings } from './lib/sync';
 import { ShotsSheet } from './ui/ShotsSheet';
-import type { Build, Character } from './lib/build';
+import { whereNext, type Build, type Character } from './lib/build';
 import { Ambience } from './ui/Ambience';
 import { CharacterScreen } from './screens/CharacterScreen';
 import { GuideScreen } from './screens/GuideScreen';
@@ -20,9 +20,10 @@ const TABS = [
 ] as const;
 type Tab = (typeof TABS)[number][0];
 
-const fromHash = (): { tab: Tab; stage: number } => {
+// #tab or #tab/stage. With no stage, the tree opens on the stage you're in.
+const fromHash = (): { tab: Tab; stage: number | null } => {
   const [t, s] = location.hash.replace('#', '').split('/');
-  return { tab: (TABS.find(([k]) => k === t)?.[0] ?? 'character') as Tab, stage: Number(s) || 0 };
+  return { tab: (TABS.find(([k]) => k === t)?.[0] ?? 'character') as Tab, stage: s === undefined || s === '' ? null : Number(s) || 0 };
 };
 
 const SYNC_WORD: Record<SyncState['kind'], string> = {
@@ -62,7 +63,7 @@ export default function App() {
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
   }, []);
-  const go = (t: string, s = stage) => { location.hash = `${t}/${s}`; };
+  const go = (t: string, s?: number) => { location.hash = s === undefined ? t : `${t}/${s}`; };
 
   const setOwned = (ids: string[], what: string) => update(what, (b) => { b.character!.passives = ids; return b; });
 
@@ -86,7 +87,7 @@ export default function App() {
           : !data ? <div className="loading">Reading the tree</div>
           : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} inbox={inbox} />
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
-          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} />
+          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage ?? whereNext(build, data.tree)?.stage ?? 0, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>

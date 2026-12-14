@@ -84,6 +84,23 @@ export interface GemInfo { name: string; type: string; tags: string[]; support: 
 /** All passives up to and including stage `i` (stages only list what is new). */
 export const passivesThrough = (b: Build, i: number) => b.stages.slice(0, i + 1).flatMap((s) => s.passives);
 
+/**
+ * Where the player is in the plan: the first plan notable (or keystone) not taken yet, and the
+ * passives to take to reach it from what they actually have. Order taken in game doesn't matter.
+ */
+export function whereNext(b: Build, tree: Tree): { target: string; stage: number; path: string[] } | null {
+  const owned = new Set(b.character?.passives ?? []);
+  const start = tree.cls(b.class)?.startNode;
+  if (!start) return null;
+  const plan = b.stages.flatMap((s, i) => s.passives.map((id) => ({ id, stage: i })));
+  const prefer = new Set(plan.map((p) => p.id));
+  const todo = plan.filter((p) => !owned.has(p.id) && tree.isMainTree(p.id));
+  const hit = todo.find((p) => ['notable', 'keystone'].includes(tree.node(p.id)!.kind)) ?? todo[0];
+  if (!hit) return null;
+  const path = tree.pathPreferring([start, ...owned], hit.id, prefer);
+  return path ? { target: hit.id, stage: hit.stage, path } : null;
+}
+
 export function validate(b: Build, tree: Tree, gems?: GemInfo[]): Issue[] {
   const out: Issue[] = [];
   const err = (where: string, msg: string) => out.push({ level: 'error', where, msg });

@@ -268,12 +268,12 @@ export class TreeRenderer {
     this.drawSprite(ctx, this.byKey.get(frame), n.x, n.y);
   }
 
-  fit(ids: string[], pad = 80) {
+  fit(ids: string[], pad = 80, minSpan = 400) {
     const pts = ids.map((id) => this.tree.data.nodes[id]).filter(Boolean);
     if (!pts.length) return;
     const xs = pts.map((n) => n.x), ys = pts.map((n) => n.y);
     const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
     this.cam.x = (minX + maxX) / 2; this.cam.y = (minY + maxY) / 2;
-    this.cam.scale = Math.min((this.w - pad * 2) / Math.max(400, maxX - minX), (this.h - pad * 2) / Math.max(400, maxY - minY), 0.35);
+    this.cam.scale = Math.min((this.w - pad * 2) / Math.max(minSpan, maxX - minX), (this.h - pad * 2) / Math.max(minSpan, maxY - minY), 0.35);
   }
 }

@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { Tree } from '../src/lib/tree';
-import { validate, passivesThrough, type Build } from '../src/lib/build';
+import { validate, passivesThrough, whereNext, type Build } from '../src/lib/build';
 
 const tree = new Tree(JSON.parse(readFileSync('public/data/1.0.0/tree.json', 'utf8')));
 const gems = JSON.parse(readFileSync('public/data/1.0.0/gems.json', 'utf8')).gems;
@@ -48,6 +48,18 @@ describe('taking passives in the app', () => {
     expect(tree.pathPreferring([start, ...s1.slice(0, 5)], s1[8], plan)).toEqual(s1.slice(5, 9));
     // the same length as plain BFS
     expect(tree.pathPreferring([start], s1[4], plan)!.length).toBe(tree.path([start], s1[4])!.length);
+  });
+});
+
+describe('where the player is', () => {
+  it('counts from passives actually taken, in any order', () => {
+    const b: Build = JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+    const s1 = b.stages[0].passives;
+    // steps 1-5, then 12, then two from stage II (taken out of order)
+    b.character!.passives = [...s1.slice(0, 5), s1[11], ...b.stages[1].passives.slice(0, 2)];
+    expect(whereNext(b, tree)).toEqual({ target: s1[6], stage: 0, path: [s1[5], s1[6]] });
+    b.character!.passives = [];
+    expect(whereNext(b, tree)!.path).toEqual(s1.slice(0, 5)); // Raw Destruction is the first notable
   });
 });
 

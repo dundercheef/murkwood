@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GameData } from '../lib/data';
-import { passivesThrough, type Build } from '../lib/build';
+import { passivesThrough, whereNext, type Build } from '../lib/build';
 import { TreeRenderer, type Paint } from '../tree/renderer';
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
@@ -32,6 +32,8 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
   const toHere = useMemo(() => selected && !owned.has(selected) && tree.isMainTree(selected)
     ? tree.pathPreferring([start, ...owned], selected, plan) : null, [selected, owned, plan, start, tree]);
 
+  const next = useMemo(() => whereNext(build, tree), [build, tree]);
+
   const paint: Paint = useMemo(() => {
     const st = build.stages[stage];
     return {
@@ -42,10 +44,11 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
       owned,
       highlight: new Set(hits.map((h) => h.id)),
       selected,
-      preview: new Set(toHere ?? []),
+      // tapping shows what that tap would take; otherwise the way to the next notable
+      preview: new Set(selected ? toHere ?? [] : next?.path ?? []),
       showAsc: new Set(ascId ? [ascId] : []),
     };
-  }, [build, stage, ascId, owned, hits, selected, toHere]);
+  }, [build, stage, ascId, owned, hits, selected, toHere, next]);
   const paintRef = useRef(paint);
   paintRef.current = paint;
   useEffect(() => { dirty.current = true; }, [paint]);
@@ -64,9 +67,15 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
       dirty.current = true;
     };
     size();
+    // open on where you are: the passive you'd grow from, the way to the next notable, and a little beyond
     const start = tree.cls(build.class)!.startNode!;
-    const first = build.stages[stage]?.passives ?? [];
-    rr.fit([start, ...passivesThrough(build, Math.max(stage, 0)), ...first], 70);
+    const nx = whereNext(build, tree);
+    if (nx && build.character?.passives.length) {
+      const from = (tree.adj.get(nx.path[0]) ?? []).find((nb) => nb === start || build.character!.passives.includes(nb));
+      const st = build.stages[nx.stage].passives;
+      const after = st.slice(st.indexOf(nx.target) + 1, st.indexOf(nx.target) + 3);
+      rr.fit([...(from ? [from] : []), ...nx.path, ...after], 60, 1100);
+    } else rr.fit([start, ...passivesThrough(build, Math.max(stage, 0))], 70);
     const ro = new ResizeObserver(size);
     ro.observe(w);
     let raf = 0;
@@ -82,10 +91,13 @@ export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tree, data]);
 
-  // fly to the chosen stage
+  // fly to the chosen stage (not on opening: that shows where you are)
+  const shownStage = useRef(stage);
   useEffect(() => {
     const rr = r.current;
     if (!rr) return;
+    if (shownStage.current === stage) return;
+    shownStage.current = stage;
     const start = tree.cls(build.class)!.startNode!;
     rr.fit([start, ...passivesThrough(build, stage)], 70);
     dirty.current = true;
