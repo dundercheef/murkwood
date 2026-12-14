@@ -16,6 +16,11 @@ const TREE_REPO = 'https://github.com/grindinggear/poe2-skilltree-export';
 const POB_REPO = 'https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2';
 const RAW = 'data/raw/src';
 const POB = 'data/raw/pob2';
+// Extracted 1.0 game data (gem tiers, colours, support text, the game's own recommended supports).
+// git clone --depth 1 --filter=blob:none --sparse https://github.com/repoe-fork/poe2 data/raw/repoe
+// git -C data/raw/repoe sparse-checkout set --no-cone /data/skill_gems.json /data/skills.json
+const GAME = 'data/raw/repoe';
+const GAME_REPO = 'https://github.com/repoe-fork/poe2';
 const OUT = `public/data/${PATCH}`;
 
 const sh = (cmd: string, cwd: string) => execSync(cmd, { cwd }).toString().trim();
@@ -172,6 +177,36 @@ if (existsSync(POB)) {
   gems.sort((a, b) => a.name.localeCompare(b.name));
 }
 
+// ---------- gems: check every PoB gem against the extracted game data ----------
+let gameMeta: any = null;
+if (existsSync(join(GAME, 'data/skill_gems.json'))) {
+  const sg: Record<string, any> = JSON.parse(readFileSync(join(GAME, 'data/skill_gems.json'), 'utf8'));
+  const label = (id: string) => sg[id]?.base_item?.display_name as string | undefined;
+  // skills.json says what each gem's skill is. Persistent buffs (Raging Spirits, Heralds, Withering
+  // Presence...) are made from Uncut Spirit Gems ("Creates a Persistent Skill Gem"); their tiers are 4/8/14,
+  // the spirit gem levels. Everything else cuttable comes from Uncut Skill Gems.
+  const sk = existsSync(join(GAME, 'data/skills.json')) ? JSON.parse(readFileSync(join(GAME, 'data/skills.json'), 'utf8')) : null;
+  if (!sk) console.warn('data/skills.json missing: spirit gems not marked');
+  const types = (e: any): string[] => sk?.[e.grants_skills?.[0]]?.active_skill?.types ?? [];
+  const missing: string[] = [];
+  for (const g of gems) {
+    const e = sg[g.id];
+    if (!e) { missing.push(g.name); continue; }
+    g.inGame = true;
+    g.tier = e.crafting_level; // the uncut gem level needed to cut it; 0 = can't be cut (granted by an item or ascendancy)
+    g.color = e.color; // r g b w
+    g.kind = e.gem_type; // active | support | spirit
+    const t = types(e);
+    g.uncut = e.crafting_level <= 0 ? null : e.gem_type === 'support' ? 'support'
+      : t.includes('Buff') && t.includes('Persistent') ? 'spirit' : 'skill';
+    if (e.support_text) g.text = e.support_text.replace(/\[([^|\]]+\|)?([^\]]+)\]/g, '$2');
+    if (e.recommended_supports?.length) g.recommends = e.recommended_supports.map(label).filter(Boolean);
+  }
+  if (missing.length) console.warn('gems not in game data:', missing.join(', '));
+  const c = sh('git log -1 "--format=%H|%cI"', GAME).split('|');
+  gameMeta = { repo: GAME_REPO, commit: c[0], date: c[1], checked: gems.length - missing.length, missing };
+}
+
 // ---------- write ----------
 mkdirSync(join(OUT, 'assets'), { recursive: true });
 const source = { repo: TREE_REPO, commit: treeCommit[0], date: treeCommit[1], message: treeCommit[2] };
@@ -181,10 +216,11 @@ writeFileSync(join(OUT, 'sprites.json'), JSON.stringify({
   atlases: atlases.map((a) => ({ ...a, image: `assets/${a.image}` })),
   sprites: usedSprites.map((k) => [k, ...frameIndex.get(k)!]),
 }));
-writeFileSync(join(OUT, 'gems.json'), JSON.stringify({ patch: PATCH, source: pobMeta, note: 'Names and tags from Path of Building 2 data (MIT). Not verified against 1.0 until PoB2 ships a 1.0 release.', gems }));
+writeFileSync(join(OUT, 'gems.json'), JSON.stringify({ patch: PATCH, source: pobMeta, game: gameMeta,
+  note: 'Names, ids and tags from Path of Building 2 data (MIT); tiers, colours, support text and recommended supports from the extracted 1.0 game files (repoe-fork/poe2).', gems }));
 for (const a of atlases) copyFileSync(join(RAW, 'assets', a.image), join(OUT, 'assets', a.image));
 writeFileSync('public/data/manifest.json', JSON.stringify({ current: PATCH, patches: [PATCH] }, null, 2));
-writeFileSync(join(OUT, 'manifest.json'), JSON.stringify({ patch: PATCH, tree: source, gems: pobMeta, builtAt: new Date().toISOString() }, null, 2));
+writeFileSync(join(OUT, 'manifest.json'), JSON.stringify({ patch: PATCH, tree: source, gems: pobMeta, gameData: gameMeta, builtAt: new Date().toISOString() }, null, 2));
 
 const counts = Object.values(nodes).reduce((m: any, n: any) => ((m[n.kind] = (m[n.kind] ?? 0) + 1), m), {});
 console.log(`tree ${PATCH} @ ${source.commit.slice(0, 7)}: ${Object.keys(nodes).length} nodes`, counts);

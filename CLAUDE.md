@@ -11,6 +11,16 @@ makes new ones, which appear in `builds/` on their first sync.
 every ascendancy's passives, and the nodes some classes see renamed. Read it when planning; it is generated
 (`npm run agent -- atlas`), so never edit it by hand. Confirm specific nodes with `find`, plan with `route`.
 
+## Research rules (the player asked for these after being misled)
+When asked to study, research, check sites or "really dig in":
+- Read the actual source. A search snippet is not reading a page. Never say "checked", "studied" or
+  "from the guide" about a source you only saw in search results.
+- If a site is blocked (network, bot check, login), say so in chat right away, before working around it.
+- Give proof in the reply: a table of every source with link, date, and how it was read (full page /
+  planner data / game data / search snippet only / blocked), and what was taken from it.
+- Save what was read in `docs/research/` (a digest with the link, date and key facts) so it can be checked later.
+- In build files, a source that was only seen in snippets gets `seen: "snippets"`; its notes stay unverified.
+
 ## Accuracy rules (the point of this project)
 - Never name a passive, ascendancy or gem without checking it against `public/data/<patch>/`.
   Use the agent CLI; it runs the same `src/lib/tree.ts` + `src/lib/build.ts` code as the app.

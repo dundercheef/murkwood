@@ -21,54 +21,59 @@
   "character": {
     "name": "Tigg_Ole_Biddies",
     "platform": "PlayStation",
-    "level": 8,
+    "level": 13,
     "act": "Act 1",
-    "zone": "Cemetery of the Eternals",
-    "asOf": "2026-12-13",
+    "zone": "Clearfell Encampment",
+    "asOf": "2026-12-14",
     "source": "player",
     "stats": {
-      "life": 175,
-      "es": 43,
-      "mana": 149,
-      "spirit": 100,
+      "life": 216,
+      "es": 120,
+      "mana": 245,
+      "spirit": 112,
       "str": 15,
       "dex": 7,
-      "int": 25,
+      "int": 56,
       "res": {
-        "fire": 0,
+        "fire": 18,
         "cold": 0,
-        "lightning": 0,
+        "lightning": 17,
         "chaos": 0
       }
     },
     "skills": [
       {
-        "gem": "Chaos Bolt",
-        "level": 2
+        "gem": "Mana Drain",
+        "level": 4,
+        "weaponSet": 1
       },
       {
         "gem": "Skeletal Warrior",
         "level": 3
       },
       {
-        "gem": "Mana Drain",
-        "level": 2,
+        "gem": "Chaos Bolt",
+        "level": 3,
         "weaponSet": 2
       },
       {
         "gem": "Skeletal Sniper",
-        "level": 1
-      },
-      {
-        "gem": "Unearth",
         "level": 3
       },
       {
+        "gem": "Unearth",
+        "level": 4
+      },
+      {
         "gem": "Contagion",
-        "level": 2
+        "level": 4
       },
       {
         "gem": "Essence Drain",
+        "level": 5
+      },
+      {
+        "gem": "Flame Wall",
         "level": 3
       }
     ],
@@ -82,8 +87,8 @@
         1
       ],
       "int": [
-        3,
-        5
+        4,
+        11
       ]
     },
     "passives": [
@@ -316,5 +321,12 @@
     }
   ],
   "updatedAt": "2026-12-14T06:20:35.075Z",
-  "updatedBy": "app"
+  "updatedBy": "app",
+  "updates": [
+    {
+      "at": "2026-12-14T09:14:34Z",
+      "source": "screenshots",
+      "summary": "Level 13 from the player's photos: stats, resistances, skill gem levels, support capacity (Str 2/3, Dex 0/1, Int 4/11). Support gem names and passives not read: icons and tree photo not legible enough."
+    }
+  ]
 }
