@@ -64,17 +64,7 @@ export default function App() {
   }, []);
   const go = (t: string, s = stage) => { location.hash = `${t}/${s}`; };
 
-  const toggleOwned = (node: string) => update(`passive ${node}`, (b) => {
-    const c = b.character!;
-    c.passives = c.passives.includes(node) ? c.passives.filter((p) => p !== node) : [...c.passives, node];
-    return b;
-  });
-
-  const take = (ids: string[]) => update(`${ids.length} passives`, (b) => {
-    const c = b.character!;
-    c.passives = [...c.passives, ...ids.filter((id) => !c.passives.includes(id))];
-    return b;
-  });
+  const setOwned = (ids: string[], what: string) => update(what, (b) => { b.character!.passives = ids; return b; });
 
   return (
     <div className="app">
@@ -96,7 +86,7 @@ export default function App() {
           : !data ? <div className="loading">Reading the tree</div>
           : tab === 'character' ? <CharacterScreen data={data} build={build} go={go} onEdit={() => setSheet('edit')} onShots={() => setSheet('shots')} inbox={inbox} />
           : tab === 'guide' ? <GuideScreen data={data} build={build} go={go} chooseAsc={(a) => update(`ascendancy ${a ?? 'undecided'}`, (b) => ({ ...b, ascendancy: a }))} />
-          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onToggleOwned={toggleOwned} onTake={take} />
+          : tab === 'tree' ? <TreeScreen data={data} build={build} stage={Math.min(stage, build.stages.length - 1)} setStage={(s) => go('tree', s)} onSetOwned={setOwned} />
           : tab === 'gems' ? <GemsScreen data={data} build={build} />
           : <GearScreen build={build} />}
       </main>

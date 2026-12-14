@@ -38,6 +38,19 @@ describe('pathing', () => {
   });
 });
 
+describe('taking passives in the app', () => {
+  it('takes the fewest points from what you have, following the plan on ties', () => {
+    const b: Build = JSON.parse(readFileSync('builds/witch-contagion-minions.json', 'utf8'));
+    const start = tree.cls('Witch')!.startNode!;
+    const plan = new Set(b.stages.flatMap((s) => s.passives));
+    const s1 = b.stages[0].passives;
+    // with steps 1-5 taken, Pure Energy (step 9) is steps 6-9
+    expect(tree.pathPreferring([start, ...s1.slice(0, 5)], s1[8], plan)).toEqual(s1.slice(5, 9));
+    // the same length as plain BFS
+    expect(tree.pathPreferring([start], s1[4], plan)!.length).toBe(tree.path([start], s1[4])!.length);
+  });
+});
+
 describe('build validation', () => {
   it('the seed build is clean', () => {
     expect(validate(seed(), tree, gems)).toEqual([]);

@@ -119,6 +119,37 @@ export class Tree {
     return ids.filter((id) => !reach.has(id));
   }
 
+  /**
+   * Fewest points from anything in `from` to `to`, like clicking a far passive in game.
+   * Among equally short paths, take the one with the most `prefer` nodes (the plan).
+   */
+  pathPreferring(from: Iterable<string>, to: string, prefer: Set<string>): string[] | null {
+    const start = new Set(from);
+    if (start.has(to)) return [];
+    const W = 1000; // a point costs 1000; leaving the plan adds 1, so it only breaks ties
+    const cost = new Map<string, number>(), prev = new Map<string, string | null>();
+    const open: [number, string][] = [];
+    for (const s of start) { cost.set(s, 0); prev.set(s, null); open.push([0, s]); }
+    while (open.length) {
+      let bi = 0;
+      for (let i = 1; i < open.length; i++) if (open[i][0] < open[bi][0]) bi = i;
+      const [c, cur] = open[bi]; open[bi] = open[open.length - 1]; open.pop();
+      if (c > (cost.get(cur) ?? Infinity)) continue;
+      if (cur === to) {
+        const out: string[] = [];
+        for (let p: string | null = to; p && !start.has(p); p = prev.get(p) ?? null) out.push(p);
+        return out.reverse();
+      }
+      for (const nb of this.adj.get(cur) ?? []) {
+        const n = this.node(nb);
+        if (!n || n.asc || n.kind === 'mastery' || n.kind === 'classStart' && !start.has(nb)) continue;
+        const nc = c + W + (prefer.has(nb) ? 0 : 1);
+        if (nc < (cost.get(nb) ?? Infinity)) { cost.set(nb, nc); prev.set(nb, cur); open.push([nc, nb]); }
+      }
+    }
+    return null;
+  }
+
   /** Same check inside an ascendancy: everything must connect to that ascendancy's start node. */
   ascStart(ascId: string): string | undefined {
     return Object.entries(this.data.nodes).find(([, n]) => n.asc === ascId && n.kind === 'ascStart')?.[0];

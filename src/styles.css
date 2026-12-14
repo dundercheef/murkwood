@@ -362,3 +362,11 @@ h3 { font-size: 18px; color: var(--text); letter-spacing: 0.08em; }
 .reading { display: inline-block; width: 7px; height: 7px; margin-right: 6px; transform: rotate(45deg); background: var(--gold); animation: blink 1.2s steps(2) infinite; }
 .update-note { margin-top: 14px; max-width: 560px; padding-left: 12px; border-left: 1px solid var(--gold-dim); font-size: 15.5px; }
 .update-note .src { display: block; }
+
+/* after taking or removing passives: a quiet line with an undo, gone after a few seconds */
+.undo {
+  position: absolute; z-index: 5; left: 50%; transform: translateX(-50%); bottom: 28px;
+  display: flex; align-items: center; gap: 18px; padding: 8px 10px 8px 16px; white-space: nowrap;
+  background: rgba(10, 8, 6, 0.94); border: 1px solid #4a3d2a; color: var(--text); animation: rise 0.18s ease-out;
+}
+@media (max-width: 720px) { .undo { bottom: calc(var(--nav-h) + 14px + env(safe-area-inset-bottom)); } }

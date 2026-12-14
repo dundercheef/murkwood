@@ -9,9 +9,9 @@ const KIND: Record<string, string> = {
   jewel: 'Jewel Socket', ascStart: 'Ascendancy', classStart: 'Class Start', mastery: '',
 };
 
-export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake }: {
+export function TreeScreen({ data, build, stage, setStage, onSetOwned }: {
   data: GameData; build: Build; stage: number; setStage: (i: number) => void;
-  onToggleOwned: (id: string) => void; onTake: (ids: string[]) => void;
+  onSetOwned: (ids: string[], what: string) => void;
 }) {
   const { tree } = data;
   const wrap = useRef<HTMLDivElement>(null);
@@ -20,10 +20,17 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake
   const dirty = useRef(true);
   const [selected, setSelected] = useState<string | null>(null);
   const [q, setQ] = useState('');
+  const [undo, setUndo] = useState<{ prev: string[]; label: string } | null>(null);
 
   const ascId = tree.ascendancyId(build.class, build.ascendancy);
   const owned = useMemo(() => new Set(build.character?.passives ?? []), [build]);
   const hits = useMemo(() => tree.search(q, build.class, 200).filter((h) => !h.node.asc || h.node.asc === ascId), [q, tree, build.class, ascId]);
+
+  const start = tree.cls(build.class)!.startNode!;
+  const plan = useMemo(() => new Set(build.stages.flatMap((st) => st.passives)), [build]);
+  // Tapping a passive you don't have shows the fewest points to reach it, as the game would take them.
+  const toHere = useMemo(() => selected && !owned.has(selected) && tree.isMainTree(selected)
+    ? tree.pathPreferring([start, ...owned], selected, plan) : null, [selected, owned, plan, start, tree]);
 
   const paint: Paint = useMemo(() => {
     const st = build.stages[stage];
@@ -35,9 +42,10 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake
       owned,
       highlight: new Set(hits.map((h) => h.id)),
       selected,
+      preview: new Set(toHere ?? []),
       showAsc: new Set(ascId ? [ascId] : []),
     };
-  }, [build, stage, ascId, owned, hits, selected]);
+  }, [build, stage, ascId, owned, hits, selected, toHere]);
   const paintRef = useRef(paint);
   paintRef.current = paint;
   useEffect(() => { dirty.current = true; }, [paint]);
@@ -173,16 +181,18 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake
   const sel = selected ? tree.view(selected, build.class, ascId) : undefined;
   const selStage = selected ? build.stages.findIndex((s) => s.passives.includes(selected)) : -1;
   const selStep = selStage >= 0 ? build.stages[selStage].passives.indexOf(selected!) + 1 : 0;
-  const start = tree.cls(build.class)!.startNode!;
-  const canOwn = !!selected && tree.isMainTree(selected) && (owned.has(selected)
-    ? tree.disconnected(start, [...owned].filter((o) => o !== selected)).length === 0
-    : (tree.adj.get(selected) ?? []).some((nb) => nb === start || owned.has(nb)));
-
-  // Everything the plan takes up to and including the tapped step, minus what's already taken:
-  // one tap after a few levels instead of one per passive.
-  const upTo = selStage >= 0
-    ? [...passivesThrough(build, selStage - 1), ...build.stages[selStage].passives.slice(0, selStep)].filter((id) => !owned.has(id))
-    : [];
+  const canRemove = !!selected && owned.has(selected) && tree.disconnected(start, [...owned].filter((o) => o !== selected)).length === 0;
+  const set = (next: string[], label: string, what: string) => {
+    setUndo({ prev: [...owned], label });
+    setSelected(null);
+    onSetOwned(next, what);
+  };
+  const take = () => {
+    if (!toHere?.length) return;
+    set([...owned, ...toHere], toHere.length === 1 ? `Took ${view1(toHere[0])}` : `Took ${toHere.length} passives`, toHere.length === 1 ? `passive ${toHere[0]}` : `${toHere.length} passives`);
+  };
+  const view1 = (id: string) => tree.view(id, build.class, ascId)?.name ?? id;
+  useEffect(() => { if (!undo) return; const t = setTimeout(() => setUndo(null), 8000); return () => clearTimeout(t); }, [undo]);
 
   return (
     <div className="tree-wrap" ref={wrap}>
@@ -203,6 +213,12 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake
         <button onClick={() => zoomBtn(1.35)} aria-label="Zoom in">+</button>
         <button onClick={() => zoomBtn(1 / 1.35)} aria-label="Zoom out">−</button>
       </div>
+      {undo && !selected && (
+        <div className="undo" role="status">
+          <span>{undo.label}</span>
+          <button className="act" onClick={() => { onSetOwned(undo.prev, 'undo'); setUndo(null); }}>Undo</button>
+        </div>
+      )}
       {sel && selected && (
         <div className="tip" role="dialog" aria-label={sel.name}>
           <div className="tip-head">
@@ -220,11 +236,13 @@ export function TreeScreen({ data, build, stage, setStage, onToggleOwned, onTake
             </div>
             {tree.isMainTree(selected) && (
               <div className="tip-foot">
-                {upTo.length > 1 && !owned.has(selected)
-                  ? <button className="act" onClick={() => onTake(upTo)}>I took the plan up to here <span className="n">{upTo.length}</span></button>
-                  : <button className="act" disabled={!canOwn} onClick={() => onToggleOwned(selected)}>
-                      {owned.has(selected) ? 'I removed this' : canOwn ? 'I took this' : 'Not connected yet'}
-                    </button>}
+                {owned.has(selected)
+                  ? <button className="act" disabled={!canRemove} onClick={() => set([...owned].filter((o) => o !== selected), `Removed ${sel.name}`, `remove passive ${selected}`)}>
+                      {canRemove ? 'I removed this' : 'Remove the ones after it first'}
+                    </button>
+                  : toHere
+                    ? <button className="act" onClick={take}>{toHere.length === 1 ? 'I took this' : <>I took these <span className="n">{toHere.length}</span></>}</button>
+                    : <span className="muted">Can't reach this from the {build.class} start</span>}
               </div>
             )}
           </div>

@@ -17,6 +17,8 @@ export interface Paint {
   stageOrder: Map<string, number>;
   /** the player's real allocated passives */
   owned: Set<string>;
+  /** passives a tap would take: shown as a dashed ring */
+  preview?: Set<string>;
   highlight: Set<string>;
   selected: string | null;
   showAsc: Set<string>;
@@ -215,6 +217,11 @@ export class TreeRenderer {
     };
     const pulse = 0.55 + 0.45 * Math.sin(t / 380);
     for (const id of p.highlight) ring(id, `rgba(236, 214, 160, ${0.35 + 0.5 * pulse})`, 2, 6);
+    if (p.preview?.size) {
+      ctx.setLineDash([5 / cam.scale, 4 / cam.scale]);
+      for (const id of p.preview) if (id !== p.selected) ring(id, '#d6b46a', 2, 4);
+      ctx.setLineDash([]);
+    }
     if (p.selected) ring(p.selected, '#f3e6c4', 2.5, 4);
 
     // order numbers for the chosen stage
